@@ -1,0 +1,2220 @@
+{
+  "entities": [
+    {
+      "name": "Liangming Pan",
+      "type": "Person"
+    },
+    {
+      "name": "Xiaobao Wu",
+      "type": "Person"
+    },
+    {
+      "name": "Xinyuan Lu",
+      "type": "Person"
+    },
+    {
+      "name": "Anh Tuan Luu",
+      "type": "Person"
+    },
+    {
+      "name": "William Yang Wang",
+      "type": "Person"
+    },
+    {
+      "name": "Min-Yen Kan",
+      "type": "Person"
+    },
+    {
+      "name": "Preslav Nakov",
+      "type": "Person"
+    },
+    {
+      "name": "University of California, Santa Barbara",
+      "type": "Organization"
+    },
+    {
+      "name": "MBZUAI",
+      "type": "Organization"
+    },
+    {
+      "name": "Nanyang Technological University",
+      "type": "Organization"
+    },
+    {
+      "name": "National University of Singapore",
+      "type": "Organization"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Model"
+    },
+    {
+      "name": "Fact-Checking",
+      "type": "Task"
+    },
+    {
+      "name": "Large Language Models",
+      "type": "Method"
+    },
+    {
+      "name": "In-context Learning",
+      "type": "Concept"
+    },
+    {
+      "name": "automated fact-checking",
+      "type": "Task"
+    },
+    {
+      "name": "natural language processing",
+      "type": "Concept"
+    },
+    {
+      "name": "Thorne and Vlachos, 2018",
+      "type": "Person"
+    },
+    {
+      "name": "Glockner et al., 2022",
+      "type": "Person"
+    },
+    {
+      "name": "Guo et al., 2022",
+      "type": "Person"
+    },
+    {
+      "name": "Jiang et al., 2020",
+      "type": "Person"
+    },
+    {
+      "name": "Nguyen et al., 2020",
+      "type": "Person"
+    },
+    {
+      "name": "Aly and Vlachos, 2022",
+      "type": "Person"
+    },
+    {
+      "name": "Chen et al., 2022a",
+      "type": "Person"
+    },
+    {
+      "name": "James Cameron",
+      "type": "Person"
+    },
+    {
+      "name": "Interstellar",
+      "type": "Model"
+    },
+    {
+      "name": "mbzuai-nlp/ProgramFC",
+      "type": "Dataset"
+    },
+    {
+      "name": "ProgramFC",
+      "type": "Method"
+    },
+    {
+      "name": "Nakov et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Thorne et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Saakyan et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Schuster et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Pan et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wadden et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Krishna et al.",
+      "type": "Person"
+    },
+    {
+      "name": "fact-checking system",
+      "type": "Method"
+    },
+    {
+      "name": "Explanability",
+      "type": "Concept"
+    },
+    {
+      "name": "Data efficiency",
+      "type": "Concept"
+    },
+    {
+      "name": "Zhou et al., 2019",
+      "type": "Model"
+    },
+    {
+      "name": "Zhong et al., 2020",
+      "type": "Model"
+    },
+    {
+      "name": "Aly and Vlachos, 2022",
+      "type": "Model"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Model"
+    },
+    {
+      "name": "FactChecking",
+      "type": "Task"
+    },
+    {
+      "name": "Codex",
+      "type": "Method"
+    },
+    {
+      "name": "OpenBookQA",
+      "type": "Method"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-3",
+      "type": "Model"
+    },
+    {
+      "name": "Fact Checker",
+      "type": "Method"
+    },
+    {
+      "name": "QA Model",
+      "type": "Method"
+    },
+    {
+      "name": "Logical Reasoner",
+      "type": "Method"
+    },
+    {
+      "name": "generated reasoning program",
+      "type": "Method"
+    },
+    {
+      "name": "Figure 1",
+      "type": "Dataset"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "Large Language Models (LLMs)",
+      "type": "Model"
+    },
+    {
+      "name": "in-context learning",
+      "type": "Concept"
+    },
+    {
+      "name": "HOVER",
+      "type": "Dataset"
+    },
+    {
+      "name": "FEVEROUS",
+      "type": "Dataset"
+    },
+    {
+      "name": "Brown et al.",
+      "type": "Person"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "reasoning programs",
+      "type": "Concept"
+    },
+    {
+      "name": "FEVER",
+      "type": "Dataset"
+    },
+    {
+      "name": "Thorne et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Jiang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Jiang et al.",
+      "type": "Method"
+    },
+    {
+      "name": "Aly et al.",
+      "type": "Method"
+    },
+    {
+      "name": "Zhou et al.",
+      "type": "Method"
+    },
+    {
+      "name": "Liu et al.",
+      "type": "Method"
+    },
+    {
+      "name": "Zhong et al.",
+      "type": "Method"
+    },
+    {
+      "name": "Nguyen et al.",
+      "type": "Method"
+    },
+    {
+      "name": "Barnabò et al.",
+      "type": "Method"
+    },
+    {
+      "name": "Graph-based models",
+      "type": "Model"
+    },
+    {
+      "name": "incontext learning",
+      "type": "Method"
+    },
+    {
+      "name": "Explanation Generation",
+      "type": "Task"
+    },
+    {
+      "name": "Guo et al., 2022",
+      "type": "Person"
+    },
+    {
+      "name": "Popat et al., 2017",
+      "type": "Person"
+    },
+    {
+      "name": "Cui et al., 2019",
+      "type": "Person"
+    },
+    {
+      "name": "Yang et al., 2019",
+      "type": "Person"
+    },
+    {
+      "name": "Lu and Li, 2020",
+      "type": "Person"
+    },
+    {
+      "name": "Gad-Elrab et al., 2019",
+      "type": "Person"
+    },
+    {
+      "name": "Ahmadi et al., 2019",
+      "type": "Person"
+    },
+    {
+      "name": "Atanasova et al., 2020",
+      "type": "Person"
+    },
+    {
+      "name": "Kotonya and Toni, 2020",
+      "type": "Person"
+    },
+    {
+      "name": "Jolly et al., 2022",
+      "type": "Person"
+    },
+    {
+      "name": "Chain-of-Thought Reasoning",
+      "type": "Concept"
+    },
+    {
+      "name": "Wei et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Kojima et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "CoT",
+      "type": "Method"
+    },
+    {
+      "name": "fact-checking",
+      "type": "Task"
+    },
+    {
+      "name": "LLM",
+      "type": "Model"
+    },
+    {
+      "name": "program-guided reasoning",
+      "type": "Method"
+    },
+    {
+      "name": "tool-augmented language models",
+      "type": "Method"
+    },
+    {
+      "name": "Mialon et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Schick et al.",
+      "type": "Person"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "fact-checking model F",
+      "type": "Model"
+    },
+    {
+      "name": "claim verification",
+      "type": "Task"
+    },
+    {
+      "name": "Wikipedia",
+      "type": "Dataset"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "fact-checking",
+      "type": "Task"
+    },
+    {
+      "name": "Program Generation",
+      "type": "Method"
+    },
+    {
+      "name": "reasoning program",
+      "type": "Model"
+    },
+    {
+      "name": "S_i",
+      "type": "Concept"
+    },
+    {
+      "name": "F",
+      "type": "Dataset"
+    },
+    {
+      "name": "f_i",
+      "type": "Concept"
+    },
+    {
+      "name": "A_i",
+      "type": "Concept"
+    },
+    {
+      "name": "V_i",
+      "type": "Concept"
+    },
+    {
+      "name": "reasoning program P",
+      "type": "Method"
+    },
+    {
+      "name": "interpreter",
+      "type": "Model"
+    },
+    {
+      "name": "claim C",
+      "type": "Concept"
+    },
+    {
+      "name": "S i = ( f i , A i , V i )",
+      "type": "Task"
+    },
+    {
+      "name": "f i",
+      "type": "Method"
+    },
+    {
+      "name": "A i",
+      "type": "Dataset"
+    },
+    {
+      "name": "V i",
+      "type": "Metric"
+    },
+    {
+      "name": "Aggregating Reasoning Paths",
+      "type": "Method"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "Chen et al., 2021",
+      "type": "Person"
+    },
+    {
+      "name": "SQL",
+      "type": "Dataset"
+    },
+    {
+      "name": "Python programs",
+      "type": "Concept"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "D",
+      "type": "Dataset"
+    },
+    {
+      "name": "V i = f i ( A i )",
+      "type": "Method"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "T5",
+      "type": "Model"
+    },
+    {
+      "name": "QUESTION",
+      "type": "Task"
+    },
+    {
+      "name": "EVIDENCE",
+      "type": "Concept"
+    },
+    {
+      "name": "QUESTION",
+      "type": "Concept"
+    },
+    {
+      "name": "VERIFY",
+      "type": "Method"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "PREDICT",
+      "type": "Method"
+    },
+    {
+      "name": "EVIDENCE",
+      "type": "Concept"
+    },
+    {
+      "name": "James Cameron",
+      "type": "Person"
+    },
+    {
+      "name": "Interstellar",
+      "type": "Model"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "Open-book",
+      "type": "Task"
+    },
+    {
+      "name": "Closed-book",
+      "type": "Task"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "answer generation framework",
+      "type": "Method"
+    },
+    {
+      "name": "retriever component",
+      "type": "Method"
+    },
+    {
+      "name": "gold evidence",
+      "type": "Concept"
+    },
+    {
+      "name": "retrieved evidence",
+      "type": "Concept"
+    },
+    {
+      "name": "open-book retrieval mode",
+      "type": "Task"
+    },
+    {
+      "name": "closed-book retrieval mode",
+      "type": "Task"
+    },
+    {
+      "name": "RAG",
+      "type": "Method"
+    },
+    {
+      "name": "question answering system",
+      "type": "Method"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "HOVER",
+      "type": "Dataset"
+    },
+    {
+      "name": "FEVEROUS",
+      "type": "Dataset"
+    },
+    {
+      "name": "FEVEROUS-S",
+      "type": "Dataset"
+    },
+    {
+      "name": "Wikipedia",
+      "type": "Dataset"
+    },
+    {
+      "name": "HOVER",
+      "type": "Method"
+    },
+    {
+      "name": "FEVEROUS",
+      "type": "Method"
+    },
+    {
+      "name": "Yang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "BERT-FC",
+      "type": "Model"
+    },
+    {
+      "name": "LisT5",
+      "type": "Model"
+    },
+    {
+      "name": "RoBERTa-NLI",
+      "type": "Model"
+    },
+    {
+      "name": "DeBERTaV3-NLI",
+      "type": "Model"
+    },
+    {
+      "name": "MULTIVERS",
+      "type": "Model"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "VERIFY",
+      "type": "Method"
+    },
+    {
+      "name": "Soleimani et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Jiang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Nie et al.",
+      "type": "Person"
+    },
+    {
+      "name": "He et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wadden et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Beltagy et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Few-Shot Learning",
+      "type": "Task"
+    },
+    {
+      "name": "HOVER",
+      "type": "Dataset"
+    },
+    {
+      "name": "FEVEROUS-S",
+      "type": "Dataset"
+    },
+    {
+      "name": "PROGRAMFC (IV)",
+      "type": "Model"
+    },
+    {
+      "name": "pretrained Transformers",
+      "type": "Method"
+    },
+    {
+      "name": "FC/NLI fine-tuned models",
+      "type": "Method"
+    },
+    {
+      "name": "in-context learning models",
+      "type": "Method"
+    },
+    {
+      "name": "BERT-FC",
+      "type": "Model"
+    },
+    {
+      "name": "LisT5",
+      "type": "Model"
+    },
+    {
+      "name": "RoBERTa-NLI",
+      "type": "Model"
+    },
+    {
+      "name": "DeBERTaV3-NLI",
+      "type": "Model"
+    },
+    {
+      "name": "MULTIVERS",
+      "type": "Model"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "ProgramFC",
+      "type": "Method"
+    },
+    {
+      "name": "BERT-FC",
+      "type": "Model"
+    },
+    {
+      "name": "LisT5",
+      "type": "Model"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "BM25",
+      "type": "Method"
+    },
+    {
+      "name": "Pyserini",
+      "type": "Organization"
+    },
+    {
+      "name": "Robertson and Zaragoza, 2009",
+      "type": "Concept"
+    },
+    {
+      "name": "Lin et al., 2021",
+      "type": "Person"
+    },
+    {
+      "name": "ProgramFC",
+      "type": "Method"
+    },
+    {
+      "name": "HOVER dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "DeBERTaV3-NLI",
+      "type": "Model"
+    },
+    {
+      "name": "two-hop claims",
+      "type": "Task"
+    },
+    {
+      "name": "three-hop claims",
+      "type": "Task"
+    },
+    {
+      "name": "four-hop claims",
+      "type": "Task"
+    },
+    {
+      "name": "ProgramFC",
+      "type": "Model"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "one-step prediction",
+      "type": "Method"
+    },
+    {
+      "name": "Wang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "HOVER 2-hop",
+      "type": "Dataset"
+    },
+    {
+      "name": "HOVER 3-hop",
+      "type": "Dataset"
+    },
+    {
+      "name": "HOVER 4-hop",
+      "type": "Dataset"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "ProgramFC",
+      "type": "Method"
+    },
+    {
+      "name": "One-step Retrieval",
+      "type": "Method"
+    },
+    {
+      "name": "HOVER (4-hop)",
+      "type": "Metric"
+    },
+    {
+      "name": "FEREOUS-S",
+      "type": "Dataset"
+    },
+    {
+      "name": "HOVER (2-hop)",
+      "type": "Dataset"
+    },
+    {
+      "name": "HOVER (3-hop)",
+      "type": "Dataset"
+    },
+    {
+      "name": "HOVER (4-hop)",
+      "type": "Dataset"
+    },
+    {
+      "name": "FEREOUS-S",
+      "type": "Dataset"
+    },
+    {
+      "name": "One-step Retrieval",
+      "type": "Method"
+    },
+    {
+      "name": "ProgramFC",
+      "type": "Model"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "FLAN-T5-small (80M parameters)",
+      "type": "Model"
+    },
+    {
+      "name": "FLAN-T5-XXL (11B)",
+      "type": "Model"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "BM25 retriever",
+      "type": "Model"
+    },
+    {
+      "name": "HOVER 4hop",
+      "type": "Dataset"
+    },
+    {
+      "name": "reasoning programs",
+      "type": "Concept"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "HOVER 2-hop dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "HOVER 3-hop dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "HOVER 4-hop dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Figure 7 of Appendix B",
+      "type": "Concept"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "HOVER 4-hop dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "HOVER",
+      "type": "Dataset"
+    },
+    {
+      "name": "Syntax error",
+      "type": "Metric"
+    },
+    {
+      "name": "Semantic error",
+      "type": "Metric"
+    },
+    {
+      "name": "Token",
+      "type": "Metric"
+    },
+    {
+      "name": "Structure",
+      "type": "Metric"
+    },
+    {
+      "name": "Subtask",
+      "type": "Metric"
+    },
+    {
+      "name": "Incorrect execution",
+      "type": "Metric"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Dataset"
+    },
+    {
+      "name": "Codex ( code-davinci-002 )",
+      "type": "Model"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "ProgramFC",
+      "type": "Method"
+    },
+    {
+      "name": "HOVER",
+      "type": "Dataset"
+    },
+    {
+      "name": "FEVEROUS",
+      "type": "Dataset"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "text-davinci-002",
+      "type": "Dataset"
+    },
+    {
+      "name": "Ouyang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wei et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Kojima et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Press et al.",
+      "type": "Person"
+    },
+    {
+      "name": "CoT",
+      "type": "Method"
+    },
+    {
+      "name": "ZS-CoT",
+      "type": "Method"
+    },
+    {
+      "name": "Self-Ask",
+      "type": "Method"
+    },
+    {
+      "name": "HOVER",
+      "type": "Dataset"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Model"
+    },
+    {
+      "name": "FEVEROUS",
+      "type": "Dataset"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Model"
+    },
+    {
+      "name": "CoT",
+      "type": "Method"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "HOVER",
+      "type": "Dataset"
+    },
+    {
+      "name": "FEVEROUS",
+      "type": "Dataset"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "fake news detection",
+      "type": "Task"
+    },
+    {
+      "name": "multi-modal fact-checking",
+      "type": "Task"
+    },
+    {
+      "name": "HOVER",
+      "type": "Dataset"
+    },
+    {
+      "name": "FEVEROUS",
+      "type": "Dataset"
+    },
+    {
+      "name": "Aristotle",
+      "type": "Person"
+    },
+    {
+      "name": "laptop",
+      "type": "Concept"
+    },
+    {
+      "name": "PROGRAMFC",
+      "type": "Method"
+    },
+    {
+      "name": "FLAN-T5",
+      "type": "Model"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "Codex",
+      "type": "Model"
+    },
+    {
+      "name": "LLMs",
+      "type": "Method"
+    },
+    {
+      "name": "National Science Foundation",
+      "type": "Organization"
+    },
+    {
+      "name": "Singapore's Ministry of Education",
+      "type": "Organization"
+    },
+    {
+      "name": "Alex Mei",
+      "type": "Person"
+    },
+    {
+      "name": "Xinyi Wang",
+      "type": "Person"
+    },
+    {
+      "name": "Danqing Wang",
+      "type": "Person"
+    },
+    {
+      "name": "Sharon Levy",
+      "type": "Person"
+    },
+    {
+      "name": "Gyuwan Kim",
+      "type": "Person"
+    },
+    {
+      "name": "UCSB NLP group",
+      "type": "Organization"
+    }
+  ],
+  "relations": [
+    {
+      "source": "PROGRAMFC",
+      "target": "Fact-Checking",
+      "relation": "proposes"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "Large Language Models",
+      "relation": "uses"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "In-context Learning",
+      "relation": "based_on"
+    },
+    {
+      "source": "automated fact-checking",
+      "target": "natural language processing",
+      "relation": "part_of"
+    },
+    {
+      "source": "Thorne and Vlachos, 2018",
+      "target": "automated fact-checking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Glockner et al., 2022",
+      "target": "automated fact-checking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Guo et al., 2022",
+      "target": "automated fact-checking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Jiang et al., 2020",
+      "target": "automated fact-checking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Nguyen et al., 2020",
+      "target": "automated fact-checking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Aly and Vlachos, 2022",
+      "target": "automated fact-checking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chen et al., 2022a",
+      "target": "automated fact-checking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "James Cameron",
+      "target": "Interstellar",
+      "relation": "authored_by"
+    },
+    {
+      "source": "mbzuai-nlp/ProgramFC",
+      "target": "automated fact-checking",
+      "relation": "applied_to"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "mbzuai-nlp/ProgramFC",
+      "relation": "proposes"
+    },
+    {
+      "source": "human fact-checker",
+      "target": "claim",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Figure 1",
+      "target": "step-by-step reasoning",
+      "relation": "based_on"
+    },
+    {
+      "source": "previous work",
+      "target": "single article setting",
+      "relation": "compared_with"
+    },
+    {
+      "source": "fact-checking system",
+      "target": "Explanability",
+      "relation": "part_of"
+    },
+    {
+      "source": "fact-checking system",
+      "target": "Data efficiency",
+      "relation": "part_of"
+    },
+    {
+      "source": "Zhou et al., 2019",
+      "target": "multi-step reasoning in fact-checking",
+      "relation": "proposes"
+    },
+    {
+      "source": "Zhong et al., 2020",
+      "target": "multi-step reasoning in fact-checking",
+      "relation": "proposes"
+    },
+    {
+      "source": "Aly and Vlachos, 2022",
+      "target": "multi-step reasoning in fact-checking",
+      "relation": "proposes"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "FactChecking",
+      "relation": "proposes"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "Program Generation",
+      "relation": "part_of"
+    },
+    {
+      "source": "Program Generation",
+      "target": "Codex",
+      "relation": "uses"
+    },
+    {
+      "source": "OpenBookQA",
+      "target": "neuro-symbolic method for verifying natural language claims",
+      "relation": "proposes"
+    },
+    {
+      "source": "language model (e.g., Codex, GPT-3)",
+      "target": "generating reasoning steps and knowledge queries",
+      "relation": "uses"
+    },
+    {
+      "source": "reasoning program",
+      "target": "functions linked to knowledge sources (Gold evidence, Wikipedia, Closed-book)",
+      "relation": "based_on"
+    },
+    {
+      "source": "Fact Checker",
+      "target": "James Cameron's birthplace forward (VERIFIED)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "QA Model",
+      "target": "film's director as Christopher Nolan (who is not Canadian)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Logical Reasoner",
+      "target": "conjunction and refutes the original claim",
+      "relation": "achieves"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "Large Language Models (LLMs)",
+      "relation": "uses"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "HOVER",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "FEVEROUS",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "seven few-shot fact-checking baselines",
+      "relation": "outperforms"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "weak models",
+      "relation": "applied_to"
+    },
+    {
+      "source": "FEVER",
+      "target": "Thorne et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "FEVER",
+      "target": "Jiang et al.",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Jiang et al.",
+      "target": "fact-checking complex claims",
+      "relation": "proposes"
+    },
+    {
+      "source": "Aly et al.",
+      "target": "fact-checking complex claims",
+      "relation": "proposes"
+    },
+    {
+      "source": "Zhou et al.",
+      "target": "reasoning over multiple pieces of evidence",
+      "relation": "uses"
+    },
+    {
+      "source": "Liu et al.",
+      "target": "reasoning over multiple pieces of evidence",
+      "relation": "uses"
+    },
+    {
+      "source": "Zhong et al.",
+      "target": "reasoning over multiple pieces of evidence",
+      "relation": "uses"
+    },
+    {
+      "source": "Nguyen et al.",
+      "target": "reasoning over multiple pieces of evidence",
+      "relation": "uses"
+    },
+    {
+      "source": "Barnabò et al.",
+      "target": "reasoning over multiple pieces of evidence",
+      "relation": "uses"
+    },
+    {
+      "source": "Graph-based models",
+      "target": "facilitate reasoning over multiple pieces of evidence",
+      "relation": "applied_to"
+    },
+    {
+      "source": "we propose an explainable, flexible, and data-efficient model",
+      "target": "generates reasoning graphs as explanations",
+      "relation": "achieves"
+    },
+    {
+      "source": "we propose an explainable, flexible, and data-efficient model",
+      "target": "utilizes incontext learning to enable few-shot learning",
+      "relation": "based_on"
+    },
+    {
+      "source": "Explanation Generation",
+      "target": "attention weights",
+      "relation": "uses"
+    },
+    {
+      "source": "Explanation Generation",
+      "target": "logic-based systems based on knowledge graphs",
+      "relation": "uses"
+    },
+    {
+      "source": "Explanation Generation",
+      "target": "summary of the retrieved relevant evidence",
+      "relation": "uses"
+    },
+    {
+      "source": "we",
+      "target": "reasoning programs",
+      "relation": "proposes"
+    },
+    {
+      "source": "Chain-of-Thought Reasoning",
+      "target": "Wei et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Chain-of-Thought Reasoning",
+      "target": "Kojima et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Chain-of-Thought Reasoning",
+      "target": "Wang et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "CoT",
+      "target": "Chain-of-Thought Reasoning",
+      "relation": "based_on"
+    },
+    {
+      "source": "program-guided reasoning",
+      "target": "chain-of-thought prompting",
+      "relation": "applied_to"
+    },
+    {
+      "source": "program-guided reasoning",
+      "target": "tool-augmented language models",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "fact-checking model F",
+      "relation": "proposes"
+    },
+    {
+      "source": "claim verification",
+      "target": "Pan et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "claim verification",
+      "target": "Wright et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Open-book setting",
+      "target": "Jiang et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Open-book setting",
+      "target": "Wadden et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Closed-book setting",
+      "target": "Lee et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "fact-checking",
+      "relation": "applied_to"
+    },
+    {
+      "source": "interpreter",
+      "target": "reasoning program P",
+      "relation": "uses"
+    },
+    {
+      "source": "interpreter",
+      "target": "claim C",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "f i",
+      "target": "A i",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Aggregating Reasoning Paths",
+      "target": "majority vote over all N predicted labels",
+      "relation": "uses"
+    },
+    {
+      "source": "Aggregating Reasoning Paths",
+      "target": "multiple methods of validation",
+      "relation": "based_on"
+    },
+    {
+      "source": "program generator",
+      "target": "Codex",
+      "relation": "trained_on"
+    },
+    {
+      "source": "program generator",
+      "target": "natural language into symbolic representations such as SQL or Python programs",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Codex",
+      "target": "D",
+      "relation": "trained_on"
+    },
+    {
+      "source": "V i = f i ( A i )",
+      "target": "Codex",
+      "relation": "applied_to"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "QUESTION",
+      "relation": "applied_to"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "VERIFY",
+      "relation": "uses"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "Open-book",
+      "relation": "applied_to"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "Closed-book",
+      "relation": "applied_to"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "answer generation framework",
+      "relation": "part_of"
+    },
+    {
+      "source": "retriever component",
+      "target": "answer generation framework",
+      "relation": "part_of"
+    },
+    {
+      "source": "gold evidence",
+      "target": "answer generation framework",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "retrieved evidence",
+      "target": "answer generation framework",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "open-book retrieval mode",
+      "target": "answer generation framework",
+      "relation": "applied_to"
+    },
+    {
+      "source": "closed-book retrieval mode",
+      "target": "answer generation framework",
+      "relation": "applied_to"
+    },
+    {
+      "source": "RAG",
+      "target": "answer generation framework",
+      "relation": "based_on"
+    },
+    {
+      "source": "question answering system",
+      "target": "answer generation framework",
+      "relation": "compared_with"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "HOVER",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "FEVEROUS",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "HOVER",
+      "target": "Wikipedia",
+      "relation": "uses"
+    },
+    {
+      "source": "FEVEROUS",
+      "target": "Wikipedia",
+      "relation": "uses"
+    },
+    {
+      "source": "Yang et al.",
+      "target": "HOVER",
+      "relation": "authored_by"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "BERT-FC",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "LisT5",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "RoBERTa-NLI",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "DeBERTaV3-NLI",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "MULTIVERS",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "FLAN-T5",
+      "relation": "applied_to"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "Codex",
+      "relation": "compared_with"
+    },
+    {
+      "source": "BERT-FC",
+      "target": "Soleimani et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "LisT5",
+      "target": "Jiang et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "RoBERTa-NLI",
+      "target": "Nie et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "DeBERTaV3-NLI",
+      "target": "He et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "MULTIVERS",
+      "target": "Wadden et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "LongFormer",
+      "target": "Beltagy et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "PROGRAMFC (IV)",
+      "target": "HOVER",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC (IV)",
+      "target": "FEVEROUS-S",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "few-shot fact-checking",
+      "target": "HOVER",
+      "relation": "applied_to"
+    },
+    {
+      "source": "few-shot fact-checking",
+      "target": "FEVEROUS-S",
+      "relation": "applied_to"
+    },
+    {
+      "source": "pretrained Transformers",
+      "target": "HOVER",
+      "relation": "compared_with"
+    },
+    {
+      "source": "pretrained Transformers",
+      "target": "FEVEROUS-S",
+      "relation": "compared_with"
+    },
+    {
+      "source": "FC/NLI fine-tuned models",
+      "target": "HOVER",
+      "relation": "compared_with"
+    },
+    {
+      "source": "FC/NLI fine-tuned models",
+      "target": "FEVEROUS-S",
+      "relation": "compared_with"
+    },
+    {
+      "source": "in-context learning models",
+      "target": "HOVER",
+      "relation": "compared_with"
+    },
+    {
+      "source": "in-context learning models",
+      "target": "FEVEROUS-S",
+      "relation": "compared_with"
+    },
+    {
+      "source": "trained_on",
+      "target": "BERT-FC",
+      "relation": "applied_to"
+    },
+    {
+      "source": "trained_on",
+      "target": "LisT5",
+      "relation": "applied_to"
+    },
+    {
+      "source": "evaluates_on",
+      "target": "PROGRAMFC",
+      "relation": "achieves"
+    },
+    {
+      "source": "uses",
+      "target": "BM25",
+      "relation": "part_of"
+    },
+    {
+      "source": "implemented_with",
+      "target": "Pyserini",
+      "relation": "based_on"
+    },
+    {
+      "source": "authored_by",
+      "target": "Robertson and Zaragoza, 2009",
+      "relation": "based_on"
+    },
+    {
+      "source": "authored_by",
+      "target": "Lin et al., 2021",
+      "relation": "based_on"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "HOVER dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "two-hop claims",
+      "relation": "outperforms"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "three-hop claims",
+      "relation": "outperforms"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "four-hop claims",
+      "relation": "outperforms"
+    },
+    {
+      "source": "DeBERTaV3-NLI",
+      "target": "two-hop claims",
+      "relation": "compared_with"
+    },
+    {
+      "source": "DeBERTaV3-NLI",
+      "target": "four-hop claims",
+      "relation": "applied_to"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "two-hop claims",
+      "relation": "part_of"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "FLAN-T5",
+      "relation": "uses"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "one-step prediction",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Wang et al.",
+      "target": "question answering",
+      "relation": "applied_to"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "ProgramFC",
+      "relation": "outperforms"
+    },
+    {
+      "source": "FLAN-T5-small",
+      "target": "HOVER 2-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-base",
+      "target": "HOVER 2-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-large",
+      "target": "HOVER 2-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-XL",
+      "target": "HOVER 2-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-XXL",
+      "target": "HOVER 2-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-small",
+      "target": "HOVER 3-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-base",
+      "target": "HOVER 3-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-large",
+      "target": "HOVER 3-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-XL",
+      "target": "HOVER 3-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-XXL",
+      "target": "HOVER 3-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-small",
+      "target": "HOVER 4-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-base",
+      "target": "HOVER 4-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-large",
+      "target": "HOVER 4-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-XL",
+      "target": "HOVER 4-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5-XXL",
+      "target": "HOVER 4-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "ProgramFC",
+      "relation": "compared_with"
+    },
+    {
+      "source": "One-step Retrieval",
+      "target": "ProgramFC",
+      "relation": "compared_with"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "HOVER (4-hop)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "HOVER (4-hop)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "One-step Retrieval",
+      "target": "FEREOUS-S",
+      "relation": "applied_to"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "FEREOUS-S",
+      "relation": "applied_to"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "One-step Retrieval",
+      "relation": "outperforms"
+    },
+    {
+      "source": "FEREOUS-S",
+      "target": "One-step Retrieval",
+      "relation": "achieves"
+    },
+    {
+      "source": "FEREOUS-S",
+      "target": "ProgramFC",
+      "relation": "achieves"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "FLAN-T5-small (80M parameters)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "FLAN-T5-XXL (11B)",
+      "relation": "achieves"
+    },
+    {
+      "source": "FLAN-T5-small (80M parameters)",
+      "target": "FLAN-T5-XXL (11B)",
+      "relation": "outperforms"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "one-step BM25 retriever",
+      "relation": "outperforms"
+    },
+    {
+      "source": "iterative retrieval guided by the reasoning program",
+      "target": "results",
+      "relation": "achieves"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "end-to-end models",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "human understanding and debugging",
+      "relation": "applied_to"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "Syntactic errors",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "Semantic errors",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "Incorrect execution",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Codex",
+      "target": "HOVER 4-hop dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "evaluates_on",
+      "target": "PROGRAMFC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "compared_with",
+      "target": "Codex ( code-davinci-002 )",
+      "relation": "compared_with"
+    },
+    {
+      "source": "compared_with",
+      "target": "FLAN-T5",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "HOVER",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "FEVEROUS",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "InstructGPT - Direct",
+      "target": "HOVER",
+      "relation": "achieves"
+    },
+    {
+      "source": "InstructGPT - ZS-CoT",
+      "target": "HOVER",
+      "relation": "achieves"
+    },
+    {
+      "source": "InstructGPT - CoT",
+      "target": "HOVER",
+      "relation": "achieves"
+    },
+    {
+      "source": "InstructGPT - Self-Ask",
+      "target": "HOVER",
+      "relation": "achieves"
+    },
+    {
+      "source": "InstructGPT - Direct",
+      "target": "FEVEROUS",
+      "relation": "achieves"
+    },
+    {
+      "source": "InstructGPT - ZS-CoT",
+      "target": "FEVEROUS",
+      "relation": "achieves"
+    },
+    {
+      "source": "InstructGPT - CoT",
+      "target": "FEVEROUS",
+      "relation": "achieves"
+    },
+    {
+      "source": "InstructGPT - Self-Ask",
+      "target": "FEVEROUS",
+      "relation": "achieves"
+    },
+    {
+      "source": "Codex",
+      "target": "HOVER",
+      "relation": "achieves"
+    },
+    {
+      "source": "Codex",
+      "target": "FEVEROUS",
+      "relation": "achieves"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "HOVER",
+      "relation": "achieves"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "FEVEROUS",
+      "relation": "achieves"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "HOVER",
+      "relation": "achieves"
+    },
+    {
+      "source": "ProgramFC",
+      "target": "FEVEROUS",
+      "relation": "achieves"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "text-davinci-002",
+      "relation": "part_of"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "Ouyang et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "CoT",
+      "target": "Wei et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "ZS-CoT",
+      "target": "Kojima et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Self-Ask",
+      "target": "Press et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Chain-of-thought prompting",
+      "target": "direct prompting",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chain-of-thought prompting",
+      "target": "PROGRAMFC",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chain-of-thought prompting",
+      "target": "HOVER 2-hop",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chain-of-thought prompting",
+      "target": "FEVEROUS",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chain-of-thought prompting",
+      "target": "HOVER 1",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "fact-checking",
+      "relation": "applied_to"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "HoVer",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "FeVeRous",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "explainability",
+      "relation": "part_of"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "end-to-end neural models",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "model size",
+      "relation": "achieves"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "learning efficiency",
+      "relation": "achieves"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "interpretability",
+      "relation": "achieves"
+    },
+    {
+      "source": "Codex",
+      "target": "PROGRAMFC",
+      "relation": "uses"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "fake news detection",
+      "relation": "applied_to"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "multi-modal fact-checking",
+      "relation": "applied_to"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "HOVER",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "FEVEROUS",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "Fact-checking real-world claims",
+      "relation": "applied_to"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "FLAN-T5",
+      "relation": "compared_with"
+    },
+    {
+      "source": "PROGRAMFC",
+      "target": "end-to-end fact-checking models",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Codex-based generator",
+      "target": "reasoning programs",
+      "relation": "proposes"
+    },
+    {
+      "source": "FLAN-T5",
+      "target": "computational time",
+      "relation": "achieves"
+    }
+  ]
+}

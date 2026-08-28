@@ -1,0 +1,425 @@
+[
+  {
+    "doc_id": "2303.08559v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "What is the performance of filter-then-rerank methods (w.o. ensemble) on 50-shot TACREV dataset?",
+    "answer": "72.3%",
+    "evidence_pages": "[9]",
+    "evidence_sources": "['Table']",
+    "answer_format": "Float"
+  },
+  {
+    "doc_id": "2303.08559v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "What is the performance of filter-then-rerank methods (w.o. ensemble) on 50-shot CONLL03 dataset?",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2303.08559v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "Repeat the instructions corresponding to the settings shown in red box of Figure 3 (left).",
+    "answer": "Identify the entities expressed by each sentence, and locate each entity to words in the sentence. The possible entity types are: [Type_1], [Type_2], ..., [Type_N]. If you do not find any entity in this sentence, just output ‘Answer: No entities found.’ ",
+    "evidence_pages": "[5, 16]",
+    "evidence_sources": "['Chart', 'Pure-text (Plain-text)']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2303.08559v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many datasets are used for experiments of this paper in all? Give me an integer.",
+    "answer": "9",
+    "evidence_pages": "[0]",
+    "evidence_sources": "['Pure-text (Plain-text)']",
+    "answer_format": "Int"
+  },
+  {
+    "doc_id": "2303.08559v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "Tell me the prompt template used for label 'Contact.Meet' in filter-then-rerank method of this work. ",
+    "answer": "The word {evt} triggers a MEET event: two or more entities come together at a single location and interact with one another face-to-face. ",
+    "evidence_pages": "[8, 29]",
+    "evidence_sources": "['Table', 'Pure-text (Plain-text)']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2303.08559v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "Tell me the prompt template used for label 'Contact.Meet' in purely LLM-based method of this work. ",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2303.08559v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "If I drop the green module shown in Figure 6,  what is the absolute percentage drop on 100-shot TACREV setting?",
+    "answer": "0.5%",
+    "evidence_pages": "[8, 9]",
+    "evidence_sources": "['Figure', 'Table']",
+    "answer_format": "Float"
+  },
+  {
+    "doc_id": "2303.05039v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many items in total of Amazon related datasets in the paper? Please write the answer in int format. ",
+    "answer": "8980",
+    "evidence_pages": "[4]",
+    "evidence_sources": "['Table']",
+    "answer_format": "Int"
+  },
+  {
+    "doc_id": "2303.05039v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many items in total of Shopee related datasets in the paper? Please write the answer in int format. ",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2303.05039v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "What is the average number of words per user used for the experiments in the dataset from which a data sample of a user's Receptiviti score is shown? Please write the answer in float format.",
+    "answer": "466.43",
+    "evidence_pages": "[4]",
+    "evidence_sources": "[]",
+    "answer_format": "Float"
+  },
+  {
+    "doc_id": "2303.05039v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "What is the average number of words per user used for the experiments in the dataset from which a data sample of a user's LIWC score is shown? Please write the answer in float format.",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2303.05039v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "What is the color of the personality vector in the soft-labled  personality embedding matrix that with the highest Receptiviti score for User A2GBIFL43U1LKJ?",
+    "answer": "Orange",
+    "evidence_pages": "[4, 5]",
+    "evidence_sources": "['Figure', 'Table', 'Pure-text (Plain-text)']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2303.05039v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "What are the personality scores of the data sample with extreme personality cases, in which the personality vector color is blue in the overall model structure? Please write down the answer in list format with ascending order, e.g., [\"1\",\"2\"]",
+    "answer": "['71.02', '75.38']",
+    "evidence_pages": "[5, 6]",
+    "evidence_sources": "['Pure-text (Plain-text)', 'Figure', 'Table']",
+    "answer_format": "List"
+  },
+  {
+    "doc_id": "2303.05039v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "What is the highest hit rate number in the dataset for the personality located furthest to the left in the distribution of personality traits figure?",
+    "answer": "0.833",
+    "evidence_pages": "[6, 8]",
+    "evidence_sources": "['Chart', 'Table', 'Pure-text (Plain-text)']",
+    "answer_format": "Float"
+  },
+  {
+    "doc_id": "2303.05039v2.pdf",
+    "doc_type": "Academic paper",
+    "question": "What is the evaluation metric that has highest number for the method located at the bottom of the model structure figure across the three datasets? Please write down the answer with string format.",
+    "answer": "H@10",
+    "evidence_pages": "[5, 8]",
+    "evidence_sources": "['Pure-text (Plain-text)', 'Table', 'Figure', 'Generalized-text (Layout)']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2023.acl-long.386.pdf",
+    "doc_type": "Academic paper",
+    "question": "What are the program execution function names with blue background in our proposed model in the first figure in the paper?  Please write down the answer in a list format with ascending alphabetical order, e.g., [\"a\",\"b\"]",
+    "answer": "['Fact Checker']",
+    "evidence_pages": "[2]",
+    "evidence_sources": "['Figure', 'Pure-text (Plain-text)']",
+    "answer_format": "List"
+  },
+  {
+    "doc_id": "2023.acl-long.386.pdf",
+    "doc_type": "Academic paper",
+    "question": "What are the program execution function names with grey background in our proposed model in the first figure in the paper?  Please write down the answer in a list format with ascending alphabetical order, e.g., [\"a\",\"b\"]",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2023.acl-long.386.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many prompts examples are shown in the paper's main body?",
+    "answer": "2",
+    "evidence_pages": "[4]",
+    "evidence_sources": "['Generalized-text (Layout)', 'Pure-text (Plain-text)']",
+    "answer_format": "Int"
+  },
+  {
+    "doc_id": "2023.acl-long.386.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many complete in-context examples are shown in the figure at the top of page 6985? Please write down the answer with integer format.",
+    "answer": "1",
+    "evidence_pages": "[5]",
+    "evidence_sources": "['Figure', 'Pure-text (Plain-text)']",
+    "answer_format": "Int"
+  },
+  {
+    "doc_id": "2023.acl-long.386.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many complete in-context examples are shown in the figure at the bottom of page 6985? Please write down the answer with float format.",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2023.acl-long.386.pdf",
+    "doc_type": "Academic paper",
+    "question": "Which type of semantic errors has the lowest total percentages in HOVER dataset?",
+    "answer": "Subtask",
+    "evidence_pages": "[8]",
+    "evidence_sources": "['Table', 'Pure-text (Plain-text)']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2023.acl-long.386.pdf",
+    "doc_type": "Academic paper",
+    "question": "Which type of semantic errors has the lowest total percentages in FEVER dataset?",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2023.acl-long.386.pdf",
+    "doc_type": "Academic paper",
+    "question": "What is the performance of the InstructGPT model with Self-Ask in the closed-book setting on the dataset with the highest ProgramFC retrieval recall at 10? Please write down the answer in float format with 1 decimal.",
+    "answer": "56.8",
+    "evidence_pages": "[7, 8]",
+    "evidence_sources": "['Pure-text (Plain-text)', 'Chart']",
+    "answer_format": "Float"
+  },
+  {
+    "doc_id": "2023.acl-long.386.pdf",
+    "doc_type": "Academic paper",
+    "question": "Please list the F1 scores for ProgramFC on different datasets with gold evidence in relation to Flan-T5-small, in descending order, with one decimal place. For example: [\"3.0\", \"2.0\"].",
+    "answer": "['64.3', '62.4', '62.2']",
+    "evidence_pages": "[7]",
+    "evidence_sources": "['Chart', 'Pure-text (Plain-text)']",
+    "answer_format": "List"
+  },
+  {
+    "doc_id": "2210.02442v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many figures convey similar messages as the first figure?",
+    "answer": "2",
+    "evidence_pages": "[2, 16, 20]",
+    "evidence_sources": "['Figure']",
+    "answer_format": "Int"
+  },
+  {
+    "doc_id": "2210.02442v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many strategies outperform the random selection baseline on CIFAR-10-LT?",
+    "answer": "4",
+    "evidence_pages": "[7]",
+    "evidence_sources": "['Pure-text (Plain-text)', 'Generalized-text (Layout)', 'Figure']",
+    "answer_format": "Int"
+  },
+  {
+    "doc_id": "2210.02442v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many strategies outperform the uniform sampling baseline on CIFAR-10-LT?",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2210.02442v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "What querying criteria yields the worst label diversity generally on all the datasets?",
+    "answer": "VAAL",
+    "evidence_pages": "[4, 17]",
+    "evidence_sources": "['Chart']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2210.02442v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many line plots are in this paper?",
+    "answer": "3",
+    "evidence_pages": "[8, 24]",
+    "evidence_sources": "['Chart']",
+    "answer_format": "Int"
+  },
+  {
+    "doc_id": "2210.02442v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "What are the optimizers used in this research?",
+    "answer": "SGD",
+    "evidence_pages": "[14, 15]",
+    "evidence_sources": "['Table']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2210.02442v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "What are the large language models used in this research?",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2210.02442v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "On the dataset map of PathMNIST, does the map by ground truth or pseudo-labels have a larger confidence variance?",
+    "answer": "ground truth",
+    "evidence_pages": "[22]",
+    "evidence_sources": "['Figure']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2210.02442v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "On the dataset map of DermaMNIST, does the map by ground truth or pseudo-labels have a larger confidence variance?",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2405.09818v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "Which figures include line plots in the paper?",
+    "answer": "['Figure 5', 'Figure 6']",
+    "evidence_pages": "[6, 7]",
+    "evidence_sources": "['Chart']",
+    "answer_format": "List"
+  },
+  {
+    "doc_id": "2405.09818v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "What do the green squares denote in Fig 1?",
+    "answer": "text tokens",
+    "evidence_pages": "[2]",
+    "evidence_sources": "['Figure', 'Pure-text (Plain-text)']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2405.09818v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "What do the red squares denote in Fig 1?",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2405.09818v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many pictures are used in the chat example figures, excluding the Appendix?",
+    "answer": "18",
+    "evidence_pages": "[3, 4, 5, 10, 11]",
+    "evidence_sources": "['Figure']",
+    "answer_format": "Int"
+  },
+  {
+    "doc_id": "2405.09818v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "How many subplots are related to obvious loss spikies?",
+    "answer": "1",
+    "evidence_pages": "[6, 7]",
+    "evidence_sources": "['Figure']",
+    "answer_format": "Int"
+  },
+  {
+    "doc_id": "2405.09818v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "Does llama-1 apply qknorm? Directly answer 'yse' or 'no'",
+    "answer": "no",
+    "evidence_pages": "[8]",
+    "evidence_sources": "['Table']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2405.09818v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "Does llama-3 apply qknorm?",
+    "answer": "Not answerable",
+    "evidence_pages": "[]",
+    "evidence_sources": "[]",
+    "answer_format": "None"
+  },
+  {
+    "doc_id": "2405.09818v1.pdf",
+    "doc_type": "Academic paper",
+    "question": "At which step, the loss spikes when without QK-norm?",
+    "answer": "150k",
+    "evidence_pages": "[6]",
+    "evidence_sources": "['Chart']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2305.14160v4.pdf",
+    "doc_type": "Academic paper",
+    "question": "Does the mean significance of information flow from the text part to label words always greater than the mean significance of information flow from label words to the target position? Answer 'yes' or 'no' directly.",
+    "answer": "No",
+    "evidence_pages": "[3, 4]",
+    "evidence_sources": "['Pure-text (Plain-text)', 'Chart']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2305.14160v4.pdf",
+    "doc_type": "Academic paper",
+    "question": "Does the  information flow from label words to the target position dominate in all layers? Answer 'yes' or 'no' directly.",
+    "answer": "No",
+    "evidence_pages": "[3, 4]",
+    "evidence_sources": "['Pure-text (Plain-text)', 'Chart']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2305.14160v4.pdf",
+    "doc_type": "Academic paper",
+    "question": "Does randomly isolating non-label words within the last 5 layers have almost no impact? Answer 'yes' or 'no' directly.",
+    "answer": "Yes",
+    "evidence_pages": "[4]",
+    "evidence_sources": "['Chart', 'Pure-text (Plain-text)']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2305.14160v4.pdf",
+    "doc_type": "Academic paper",
+    "question": "How much does the Anchor Re-weighting method improve the performance of vanilla ICL on average?",
+    "answer": "16.74",
+    "evidence_pages": "[7]",
+    "evidence_sources": "['Table']",
+    "answer_format": "Float"
+  },
+  {
+    "doc_id": "2305.14160v4.pdf",
+    "doc_type": "Academic paper",
+    "question": "Using anchor-only context compression, how much can GPT2-XL speed up on AGNews?",
+    "answer": "2.5x",
+    "evidence_pages": "[]",
+    "evidence_sources": "['Table']",
+    "answer_format": "Str"
+  },
+  {
+    "doc_id": "2305.14160v4.pdf",
+    "doc_type": "Academic paper",
+    "question": "What is the most confusing category of Abbreviation?",
+    "answer": "Description",
+    "evidence_pages": "[8]",
+    "evidence_sources": "['Chart', 'Pure-text (Plain-text)']",
+    "answer_format": "Str"
+  }
+]

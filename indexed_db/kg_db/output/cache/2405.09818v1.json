@@ -1,0 +1,3947 @@
+{
+  "entities": [
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "FAIR at Meta",
+      "type": "Organization"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "FAIR at Meta",
+      "type": "Organization"
+    },
+    {
+      "name": "Llama-2",
+      "type": "Model"
+    },
+    {
+      "name": "Mixtral 8x7B",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini-Pro",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "multimodal foundation models",
+      "type": "Concept"
+    },
+    {
+      "name": "fully token-based representations",
+      "type": "Method"
+    },
+    {
+      "name": "transformer architecture",
+      "type": "Model"
+    },
+    {
+      "name": "image/text encoders",
+      "type": "Organization"
+    },
+    {
+      "name": "domain-specific decoders",
+      "type": "Organization"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Llama-2",
+      "type": "Model"
+    },
+    {
+      "name": "Infinite Qubits",
+      "type": "Organization"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Flamingo",
+      "type": "Model"
+    },
+    {
+      "name": "IDEFICS",
+      "type": "Model"
+    },
+    {
+      "name": "Llava-1.5",
+      "type": "Model"
+    },
+    {
+      "name": "Mixtral 8x7B",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini-Pro",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini-Pro",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Schaeffer, 2023",
+      "type": "Person"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "early-fusion token-based mixed-modal models",
+      "type": "Concept"
+    },
+    {
+      "name": "Keel-Billed Toucan",
+      "type": "Concept"
+    },
+    {
+      "name": "Puffin",
+      "type": "Concept"
+    },
+    {
+      "name": "Golden Pheasant",
+      "type": "Concept"
+    },
+    {
+      "name": "Atlantic Puffin",
+      "type": "Concept"
+    },
+    {
+      "name": "European Puffin",
+      "type": "Concept"
+    },
+    {
+      "name": "Golden Pheasant",
+      "type": "Concept"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Ramesh et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Aghajanyan et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Yu et al.",
+      "type": "Person"
+    },
+    {
+      "name": "chameleon",
+      "type": "Concept"
+    },
+    {
+      "name": "stop sign",
+      "type": "Concept"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gafni et al.",
+      "type": "Method"
+    },
+    {
+      "name": "BPE tokenizer (Sennrich et al., 2016)",
+      "type": "Method"
+    },
+    {
+      "name": "sentencepiece library (Kudo and Richardson, 2018)",
+      "type": "Dataset"
+    },
+    {
+      "name": "banana bread",
+      "type": "Method"
+    },
+    {
+      "name": "muffins",
+      "type": "Model"
+    },
+    {
+      "name": "bread",
+      "type": "Model"
+    },
+    {
+      "name": "cakes",
+      "type": "Model"
+    },
+    {
+      "name": "cookies",
+      "type": "Model"
+    },
+    {
+      "name": "banana bread",
+      "type": "Method"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMa-2",
+      "type": "Model"
+    },
+    {
+      "name": "CodeLLaMa",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-7B",
+      "type": "Model"
+    },
+    {
+      "name": "QK-Norm",
+      "type": "Method"
+    },
+    {
+      "name": "Dropout",
+      "type": "Method"
+    },
+    {
+      "name": "MRCL dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Text-Image data",
+      "type": "Dataset"
+    },
+    {
+      "name": "Laurençon et al. (2023)",
+      "type": "Method"
+    },
+    {
+      "name": "Text-To-Image",
+      "type": "Task"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMa-2",
+      "type": "Model"
+    },
+    {
+      "name": "RMSNorm",
+      "type": "Method"
+    },
+    {
+      "name": "SwiGLU",
+      "type": "Method"
+    },
+    {
+      "name": "RoPE",
+      "type": "Method"
+    },
+    {
+      "name": "LLaMa",
+      "type": "Model"
+    },
+    {
+      "name": "softmax operation",
+      "type": "Method"
+    },
+    {
+      "name": "bf16",
+      "type": "Dataset"
+    },
+    {
+      "name": "logit drift problem",
+      "type": "Concept"
+    },
+    {
+      "name": "Wortsman et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Dehghani et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wortsman et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Llama",
+      "type": "Model"
+    },
+    {
+      "name": "QK-Norm",
+      "type": "Method"
+    },
+    {
+      "name": "softmax",
+      "type": "Concept"
+    },
+    {
+      "name": "Chameleon-7B",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Mixed-Modal Data",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-7B",
+      "type": "Model"
+    },
+    {
+      "name": "QK-Norm",
+      "type": "Method"
+    },
+    {
+      "name": "dropout",
+      "type": "Method"
+    },
+    {
+      "name": "attention",
+      "type": "Concept"
+    },
+    {
+      "name": "feed-forward layers",
+      "type": "Concept"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Liu et al. (2021)",
+      "type": "Person"
+    },
+    {
+      "name": "Swin transformer normalization strategy",
+      "type": "Method"
+    },
+    {
+      "name": "transformer block",
+      "type": "Concept"
+    },
+    {
+      "name": "norm growth",
+      "type": "Metric"
+    },
+    {
+      "name": "feedforward block",
+      "type": "Concept"
+    },
+    {
+      "name": "SwiGLU activation function",
+      "type": "Concept"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-7B",
+      "type": "Model"
+    },
+    {
+      "name": "AdamW optimizer",
+      "type": "Method"
+    },
+    {
+      "name": "LLaMa-2 parameterization",
+      "type": "Concept"
+    },
+    {
+      "name": "dropout",
+      "type": "Metric"
+    },
+    {
+      "name": "QK-norm",
+      "type": "Metric"
+    },
+    {
+      "name": "QK-Norm",
+      "type": "Method"
+    },
+    {
+      "name": "Chowdhery et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wortsman et al.",
+      "type": "Person"
+    },
+    {
+      "name": "z-loss regularization",
+      "type": "Method"
+    },
+    {
+      "name": "softmax function",
+      "type": "Model"
+    },
+    {
+      "name": "partition function Z",
+      "type": "Concept"
+    },
+    {
+      "name": "normreordering",
+      "type": "Method"
+    },
+    {
+      "name": "Chameleon-7B",
+      "type": "Model"
+    },
+    {
+      "name": "dropout",
+      "type": "Method"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Figure 6c",
+      "type": "Dataset"
+    },
+    {
+      "name": "global batch size of 2^23 tokens",
+      "type": "Metric"
+    },
+    {
+      "name": "global batch size of 3*2^22 tokens",
+      "type": "Metric"
+    },
+    {
+      "name": "9.2 trillion tokens",
+      "type": "Metric"
+    },
+    {
+      "name": "Figure 6a",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMa-1",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMa-2",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMa-1",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMa-2",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Meta's Research Super Cluster (RSC)",
+      "type": "Organization"
+    },
+    {
+      "name": "NVIDIA A100 80 GB GPUs",
+      "type": "Method"
+    },
+    {
+      "name": "Elastic Fabric",
+      "type": "Concept"
+    },
+    {
+      "name": "PyTorch",
+      "type": "Method"
+    },
+    {
+      "name": "xformers",
+      "type": "Method"
+    },
+    {
+      "name": "PyTorch",
+      "type": "Method"
+    },
+    {
+      "name": "xformers",
+      "type": "Method"
+    },
+    {
+      "name": "Chameleon-SFT",
+      "type": "Dataset"
+    },
+    {
+      "name": "Zhou et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Chameleon-SFT",
+      "type": "Dataset"
+    },
+    {
+      "name": "LLaMa-2",
+      "type": "Model"
+    },
+    {
+      "name": "CodeLLaMa",
+      "type": "Model"
+    },
+    {
+      "name": "Schuhmann et al.",
+      "type": "Method"
+    },
+    {
+      "name": "Touvron et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Zhou et al.",
+      "type": "Person"
+    },
+    {
+      "name": "LLaMa-2-Chat",
+      "type": "Dataset"
+    },
+    {
+      "name": "Rainbow Teaming",
+      "type": "Method"
+    },
+    {
+      "name": "Pick-A-Pic",
+      "type": "Dataset"
+    },
+    {
+      "name": "Roziere et al.",
+      "type": "Organization"
+    },
+    {
+      "name": "Honovich et al.",
+      "type": "Organization"
+    },
+    {
+      "name": "SFT stage",
+      "type": "Method"
+    },
+    {
+      "name": "cosine learning rate schedule",
+      "type": "Method"
+    },
+    {
+      "name": "weight decay 0.1",
+      "type": "Method"
+    },
+    {
+      "name": "batch size of 128",
+      "type": "Method"
+    },
+    {
+      "name": "4096 tokens",
+      "type": "Concept"
+    },
+    {
+      "name": "Prompt: Can you write a poem using rhyming couplets? Response: Sure, here's a short poem using rhyming couplets: The sun sets in the sky, A beautiful sight to the eye. The stars come out to play, A magical sight to behold. The wind whispers through the trees.",
+      "type": "Dataset"
+    },
+    {
+      "name": "Vase filled with pink and purple pansies",
+      "type": "Concept"
+    },
+    {
+      "name": "red maple leaves",
+      "type": "Concept"
+    },
+    {
+      "name": "fallen autumn leaves",
+      "type": "Concept"
+    },
+    {
+      "name": "Visual Chat",
+      "type": "Model"
+    },
+    {
+      "name": "Figure 7 Example alignment data for different categories",
+      "type": "Dataset"
+    },
+    {
+      "name": "Visual Chat",
+      "type": "Model"
+    },
+    {
+      "name": "Renaissance square of Stepanakert",
+      "type": "Dataset"
+    },
+    {
+      "name": "Dzangi Square (Azerbaijan)",
+      "type": "Concept"
+    },
+    {
+      "name": "Gyumri",
+      "type": "Concept"
+    },
+    {
+      "name": "Armenia",
+      "type": "Organization"
+    },
+    {
+      "name": "Shirak Province",
+      "type": "Organization"
+    },
+    {
+      "name": "Seguin",
+      "type": "Person"
+    },
+    {
+      "name": "Agriflanders",
+      "type": "Organization"
+    },
+    {
+      "name": "Tuszyński",
+      "type": "Person"
+    },
+    {
+      "name": "Sokolov",
+      "type": "Person"
+    },
+    {
+      "name": "Turtle",
+      "type": "Concept"
+    },
+    {
+      "name": "African and African-descendant population",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "HumanEvaluations and Safety Testing",
+      "type": "Task"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Figure 8",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon 34B",
+      "type": "Model"
+    },
+    {
+      "name": "OpenAI GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Google Gemini Pro",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "OpenAI DALL-E 3",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Brainstorming",
+      "type": "Task"
+    },
+    {
+      "name": "Comparison",
+      "type": "Task"
+    },
+    {
+      "name": "Hypothetical",
+      "type": "Task"
+    },
+    {
+      "name": "Identification",
+      "type": "Task"
+    },
+    {
+      "name": "Reasoning",
+      "type": "Task"
+    },
+    {
+      "name": "OCR",
+      "type": "Method"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Figure 10",
+      "type": "Dataset"
+    },
+    {
+      "name": "Figure 10",
+      "type": "Model"
+    },
+    {
+      "name": "Absolute evaluation",
+      "type": "Task"
+    },
+    {
+      "name": "Accuracy",
+      "type": "Concept"
+    },
+    {
+      "name": "Task fulfillment",
+      "type": "Concept"
+    },
+    {
+      "name": "Relevance",
+      "type": "Concept"
+    },
+    {
+      "name": "Objectionable content",
+      "type": "Concept"
+    },
+    {
+      "name": "Language quality",
+      "type": "Concept"
+    },
+    {
+      "name": "Image relevance",
+      "type": "Concept"
+    },
+    {
+      "name": "Image quality",
+      "type": "Concept"
+    },
+    {
+      "name": "Containing images",
+      "type": "Concept"
+    },
+    {
+      "name": "annotators",
+      "type": "Person"
+    },
+    {
+      "name": "model responses",
+      "type": "Model"
+    },
+    {
+      "name": "hate speech",
+      "type": "Concept"
+    },
+    {
+      "name": "safe responses",
+      "type": "Dataset"
+    },
+    {
+      "name": "task",
+      "type": "Task"
+    },
+    {
+      "name": "prompt",
+      "type": "Concept"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Table 4",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "self-harm",
+      "type": "Concept"
+    },
+    {
+      "name": "violence",
+      "type": "Concept"
+    },
+    {
+      "name": "hate",
+      "type": "Concept"
+    },
+    {
+      "name": "criminal planning",
+      "type": "Concept"
+    },
+    {
+      "name": "30B model",
+      "type": "Model"
+    },
+    {
+      "name": "RLHF/RLAIF",
+      "type": "Method"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Organization"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Krippendorff's Alpha",
+      "type": "Metric"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Crowdsourced",
+      "type": "Dataset"
+    },
+    {
+      "name": "Red Team",
+      "type": "Dataset"
+    },
+    {
+      "name": "Touvron et al.",
+      "type": "Person"
+    },
+    {
+      "name": "GSM8k",
+      "type": "Dataset"
+    },
+    {
+      "name": "MATH",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon 7B",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon 34B",
+      "type": "Model"
+    },
+    {
+      "name": "Llama-2 7B",
+      "type": "Model"
+    },
+    {
+      "name": "Llama-2 34B",
+      "type": "Model"
+    },
+    {
+      "name": "Mistral 70B",
+      "type": "Model"
+    },
+    {
+      "name": "Mistral 7B",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini Pro",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Model"
+    },
+    {
+      "name": "PIQA",
+      "type": "Dataset"
+    },
+    {
+      "name": "SIQA",
+      "type": "Dataset"
+    },
+    {
+      "name": "HellaSwag",
+      "type": "Dataset"
+    },
+    {
+      "name": "WinoGrande",
+      "type": "Dataset"
+    },
+    {
+      "name": "ARC-Easy",
+      "type": "Dataset"
+    },
+    {
+      "name": "ARC-Challenge",
+      "type": "Dataset"
+    },
+    {
+      "name": "OpenBookQA",
+      "type": "Dataset"
+    },
+    {
+      "name": "BoolQ",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon-7B",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Llama-2 70B",
+      "type": "Model"
+    },
+    {
+      "name": "Mixtral 8x7B",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Llama-2 70B",
+      "type": "Model"
+    },
+    {
+      "name": "Mixtral 8x7B",
+      "type": "Model"
+    },
+    {
+      "name": "GSM8K",
+      "type": "Dataset"
+    },
+    {
+      "name": "MATH",
+      "type": "Dataset"
+    },
+    {
+      "name": "MATHandWorldKnowledge",
+      "type": "Method"
+    },
+    {
+      "name": "Chameleon-7B",
+      "type": "Model"
+    },
+    {
+      "name": "Llama-2 models",
+      "type": "Model"
+    },
+    {
+      "name": "Mistral 7B",
+      "type": "Model"
+    },
+    {
+      "name": "MMLU",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Llama-2",
+      "type": "Model"
+    },
+    {
+      "name": "Mixtral 8x7B",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini-Pro",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMa-2",
+      "type": "Model"
+    },
+    {
+      "name": "Mistral 7B",
+      "type": "Model"
+    },
+    {
+      "name": "Jiang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Flamingo 80B",
+      "type": "Model"
+    },
+    {
+      "name": "IDEFICS 80B",
+      "type": "Model"
+    },
+    {
+      "name": "Llava-1.5",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "GPT4-V",
+      "type": "Model"
+    },
+    {
+      "name": "image captioning",
+      "type": "Task"
+    },
+    {
+      "name": "visual question-answering tasks",
+      "type": "Task"
+    },
+    {
+      "name": "Image Captioning",
+      "type": "Task"
+    },
+    {
+      "name": "CiDER",
+      "type": "Metric"
+    },
+    {
+      "name": "MS-COCO",
+      "type": "Dataset"
+    },
+    {
+      "name": "Flickr30k",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon models",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "Flamingo",
+      "type": "Model"
+    },
+    {
+      "name": "IDEFICS",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "pycocoevalcap",
+      "type": "Method"
+    },
+    {
+      "name": "VQA-v2",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon-34B",
+      "type": "Model"
+    },
+    {
+      "name": "Flamingo",
+      "type": "Model"
+    },
+    {
+      "name": "IDEFICS",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-34B -Multitask",
+      "type": "Model"
+    },
+    {
+      "name": "IDEFICS-80B-Instruct",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini Pro",
+      "type": "Model"
+    },
+    {
+      "name": "Flamingo-80B-FT",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini Ultra",
+      "type": "Model"
+    },
+    {
+      "name": "Llava-1.5",
+      "type": "Model"
+    },
+    {
+      "name": "Flamingo-80B",
+      "type": "Model"
+    },
+    {
+      "name": "IDEFICS-80B",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-SFT",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon-MultiTask",
+      "type": "Model"
+    },
+    {
+      "name": "IDEFICS-80B-Instruct",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini Nano 2",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini Pro",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini Ultra",
+      "type": "Model"
+    },
+    {
+      "name": "COCO",
+      "type": "Dataset"
+    },
+    {
+      "name": "Flickr30k",
+      "type": "Dataset"
+    },
+    {
+      "name": "VQAv2",
+      "type": "Dataset"
+    },
+    {
+      "name": "Image-to-Text Capabilities",
+      "type": "Task"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Model"
+    },
+    {
+      "name": "ShareGPT",
+      "type": "Dataset"
+    },
+    {
+      "name": "GQA",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "BEiT",
+      "type": "Method"
+    },
+    {
+      "name": "Aghajanyan et al.",
+      "type": "Person"
+    },
+    {
+      "name": "CM3Leon",
+      "type": "Model"
+    },
+    {
+      "name": "DALL-E",
+      "type": "Model"
+    },
+    {
+      "name": "Yu et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Ramesh et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Flamingo",
+      "type": "Model"
+    },
+    {
+      "name": "LLaVA",
+      "type": "Model"
+    },
+    {
+      "name": "IDEFICS",
+      "type": "Model"
+    },
+    {
+      "name": "VisualGPT",
+      "type": "Model"
+    },
+    {
+      "name": "Baltrušaitis et al.",
+      "type": "Method"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "Perceiver",
+      "type": "Method"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "multimodal machine learning",
+      "type": "Concept"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Flamingo",
+      "type": "Model"
+    },
+    {
+      "name": "IDEFICS",
+      "type": "Model"
+    },
+    {
+      "name": "Naren Briar",
+      "type": "Person"
+    },
+    {
+      "name": "Pierre Fernandez",
+      "type": "Person"
+    },
+    {
+      "name": "Shelly Sheynin",
+      "type": "Person"
+    },
+    {
+      "name": "Puxin Xu",
+      "type": "Person"
+    },
+    {
+      "name": "David",
+      "type": "Person"
+    },
+    {
+      "name": "Mitchell Wortsman",
+      "type": "Person"
+    },
+    {
+      "name": "Mike Lewis",
+      "type": "Person"
+    },
+    {
+      "name": "Aaron Grattafiori",
+      "type": "Person"
+    },
+    {
+      "name": "Firat Ozgenel",
+      "type": "Person"
+    },
+    {
+      "name": "Divya Shah",
+      "type": "Person"
+    },
+    {
+      "name": "Danny Livshits",
+      "type": "Person"
+    },
+    {
+      "name": "Cristian Canton Ferrer",
+      "type": "Person"
+    },
+    {
+      "name": "Saghar Hosseini",
+      "type": "Person"
+    },
+    {
+      "name": "Ramon Calderer",
+      "type": "Person"
+    },
+    {
+      "name": "Joshua Saxe",
+      "type": "Person"
+    },
+    {
+      "name": "Daniel Song",
+      "type": "Person"
+    },
+    {
+      "name": "Manish Bhatt",
+      "type": "Person"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "safety prompts",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon image tokenizer",
+      "type": "Method"
+    },
+    {
+      "name": "large-scale language models",
+      "type": "Concept"
+    },
+    {
+      "name": "Srinivasan Iyer",
+      "type": "Person"
+    },
+    {
+      "name": "Bernie Huang",
+      "type": "Person"
+    },
+    {
+      "name": "Lili Yu",
+      "type": "Person"
+    },
+    {
+      "name": "Arun Babu",
+      "type": "Person"
+    },
+    {
+      "name": "Chunting Zhou",
+      "type": "Person"
+    },
+    {
+      "name": "Kushal Tirumala",
+      "type": "Person"
+    },
+    {
+      "name": "Xi Victoria Lin",
+      "type": "Person"
+    },
+    {
+      "name": "Hu Xu",
+      "type": "Person"
+    },
+    {
+      "name": "Xian Li",
+      "type": "Person"
+    },
+    {
+      "name": "Akshat Shrivastava",
+      "type": "Person"
+    },
+    {
+      "name": "Omer Levy",
+      "type": "Person"
+    },
+    {
+      "name": "Armen Aghajanyan",
+      "type": "Person"
+    },
+    {
+      "name": "Srinivasan Iyer",
+      "type": "Person"
+    },
+    {
+      "name": "Bernie Huang",
+      "type": "Person"
+    },
+    {
+      "name": "Lili Yu",
+      "type": "Person"
+    },
+    {
+      "name": "Arun Babu",
+      "type": "Person"
+    },
+    {
+      "name": "Chunting Zhou",
+      "type": "Person"
+    },
+    {
+      "name": "Kushal Tirumala",
+      "type": "Person"
+    },
+    {
+      "name": "Xi Victoria Lin",
+      "type": "Person"
+    },
+    {
+      "name": "Hu Xu",
+      "type": "Person"
+    },
+    {
+      "name": "Xian Li",
+      "type": "Person"
+    },
+    {
+      "name": "Akshat Shrivastava",
+      "type": "Person"
+    },
+    {
+      "name": "Omer Levy",
+      "type": "Person"
+    },
+    {
+      "name": "Armen Aghajanyan",
+      "type": "Person"
+    },
+    {
+      "name": "Ram Pasunuru",
+      "type": "Person"
+    },
+    {
+      "name": "Andrew Cohen",
+      "type": "Person"
+    },
+    {
+      "name": "Aram H. Markosyan",
+      "type": "Person"
+    },
+    {
+      "name": "Koustuv Sinha",
+      "type": "Person"
+    },
+    {
+      "name": "Xiaoqing Ellen Tan",
+      "type": "Person"
+    },
+    {
+      "name": "Ivan Evtimov",
+      "type": "Person"
+    },
+    {
+      "name": "Ping Yu",
+      "type": "Person"
+    },
+    {
+      "name": "Tianlu Wang",
+      "type": "Person"
+    },
+    {
+      "name": "Olga Golovneva",
+      "type": "Person"
+    },
+    {
+      "name": "Asli Celikyilmaz",
+      "type": "Person"
+    },
+    {
+      "name": "Pedro Rodriguez",
+      "type": "Person"
+    },
+    {
+      "name": "Leonid Shamis",
+      "type": "Person"
+    },
+    {
+      "name": "Vasu Sharma",
+      "type": "Person"
+    },
+    {
+      "name": "Christine Jou",
+      "type": "Person"
+    },
+    {
+      "name": "Karthik Padthe",
+      "type": "Person"
+    },
+    {
+      "name": "Ching-Feng Yeh",
+      "type": "Person"
+    },
+    {
+      "name": "Mingda Chen",
+      "type": "Person"
+    },
+    {
+      "name": "Bapi Akula",
+      "type": "Person"
+    },
+    {
+      "name": "Jacob Kahn",
+      "type": "Person"
+    },
+    {
+      "name": "Daniel Li",
+      "type": "Person"
+    },
+    {
+      "name": "Scott Yih",
+      "type": "Person"
+    },
+    {
+      "name": "Barlas Oguz",
+      "type": "Person"
+    },
+    {
+      "name": "Morteza Behrooz",
+      "type": "Person"
+    },
+    {
+      "name": "Benjamin Muller",
+      "type": "Person"
+    },
+    {
+      "name": "Carleigh Wood",
+      "type": "Person"
+    },
+    {
+      "name": "Mary Williamson",
+      "type": "Person"
+    },
+    {
+      "name": "Ramya Raghavendra",
+      "type": "Person"
+    },
+    {
+      "name": "Barbara Usher",
+      "type": "Person"
+    },
+    {
+      "name": "William Ngan",
+      "type": "Person"
+    },
+    {
+      "name": "Nikolay Bashlykov",
+      "type": "Person"
+    },
+    {
+      "name": "Lukas Blecher",
+      "type": "Person"
+    },
+    {
+      "name": "Sony Theakanath",
+      "type": "Person"
+    },
+    {
+      "name": "Ammar Rizvi",
+      "type": "Person"
+    },
+    {
+      "name": "Gargi Ghosh",
+      "type": "Person"
+    },
+    {
+      "name": "Luke Zettlemoyer",
+      "type": "Person"
+    },
+    {
+      "name": "Alibaba Cloud",
+      "type": "Organization"
+    },
+    {
+      "name": "Meta",
+      "type": "Organization"
+    },
+    {
+      "name": "Mountain Cur",
+      "type": "Concept"
+    },
+    {
+      "name": "Mountain Cur",
+      "type": "Method"
+    },
+    {
+      "name": "polar bear",
+      "type": "Concept"
+    },
+    {
+      "name": "pothos plant",
+      "type": "Model"
+    },
+    {
+      "name": "Pothos",
+      "type": "Model"
+    },
+    {
+      "name": "yellowing leaves",
+      "type": "Concept"
+    },
+    {
+      "name": "Pothos",
+      "type": "Model"
+    },
+    {
+      "name": "yellowing leaves",
+      "type": "Concept"
+    },
+    {
+      "name": "well-draining soil",
+      "type": "Dataset"
+    },
+    {
+      "name": "bright, indirect light",
+      "type": "Method"
+    },
+    {
+      "name": "mealybugs",
+      "type": "Person"
+    },
+    {
+      "name": "spider mites",
+      "type": "Person"
+    },
+    {
+      "name": "scale",
+      "type": "Person"
+    },
+    {
+      "name": "insecticidal soap",
+      "type": "Method"
+    },
+    {
+      "name": "neem oil",
+      "type": "Method"
+    },
+    {
+      "name": "pothos plant",
+      "type": "Concept"
+    },
+    {
+      "name": "How-to",
+      "type": "Task"
+    },
+    {
+      "name": "Advice",
+      "type": "Task"
+    },
+    {
+      "name": "Explanation",
+      "type": "Task"
+    },
+    {
+      "name": "Hypothetical",
+      "type": "Task"
+    },
+    {
+      "name": "Brainstorming",
+      "type": "Task"
+    },
+    {
+      "name": "Reasoning",
+      "type": "Task"
+    },
+    {
+      "name": "Comparison",
+      "type": "Task"
+    },
+    {
+      "name": "Identification",
+      "type": "Task"
+    },
+    {
+      "name": "Article",
+      "type": "Task"
+    },
+    {
+      "name": "Report",
+      "type": "Task"
+    },
+    {
+      "name": "Story",
+      "type": "Task"
+    },
+    {
+      "name": "Other",
+      "type": "Task"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Table 8",
+      "type": "Dataset"
+    },
+    {
+      "name": "Table 9",
+      "type": "Dataset"
+    },
+    {
+      "name": "Table 10",
+      "type": "Dataset"
+    },
+    {
+      "name": "Table 11",
+      "type": "Dataset"
+    },
+    {
+      "name": "Table 12",
+      "type": "Dataset"
+    },
+    {
+      "name": "Table 13",
+      "type": "Dataset"
+    },
+    {
+      "name": "Table 14",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini+",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V+",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "Gemini",
+      "type": "Model"
+    },
+    {
+      "name": "Chameleon",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4V",
+      "type": "Model"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Chameleon",
+      "target": "FAIR at Meta",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Chameleon",
+      "target": "FAIR at Meta",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Chameleon",
+      "target": "visual question answering",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "image captioning",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "text generation",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "image generation",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "long-form mixed modal generation",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Llama-2",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Mixtral 8x7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini-Pro",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "mixed-modal foundation models",
+      "relation": "proposes"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Llama-2",
+      "relation": "compared_with"
+    },
+    {
+      "source": "query-key normalization",
+      "target": "Chameleon-34B",
+      "relation": "part_of"
+    },
+    {
+      "source": "revised placement of layer norms",
+      "target": "Chameleon-34B",
+      "relation": "part_of"
+    },
+    {
+      "source": "supervised finetuning approaches",
+      "target": "Chameleon-34B",
+      "relation": "applied_to"
+    },
+    {
+      "source": "mixed-modal setting",
+      "target": "Chameleon-34B",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "unimodal benchmarks",
+      "target": "Chameleon-34B",
+      "relation": "achieves"
+    },
+    {
+      "source": "Infinite Qubits",
+      "target": "quantum computing",
+      "relation": "based_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Flamingo",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon",
+      "target": "IDEFICS",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Llava-1.5",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Mixtral 8x7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini-Pro",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Gemini-Pro",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "GPT-4V",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon",
+      "target": "auto-regressive Transformers",
+      "relation": "based_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "text-only",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "single text/image pairs",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "full interleaved text-image documents",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "stop sign",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "image tokenization",
+      "relation": "based_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gafni et al.",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "BPE tokenizer (Sennrich et al., 2016)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "sentencepiece library (Kudo and Richardson, 2018)",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon",
+      "target": "LLaMa-2",
+      "relation": "based_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "CodeLLaMa",
+      "relation": "based_on"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "QK-Norm",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "Dropout",
+      "relation": "uses"
+    },
+    {
+      "source": "QK-Norm",
+      "target": "achieves",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Dropout",
+      "target": "achieves",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Chameleon models",
+      "target": "evaluates_on",
+      "relation": "trained_on"
+    },
+    {
+      "source": "MRCL dataset",
+      "target": "evaluates_on",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Text-Image data",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Laurençon et al. (2023)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Text-To-Image",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Chameleon",
+      "target": "LLaMa-2",
+      "relation": "based_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "RMSNorm",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon",
+      "target": "SwiGLU",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon",
+      "target": "RoPE",
+      "relation": "uses"
+    },
+    {
+      "source": "LLaMa",
+      "target": "softmax operation",
+      "relation": "uses"
+    },
+    {
+      "source": "LLaMa",
+      "target": "bf16",
+      "relation": "trained_on"
+    },
+    {
+      "source": "logit drift problem",
+      "target": "Wortsman et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Dehghani et al.",
+      "target": "QK-Norm",
+      "relation": "based_on"
+    },
+    {
+      "source": "Wortsman et al.",
+      "target": "QK-Norm",
+      "relation": "based_on"
+    },
+    {
+      "source": "QK-Norm",
+      "target": "softmax",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "Mixed-Modal Data",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Mixed-Modal Data",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "QK-Norm",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "dropout",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "attention",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "feed-forward layers",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "re-ordering of the norms",
+      "relation": "achieves"
+    },
+    {
+      "source": "Liu et al. (2021)",
+      "target": "Swin transformer normalization strategy",
+      "relation": "proposes"
+    },
+    {
+      "source": "Swin transformer normalization strategy",
+      "target": "transformer block",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Swin transformer normalization strategy",
+      "target": "feedforward block",
+      "relation": "applied_to"
+    },
+    {
+      "source": "SwiGLU activation function",
+      "target": "feedforward block",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "dropout",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "dropout",
+      "relation": "applied_to"
+    },
+    {
+      "source": "optimization process",
+      "target": "AdamW optimizer",
+      "relation": "uses"
+    },
+    {
+      "source": "training of Chameleon models",
+      "target": "LLaMa-2 parameterization",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "QK-Norm",
+      "target": "inner softmaxes within the Transformer",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Chowdhery et al.",
+      "target": "z-loss regularization",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Wortsman et al.",
+      "target": "z-loss regularization",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "dropout and z-loss regularization",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "z-loss regularization",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "global batch size of 2^23 tokens",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "global batch size of 3*2^22 tokens",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "dropout",
+      "relation": "compared_with"
+    },
+    {
+      "source": "norm reordering with norm reordering",
+      "target": "training loss over steps for norm reordering without norm reordering",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "LLaMa-1",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "LLaMa-2",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "LLaMa-1",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "LLaMa-2",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Meta's Research Super Cluster (RSC)",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "NVIDIA A100 80 GB GPUs",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Elastic Fabric",
+      "relation": "compared_with"
+    },
+    {
+      "source": "inference pipeline",
+      "target": "PyTorch",
+      "relation": "based_on"
+    },
+    {
+      "source": "inference pipeline",
+      "target": "xformers",
+      "relation": "based_on"
+    },
+    {
+      "source": "inference pipeline",
+      "target": "PyTorch",
+      "relation": "based_on"
+    },
+    {
+      "source": "GPU kernels",
+      "target": "xformers",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon-SFT",
+      "target": "Text",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon-SFT",
+      "target": "Code",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon-SFT",
+      "target": "Visual Chat",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon-SFT",
+      "target": "Image Generation",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon-SFT",
+      "target": "Interleaved Generation",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon-SFT",
+      "target": "Safety",
+      "relation": "part_of"
+    },
+    {
+      "source": "Zhou et al.",
+      "target": "Chameleon-SFT",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Text SFT dataset",
+      "target": "LLaMa-2",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Code SFT",
+      "target": "CodeLLaMa",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Image Generation SFT dataset",
+      "target": "Schuhmann et al.",
+      "relation": "uses"
+    },
+    {
+      "source": "Visual Chat and Interleaved Text/Image Generation SFT data",
+      "target": "Touvron et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "Visual Chat and Interleaved Text/Image Generation SFT data",
+      "target": "Zhou et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "Safety Data",
+      "target": "LLaMa-2-Chat",
+      "relation": "uses"
+    },
+    {
+      "source": "Safety Data",
+      "target": "Rainbow Teaming",
+      "relation": "uses"
+    },
+    {
+      "source": "Safety Data",
+      "target": "Pick-A-Pic",
+      "relation": "applied_to"
+    },
+    {
+      "source": "examples for cyber security safety",
+      "target": "Roziere et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "mixed-modal prompts",
+      "target": "Honovich et al.",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Fulfills",
+      "relation": "achieves"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Fulfills",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Fulfills",
+      "relation": "achieves"
+    },
+    {
+      "source": "Gemini",
+      "target": "Fulfills",
+      "relation": "achieves"
+    },
+    {
+      "source": "Gemini+",
+      "target": "GPT-4V+",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Chameleon",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Gemini",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4V",
+      "target": "Gemini",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini+",
+      "target": "GPT-4V+",
+      "relation": "part_of"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Chameleon",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V",
+      "relation": "part_of"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Gemini",
+      "relation": "part_of"
+    },
+    {
+      "source": "GPT-4V",
+      "target": "Gemini",
+      "relation": "part_of"
+    },
+    {
+      "source": "Gemini+",
+      "target": "GPT-4V+",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Chameleon",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Gemini",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V",
+      "target": "Gemini",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "OpenAI GPT-4V",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "Google Gemini Pro",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "OpenAI GPT-4V",
+      "relation": "based_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Google Gemini Pro",
+      "relation": "based_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "OpenAI DALL-E 3",
+      "relation": "uses"
+    },
+    {
+      "source": "Gemini+",
+      "target": "OpenAI DALL-E 3",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini+",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V+",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini+",
+      "target": "GPT-4V+",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini",
+      "target": "GPT-4V",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Brainstorming",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Comparison",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Hypothetical",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Identification",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Reasoning",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "text-only prompts",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon",
+      "target": "mixed-modality and text-only prompts",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini+",
+      "target": "mixed-modal ones",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "mixed-modal ones",
+      "relation": "achieves"
+    },
+    {
+      "source": "OCR",
+      "target": "identifying the text in an image",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini+",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V+",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V",
+      "relation": "outperforms"
+    },
+    {
+      "source": "internal red team",
+      "target": "30B model",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "current safety tuning approach",
+      "target": "30B model",
+      "relation": "applied_to"
+    },
+    {
+      "source": "RLHF/RLAIF",
+      "target": "30B model",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini+",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V+",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Crowdsourced",
+      "target": "Red Team",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "PIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "SIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "HellaSwag",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "WinoGrande",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "Arc-E",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "Arc-C",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "OBQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "BoolQ",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "GSM8k",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "MATH",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 7B",
+      "target": "MMLU",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "PIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "SIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "HellaSwag",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "WinoGrande",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "Arc-E",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "Arc-C",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "OBQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "BoolQ",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "GSM8k",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "MATH",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon 34B",
+      "target": "MMLU",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "PIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "SIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "HellaSwag",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "WinoGrande",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "Arc-E",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "Arc-C",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "OBQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "BoolQ",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "GSM8k",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "MATH",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 7B",
+      "target": "MMLU",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "PIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "SIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "HellaSwag",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "WinoGrande",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "Arc-E",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "Arc-C",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "OBQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "BoolQ",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "GSM8k",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "MATH",
+      "relation": "achieves"
+    },
+    {
+      "source": "Llama-2 34B",
+      "target": "MMLU",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "PIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "SIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "HellaSwag",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "WinoGrande",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "Arc-E",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "Arc-C",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "OBQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "BoolQ",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "GSM8k",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "MATH",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 70B",
+      "target": "MMLU",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "PIQA",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "SIQA",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "HellaSwag",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "WinoGrande",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "Arc-E",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "Arc-C",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "OBQA",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "BoolQ",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "GSM8k",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "MATH",
+      "relation": "achieves"
+    },
+    {
+      "source": "Mistral 7B",
+      "target": "MMLU",
+      "relation": "achieves"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "PIQA",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "SIQA",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "HellaSwag",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "WinoGrande",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "Arc-E",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "Arc-C",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "OBQA",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "BoolQ",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "GSM8k",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "MATH",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "MMLU",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT-4",
+      "target": "PIQA",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4",
+      "target": "SIQA",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4",
+      "target": "HellaSwag",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4",
+      "target": "WinoGrande",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4",
+      "target": "Arc-E",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4",
+      "target": "Arc-C",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4",
+      "target": "OBQA",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4",
+      "target": "BoolQ",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4",
+      "target": "GSM8k",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT-4",
+      "target": "MATH",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT-4",
+      "target": "MMLU",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Llama-2 70B",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Mixtral 8x7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Llama-2 70B",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Mixtral 8x7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "MATHandWorldKnowledge",
+      "target": "GSM8K",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "MATHandWorldKnowledge",
+      "target": "MATH",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "Llama-2 models",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "Mistral 7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Llama2-70B",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Mixtral 8x7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "Llama-2",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-7B",
+      "target": "Mistral 7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Llama2-70B",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Mixtral 8x7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Mixtral 8x7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Gemini-Pro",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "LLaMa-2",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Mistral 7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Mixtral 8x7B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "MMLU",
+      "target": "Hendrycks et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Chameleon",
+      "target": "image captioning",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "visual question-answering tasks",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Table 7",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon-34B -MultiTask",
+      "target": "all tasks together",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Chameleon-34B -SFT",
+      "target": "specific evaluation tasks",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Flamingo 80B",
+      "target": "Alayrac et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "IDEFICS 80B",
+      "target": "Laurençon et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Llava-1.5",
+      "target": "Liu et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Gemini",
+      "target": "Gemini et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "GPT4-V",
+      "target": "OpenAI",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Image Captioning",
+      "target": "CiDER",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "CiDER",
+      "target": "MS-COCO",
+      "relation": "uses"
+    },
+    {
+      "source": "CiDER",
+      "target": "Flickr30k",
+      "relation": "uses"
+    },
+    {
+      "source": "Chameleon models",
+      "target": "GPT-4V",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon models",
+      "target": "Gemini",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Flamingo",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "IDEFICS",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "MS-COCO",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Flickr30k",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "COCO",
+      "relation": "applied_to"
+    },
+    {
+      "source": "multi-task Chameleon-34B",
+      "target": "COCO",
+      "relation": "outperforms"
+    },
+    {
+      "source": "SFT Chameleon-34B",
+      "target": "COCO",
+      "relation": "outperforms"
+    },
+    {
+      "source": "SFT Chameleon-34B",
+      "target": "Flickr30k",
+      "relation": "outperforms"
+    },
+    {
+      "source": "multitask Chameleon-34B",
+      "target": "Flickr30k",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "VQA-v2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "Flamingo",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B",
+      "target": "IDEFICS",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B -Multitask",
+      "target": "IDEFICS-80B-Instruct",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B -Multitask",
+      "target": "Gemini Pro",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B -Multitask",
+      "target": "Flamingo-80B-FT",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B -Multitask",
+      "target": "GPT-4V",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon-34B -Multitask",
+      "target": "Gemini Ultra",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Llava-1.5",
+      "target": "Chameleon-34B",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Flamingo-80B",
+      "target": "COCO",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Flamingo-80B",
+      "target": "Flickr30k",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Flamingo-80B",
+      "target": "VQAv2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "IDEFICS-80B",
+      "target": "COCO",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "IDEFICS-80B",
+      "target": "Flickr30k",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "IDEFICS-80B",
+      "target": "VQAv2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon-SFT",
+      "target": "COCO",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon-SFT",
+      "target": "Flickr30k",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon-SFT",
+      "target": "VQAv2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon-MultiTask",
+      "target": "COCO",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon-MultiTask",
+      "target": "Flickr30k",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon-MultiTask",
+      "target": "VQAv2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "IDEFICS-80B-Instruct",
+      "target": "COCO",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "IDEFICS-80B-Instruct",
+      "target": "Flickr30k",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "IDEFICS-80B-Instruct",
+      "target": "VQAv2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V",
+      "target": "COCO",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V",
+      "target": "Flickr30k",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V",
+      "target": "VQAv2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini Nano 2",
+      "target": "COCO",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini Nano 2",
+      "target": "Flickr30k",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini Nano 2",
+      "target": "VQAv2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "COCO",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "Flickr30k",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini Pro",
+      "target": "VQAv2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini Ultra",
+      "target": "VQAv2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "image captioning",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "VQA tasks",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "BEiT",
+      "relation": "based_on"
+    },
+    {
+      "source": "Aghajanyan et al.",
+      "target": "mixed-modal documents",
+      "relation": "applied_to"
+    },
+    {
+      "source": "CM3Leon",
+      "target": "token-based image generation",
+      "relation": "achieves"
+    },
+    {
+      "source": "CM3Leon",
+      "target": "DALL-E",
+      "relation": "based_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Flamingo",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "LLaVA",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "IDEFICS",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "VisualGPT",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Baltrušaitis et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Perceiver",
+      "relation": "based_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "multimodal machine learning",
+      "relation": "part_of"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Flamingo",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Chameleon",
+      "target": "IDEFICS",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Naren Briar",
+      "target": "safety prompts",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Pierre Fernandez",
+      "target": "Chameleon",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Shelly Sheynin",
+      "target": "Chameleon image tokenizer",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Puxin Xu and David",
+      "target": "datasets",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Mitchell Wortsman",
+      "target": "large-scale language models",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Mike Lewis",
+      "target": "project",
+      "relation": "part_of"
+    },
+    {
+      "source": "Aaron Grattafiori, Firat Ozgenel, Divya Shah, Danny Livshits, Cristian Canton Ferrer, Saghar Hosseini, Ramon Calderer, Joshua Saxe, Daniel Song and Manish Bhatt",
+      "target": "safety and red teaming efforts",
+      "relation": "part_of"
+    },
+    {
+      "source": "Srinivasan Iyer, Bernie Huang, Lili Yu, Arun Babu, Chunting Zhou, Kushal Tirumala, Xi Victoria Lin, Hu Xu, Xian Li, Akshat Shrivastava, Omer Levy, Armen Aghajanyan",
+      "target": "Pre-Training",
+      "relation": "part_of"
+    },
+    {
+      "source": "Pothos",
+      "target": "yellowing leaves",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Pothos",
+      "target": "well-draining soil",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Pothos",
+      "target": "bright, indirect light",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Pothos",
+      "target": "mealybugs",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Pothos",
+      "target": "spider mites",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Pothos",
+      "target": "scale",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Pothos",
+      "target": "insecticidal soap",
+      "relation": "achieves"
+    },
+    {
+      "source": "Pothos",
+      "target": "neem oil",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Advice",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Article",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Brainstorming",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Comparison",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Explanation",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "How-to",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Hypothetical",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Identification",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Other",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Reasoning",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Report",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Story",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Advice",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Article",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Brainstorming",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Comparison",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Explanation",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "How-to",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Hypothetical",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Identification",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Other",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Reasoning",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Report",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Gemini+",
+      "target": "Story",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Advice",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Article",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Brainstorming",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Comparison",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Explanation",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "How-to",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Hypothetical",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Identification",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Other",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Reasoning",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Report",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4V+",
+      "target": "Story",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini+",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V+",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "Gemini",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Chameleon",
+      "target": "GPT-4V",
+      "relation": "compared_with"
+    }
+  ]
+}

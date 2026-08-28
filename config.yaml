@@ -1,0 +1,63 @@
+neo4j:
+  uri: bolt://localhost:7687
+  user: neo4j
+  database: neo4j
+  use_apoc: false
+  # password comes from .env (NEO4J_PASSWORD)
+
+embedding:                      # local SGLang embedder
+  url: http://127.0.0.1:30001/v1
+  model: Qwen/Qwen3-Embedding-4B
+  dim: 2560
+
+rerank:                         # rerank.py (re-scores vector candidates)
+  enabled: true
+  url: http://127.0.0.1:30002/v1
+  model: Qwen/Qwen3-Reranker-4B
+  top_n: 20      # candidates pulled from vector search
+  top_k: 5       # kept after reranking (what the LLM sees)
+
+llm:                            # text model for KG extraction
+  base_url: http://127.0.0.1:30000/v1
+  model: Qwen/Qwen3.5-4B
+
+
+workers: 4                      # shared concurrency for LLM-bound work:
+                                # kg extraction, graphrag concept extraction, eval questions
+
+vectordb:                       # build_chroma.py
+  chroma_dir: ./indexed_db/chroma_db
+  collection: articles
+  chunk_size: 1200
+  chunk_overlap: 100
+  batch_size: 20
+
+kg:                             # build_kg.py + kg/extract_kg.py
+  output_dir: ./indexed_db/kg_db/output
+  chunk_size: 1200
+  chunk_overlap: 200
+  temperature: 0.0
+  viz_limit: 200
+
+parser:                         # parser.py
+  docs_dir: ./eval_dataset/documents
+  cache_dir: ./indexed_db/parsed
+  page_break: "<!-- PAGE BREAK -->"
+  vlm_url: http://127.0.0.1:30000/v1
+  vlm_model: Qwen/Qwen3.5-4B
+  prompt: "You are an assistant tasked with summarizing tables, images and text for retrieval. These summaries will be embedded and used to retrieve the raw content. Give a concise summary of the table, text or image that is well optimized for retrieval."
+  picture_area_threshold: 0.0
+  do_ocr: false      # OCR off by default (faster); born-digital PDFs have a text layer
+  skip_references: true   # drop the References/Bibliography section (citation lists are QA noise)
+
+
+
+graphrag:                       # graphrag/ (chunk-similarity graph + traversal RAG)
+  working_dir: ./indexed_db/graphrag
+  chunk_size: 1000
+  chunk_overlap: 200
+  edges_threshold: 0.65          # min cosine similarity to create an edge (Qwen embeds top out ~0.75; 0.8 gives no edges)
+  retrieve_k: 5                 # seed nodes pulled from vector search
+  alpha: 0.7                    # edge weight: similarity term
+  beta: 0.3                     # edge weight: shared-concept term
+  max_context_length: 4000

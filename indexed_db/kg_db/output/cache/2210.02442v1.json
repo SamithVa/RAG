@@ -1,0 +1,3459 @@
+{
+  "entities": [
+    {
+      "name": "Liangyu Chen",
+      "type": "Person"
+    },
+    {
+      "name": "Yutong Bai",
+      "type": "Person"
+    },
+    {
+      "name": "Siyu Huang",
+      "type": "Person"
+    },
+    {
+      "name": "Yongyi Lu",
+      "type": "Person"
+    },
+    {
+      "name": "Bihan Wen",
+      "type": "Person"
+    },
+    {
+      "name": "Alan L. Yuille",
+      "type": "Person"
+    },
+    {
+      "name": "Zongwei Zhou",
+      "type": "Person"
+    },
+    {
+      "name": "Nanyang Technological University",
+      "type": "Organization"
+    },
+    {
+      "name": "Johns Hopkins University",
+      "type": "Organization"
+    },
+    {
+      "name": "Harvard University",
+      "type": "Organization"
+    },
+    {
+      "name": "Liangyu Chen",
+      "type": "Person"
+    },
+    {
+      "name": "Yutong Bai",
+      "type": "Person"
+    },
+    {
+      "name": "Siyu Huang",
+      "type": "Person"
+    },
+    {
+      "name": "Yongyi Lu",
+      "type": "Person"
+    },
+    {
+      "name": "Bihan Wen",
+      "type": "Person"
+    },
+    {
+      "name": "Alan L. Yuille",
+      "type": "Person"
+    },
+    {
+      "name": "Zongwei Zhou",
+      "type": "Person"
+    },
+    {
+      "name": "Nanyang Technological University",
+      "type": "Organization"
+    },
+    {
+      "name": "Johns Hopkins University",
+      "type": "Organization"
+    },
+    {
+      "name": "Harvard University",
+      "type": "Organization"
+    },
+    {
+      "name": "Active Learning",
+      "type": "Method"
+    },
+    {
+      "name": "Contrastive Learning",
+      "type": "Method"
+    },
+    {
+      "name": "CIFAR-10-LT",
+      "type": "Dataset"
+    },
+    {
+      "name": "Colon Pathology",
+      "type": "Dataset"
+    },
+    {
+      "name": "Abdominal CT",
+      "type": "Dataset"
+    },
+    {
+      "name": "Blood Cell Microscope",
+      "type": "Dataset"
+    },
+    {
+      "name": "Cold Start Problem",
+      "type": "Concept"
+    },
+    {
+      "name": "CSVAL",
+      "type": "Method"
+    },
+    {
+      "name": "Mark Twain",
+      "type": "Person"
+    },
+    {
+      "name": "Mark Twain",
+      "type": "Person"
+    },
+    {
+      "name": "CSVAL",
+      "type": "Method"
+    },
+    {
+      "name": "cold start problem",
+      "type": "Concept"
+    },
+    {
+      "name": "recommender systems",
+      "type": "Task"
+    },
+    {
+      "name": "natural language processing",
+      "type": "Task"
+    },
+    {
+      "name": "computer vision",
+      "type": "Task"
+    },
+    {
+      "name": "active learning",
+      "type": "Method"
+    },
+    {
+      "name": "medical imaging applications",
+      "type": "Dataset"
+    },
+    {
+      "name": "natural imaging application",
+      "type": "Dataset"
+    },
+    {
+      "name": "Zongwei Zhou",
+      "type": "Person"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Metric"
+    },
+    {
+      "name": "Entropy",
+      "type": "Metric"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Random",
+      "type": "Method"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Random",
+      "type": "Method"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "AUC",
+      "type": "Metric"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Random",
+      "type": "Method"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Metric"
+    },
+    {
+      "name": "Margin",
+      "type": "Metric"
+    },
+    {
+      "name": "Coreset",
+      "type": "Dataset"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Metric"
+    },
+    {
+      "name": "Random",
+      "type": "Concept"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Random",
+      "type": "Method"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Random",
+      "type": "Method"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "AUC",
+      "type": "Metric"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Random",
+      "type": "Method"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Metric"
+    },
+    {
+      "name": "Margin",
+      "type": "Metric"
+    },
+    {
+      "name": "Coreset",
+      "type": "Dataset"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Metric"
+    },
+    {
+      "name": "Random selection",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "K-means clustering",
+      "type": "Model"
+    },
+    {
+      "name": "Table 1",
+      "type": "Dataset"
+    },
+    {
+      "name": "Table 2",
+      "type": "Dataset"
+    },
+    {
+      "name": "Contrastive learning",
+      "type": "Method"
+    },
+    {
+      "name": "Dataset Maps",
+      "type": "Model"
+    },
+    {
+      "name": "instance discrimination",
+      "type": "Concept"
+    },
+    {
+      "name": "[48]",
+      "type": "Method"
+    },
+    {
+      "name": "[26]",
+      "type": "Method"
+    },
+    {
+      "name": "Systematic ablation experiments",
+      "type": "Method"
+    },
+    {
+      "name": "contrastive learning",
+      "type": "Concept"
+    },
+    {
+      "name": "pseudolabels in clustering",
+      "type": "Concept"
+    },
+    {
+      "name": "instance discrimination",
+      "type": "Concept"
+    },
+    {
+      "name": "active querying strategy",
+      "type": "Method"
+    },
+    {
+      "name": "Colon Pathology",
+      "type": "Dataset"
+    },
+    {
+      "name": "Abdominal CT",
+      "type": "Dataset"
+    },
+    {
+      "name": "Blood Cell Microscope",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10-LT",
+      "type": "Dataset"
+    },
+    {
+      "name": "cold start problem",
+      "type": "Concept"
+    },
+    {
+      "name": "medical image analysis",
+      "type": "Task"
+    },
+    {
+      "name": "computer vision",
+      "type": "Task"
+    },
+    {
+      "name": "vision active learning",
+      "type": "Method"
+    },
+    {
+      "name": "active learning procedure",
+      "type": "Method"
+    },
+    {
+      "name": "image classification",
+      "type": "Task"
+    },
+    {
+      "name": "Yuan et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Lang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Pourahmadi et al.",
+      "type": "Person"
+    },
+    {
+      "name": "K-center algorithm",
+      "type": "Method"
+    },
+    {
+      "name": "K-means clustering algorithm",
+      "type": "Method"
+    },
+    {
+      "name": "cold start problem",
+      "type": "Concept"
+    },
+    {
+      "name": "active learning",
+      "type": "Task"
+    },
+    {
+      "name": "self-supervision",
+      "type": "Method"
+    },
+    {
+      "name": "biased query",
+      "type": "Concept"
+    },
+    {
+      "name": "outlier query",
+      "type": "Concept"
+    },
+    {
+      "name": "label diversity",
+      "type": "Concept"
+    },
+    {
+      "name": "contrastive learning",
+      "type": "Method"
+    },
+    {
+      "name": "K-means algorithms",
+      "type": "Method"
+    },
+    {
+      "name": "Dataset Maps",
+      "type": "Model"
+    },
+    {
+      "name": "K-means clustering",
+      "type": "Method"
+    },
+    {
+      "name": "active learning",
+      "type": "Task"
+    },
+    {
+      "name": "K-means clustering",
+      "type": "Method"
+    },
+    {
+      "name": "MoCo v2",
+      "type": "Model"
+    },
+    {
+      "name": "SimCLR",
+      "type": "Method"
+    },
+    {
+      "name": "BYOL",
+      "type": "Method"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Random",
+      "type": "Method"
+    },
+    {
+      "name": "Random",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Ours",
+      "type": "Method"
+    },
+    {
+      "name": "adipose",
+      "type": "Dataset"
+    },
+    {
+      "name": "background",
+      "type": "Dataset"
+    },
+    {
+      "name": "debris",
+      "type": "Dataset"
+    },
+    {
+      "name": "lymphocytes",
+      "type": "Dataset"
+    },
+    {
+      "name": "mucus",
+      "type": "Dataset"
+    },
+    {
+      "name": "muscle",
+      "type": "Dataset"
+    },
+    {
+      "name": "mucosa",
+      "type": "Dataset"
+    },
+    {
+      "name": "stroma",
+      "type": "Dataset"
+    },
+    {
+      "name": "epithelium",
+      "type": "Dataset"
+    },
+    {
+      "name": "Ours",
+      "type": "Method"
+    },
+    {
+      "name": "K-means",
+      "type": "Method"
+    },
+    {
+      "name": "MoCo v2",
+      "type": "Method"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10-LT",
+      "type": "Dataset"
+    },
+    {
+      "name": "Dataset Map",
+      "type": "Method"
+    },
+    {
+      "name": "Criterion #1",
+      "type": "Concept"
+    },
+    {
+      "name": "active learning setting",
+      "type": "Task"
+    },
+    {
+      "name": "instance discrimination task",
+      "type": "Task"
+    },
+    {
+      "name": "[12, 48]",
+      "type": "Method"
+    },
+    {
+      "name": "cosine similarity",
+      "type": "Concept"
+    },
+    {
+      "name": "Dataset Maps",
+      "type": "Method"
+    },
+    {
+      "name": "Easy-to-learn data selection strategy",
+      "type": "Method"
+    },
+    {
+      "name": "Hard-to-contrast data selection strategy",
+      "type": "Method"
+    },
+    {
+      "name": "Blood cell classification task",
+      "type": "Task"
+    },
+    {
+      "name": "blood cell classifications",
+      "type": "Task"
+    },
+    {
+      "name": "eosinophils",
+      "type": "Concept"
+    },
+    {
+      "name": "monocytes",
+      "type": "Concept"
+    },
+    {
+      "name": "basophils",
+      "type": "Concept"
+    },
+    {
+      "name": "lymphocytes",
+      "type": "Concept"
+    },
+    {
+      "name": "red cells",
+      "type": "Concept"
+    },
+    {
+      "name": "white cells",
+      "type": "Concept"
+    },
+    {
+      "name": "platelets",
+      "type": "Concept"
+    },
+    {
+      "name": "Dataset Maps",
+      "type": "Model"
+    },
+    {
+      "name": "confidence (ˆ µ m)",
+      "type": "Metric"
+    },
+    {
+      "name": "Dataset Maps",
+      "type": "Model"
+    },
+    {
+      "name": "instance discrimination task",
+      "type": "Task"
+    },
+    {
+      "name": "hard-to-contrast data",
+      "type": "Concept"
+    },
+    {
+      "name": "easy-to-learn data",
+      "type": "Concept"
+    },
+    {
+      "name": "vision active learning",
+      "type": "Method"
+    },
+    {
+      "name": "self-supervised contrastive learning",
+      "type": "Method"
+    },
+    {
+      "name": "K-means algorithm",
+      "type": "Method"
+    },
+    {
+      "name": "dataset maps",
+      "type": "Dataset"
+    },
+    {
+      "name": "MedMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "Azizi et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Chen et al.",
+      "type": "Person"
+    },
+    {
+      "name": "UMAP",
+      "type": "Method"
+    },
+    {
+      "name": "AUC",
+      "type": "Metric"
+    },
+    {
+      "name": "Accuracy",
+      "type": "Metric"
+    },
+    {
+      "name": "Swayamdipta et al.",
+      "type": "Organization"
+    },
+    {
+      "name": "easy-to-learn data",
+      "type": "Concept"
+    },
+    {
+      "name": "model training",
+      "type": "Method"
+    },
+    {
+      "name": "low budget regime",
+      "type": "Task"
+    },
+    {
+      "name": "curriculum learning",
+      "type": "Model"
+    },
+    {
+      "name": "Diversity",
+      "type": "Concept"
+    },
+    {
+      "name": "AUC scores",
+      "type": "Metric"
+    },
+    {
+      "name": "MedMNIST datasets",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10-LT",
+      "type": "Dataset"
+    },
+    {
+      "name": "random querying strategies",
+      "type": "Method"
+    },
+    {
+      "name": "active querying strategies",
+      "type": "Method"
+    },
+    {
+      "name": "label diversity",
+      "type": "Concept"
+    },
+    {
+      "name": "Coreset [41]",
+      "type": "Model"
+    },
+    {
+      "name": "K -center problem",
+      "type": "Method"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10-LT",
+      "type": "Dataset"
+    },
+    {
+      "name": "MedMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10-LT",
+      "type": "Dataset"
+    },
+    {
+      "name": "random selection (i.i.d. to entire data distribution)",
+      "type": "Method"
+    },
+    {
+      "name": "active querying strategies",
+      "type": "Method"
+    },
+    {
+      "name": "K-means clustering with contrastive features",
+      "type": "Method"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10-LT",
+      "type": "Dataset"
+    },
+    {
+      "name": "VAAL",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Ours",
+      "type": "Model"
+    },
+    {
+      "name": "Max-Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "V AAL",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "random selection",
+      "type": "Method"
+    },
+    {
+      "name": "MoCo v2",
+      "type": "Model"
+    },
+    {
+      "name": "hard-to-contrast",
+      "type": "Method"
+    },
+    {
+      "name": "easy-to-learn",
+      "type": "Method"
+    },
+    {
+      "name": "hard-to-learn",
+      "type": "Method"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10-LT",
+      "type": "Dataset"
+    },
+    {
+      "name": "AUC",
+      "type": "Metric"
+    },
+    {
+      "name": "Contrastive Features",
+      "type": "Method"
+    },
+    {
+      "name": "Label Diversity",
+      "type": "Concept"
+    },
+    {
+      "name": "Active Querying Strategies",
+      "type": "Method"
+    },
+    {
+      "name": "Random Selection",
+      "type": "Method"
+    },
+    {
+      "name": "K-means Clustering",
+      "type": "Method"
+    },
+    {
+      "name": "Pseudo-labels",
+      "type": "Method"
+    },
+    {
+      "name": "Hard-to-Contrast Data",
+      "type": "Dataset"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "CIFAR-10-LT",
+      "type": "Dataset"
+    },
+    {
+      "name": "OrganAMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "BloodMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "PathMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "Hard-to-contrast data",
+      "type": "Method"
+    },
+    {
+      "name": "random selection",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "Coreset",
+      "type": "Method"
+    },
+    {
+      "name": "OrganaMNIST",
+      "type": "Dataset"
+    },
+    {
+      "name": "Hard-to-contrast data",
+      "type": "Method"
+    },
+    {
+      "name": "Hard-to-Contrast",
+      "type": "Method"
+    },
+    {
+      "name": "Easy-to-Contrast",
+      "type": "Method"
+    },
+    {
+      "name": "Consistency",
+      "type": "Method"
+    },
+    {
+      "name": "Entropy",
+      "type": "Method"
+    },
+    {
+      "name": "Margin",
+      "type": "Method"
+    },
+    {
+      "name": "BALD",
+      "type": "Method"
+    },
+    {
+      "name": "True Positive Rate",
+      "type": "Metric"
+    },
+    {
+      "name": "positive predictive value",
+      "type": "Metric"
+    },
+    {
+      "name": "Easy-to-Learn",
+      "type": "Method"
+    },
+    {
+      "name": "MoCo v2",
+      "type": "Model"
+    },
+    {
+      "name": "hard-tocontrast data selection criterion",
+      "type": "Method"
+    },
+    {
+      "name": "Pearson correlation coefficient",
+      "type": "Metric"
+    },
+    {
+      "name": "AUC 20",
+      "type": "Metric"
+    },
+    {
+      "name": "AUC 50",
+      "type": "Metric"
+    },
+    {
+      "name": "vision active learning",
+      "type": "Task"
+    },
+    {
+      "name": "cold start problem",
+      "type": "Concept"
+    },
+    {
+      "name": "label diversity",
+      "type": "Metric"
+    },
+    {
+      "name": "hard-to-contrast data",
+      "type": "Concept"
+    },
+    {
+      "name": "active querying strategy",
+      "type": "Method"
+    },
+    {
+      "name": "random selection",
+      "type": "Method"
+    },
+    {
+      "name": "image classification",
+      "type": "Task"
+    },
+    {
+      "name": "Yehuda et al.",
+      "type": "Organization"
+    },
+    {
+      "name": "active learning",
+      "type": "Method"
+    },
+    {
+      "name": "label diversity",
+      "type": "Concept"
+    },
+    {
+      "name": "hard-to-contrast data",
+      "type": "Concept"
+    },
+    {
+      "name": "robotics",
+      "type": "Task"
+    },
+    {
+      "name": "autonomous driving",
+      "type": "Task"
+    },
+    {
+      "name": "standard accuracy",
+      "type": "Metric"
+    },
+    {
+      "name": "AUC",
+      "type": "Metric"
+    },
+    {
+      "name": "Lustgarten Foundation for Pancreatic Cancer Research",
+      "type": "Organization"
+    },
+    {
+      "name": "Mingfei Gao",
+      "type": "Person"
+    },
+    {
+      "name": "Guy Hacohen",
+      "type": "Person"
+    },
+    {
+      "name": "Yuanhan Zhang",
+      "type": "Person"
+    },
+    {
+      "name": "Akshay L. Chandra",
+      "type": "Person"
+    },
+    {
+      "name": "Jingkang Yang",
+      "type": "Person"
+    },
+    {
+      "name": "Hao Cheng",
+      "type": "Person"
+    },
+    {
+      "name": "Rongkai Zhang",
+      "type": "Person"
+    },
+    {
+      "name": "Junfei Xiao",
+      "type": "Person"
+    },
+    {
+      "name": "Machine Learning and Data Analytics Laboratory, Nanyang Technological University",
+      "type": "Organization"
+    },
+    {
+      "name": "Sung Kheng Yeo",
+      "type": "Person"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Making Your First Choice: To Address Cold Start Problem in Vision Active Learning",
+      "target": "Liangyu Chen",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Making Your First Choice: To Address Cold Start Problem in Vision Active Learning",
+      "target": "Yutong Bai",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Making Your First Choice: To Address Cold Start Problem in Vision Active Learning",
+      "target": "Siyu Huang",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Making Your First Choice: To Address Cold Start Problem in Vision Active Learning",
+      "target": "Yongyi Lu",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Making Your First Choice: To Address Cold Start Problem in Vision Active Learning",
+      "target": "Bihan Wen",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Making Your First Choice: To Address Cold Start Problem in Vision Active Learning",
+      "target": "Alan L. Yuille",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Making Your First Choice: To Address Cold Start Problem in Vision Active Learning",
+      "target": "Zongwei Zhou",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Liangyu Chen",
+      "target": "Nanyang Technological University",
+      "relation": "part_of"
+    },
+    {
+      "source": "Yutong Bai",
+      "target": "Johns Hopkins University",
+      "relation": "part_of"
+    },
+    {
+      "source": "Siyu Huang",
+      "target": "Harvard University",
+      "relation": "part_of"
+    },
+    {
+      "source": "Yongyi Lu",
+      "target": "Johns Hopkins University",
+      "relation": "part_of"
+    },
+    {
+      "source": "Bihan Wen",
+      "target": "Nanyang Technological University",
+      "relation": "part_of"
+    },
+    {
+      "source": "Alan L. Yuille",
+      "target": "Johns Hopkins University",
+      "relation": "part_of"
+    },
+    {
+      "source": "Zongwei Zhou",
+      "target": "Johns Hopkins University",
+      "relation": "part_of"
+    },
+    {
+      "source": "Liangyu Chen",
+      "target": "Nanyang Technological University",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Yutong Bai",
+      "target": "Johns Hopkins University",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Siyu Huang",
+      "target": "Harvard University",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Yongyi Lu",
+      "target": "Nanyang Technological University",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Bihan Wen",
+      "target": "Nanyang Technological University",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Alan L. Yuille",
+      "target": "Johns Hopkins University",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Zongwei Zhou",
+      "target": "Nanyang Technological University",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Active Learning",
+      "target": "Vision Active Learning",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Contrastive Learning",
+      "target": "Active Learning",
+      "relation": "based_on"
+    },
+    {
+      "source": "Active Learning",
+      "target": "CIFAR-10-LT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Active Learning",
+      "target": "Colon Pathology",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Active Learning",
+      "target": "Abdominal CT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Active Learning",
+      "target": "Blood Cell Microscope",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Active Learning",
+      "target": "Random Selection",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Active Learning",
+      "target": "Existing Active Querying Strategies",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Code is available: https://github.com/c-liangyu/CSVAL",
+      "target": "CSVAL",
+      "relation": "proposes"
+    },
+    {
+      "source": "Mark Twain",
+      "target": "the secret of getting ahead is getting started.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "cold start problem",
+      "target": "recommender systems",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "cold start problem",
+      "target": "natural language processing",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "cold start problem",
+      "target": "computer vision",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "active learning",
+      "target": "annotation efficiency",
+      "relation": "uses"
+    },
+    {
+      "source": "active learning",
+      "target": "random selection",
+      "relation": "compared_with"
+    },
+    {
+      "source": "cold start problem",
+      "target": "vision active learning",
+      "relation": "applied_to"
+    },
+    {
+      "source": "cold start problem",
+      "target": "medical imaging applications",
+      "relation": "applied_to"
+    },
+    {
+      "source": "cold start problem",
+      "target": "natural imaging application",
+      "relation": "applied_to"
+    },
+    {
+      "source": "BALD",
+      "target": "random selection",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Consistency",
+      "target": "random selection",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Coreset",
+      "target": "random selection",
+      "relation": "outperforms"
+    },
+    {
+      "source": "VAAL",
+      "target": "random selection",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Margin",
+      "target": "random selection",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Entropy",
+      "target": "random selection",
+      "relation": "outperforms"
+    },
+    {
+      "source": "active learning",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "active learning",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "AUC",
+      "target": "PathMNIST",
+      "relation": "achieves"
+    },
+    {
+      "source": "AUC",
+      "target": "OrganAMNIST",
+      "relation": "achieves"
+    },
+    {
+      "source": "AUC",
+      "target": "BloodMNIST",
+      "relation": "achieves"
+    },
+    {
+      "source": "AUC",
+      "target": "CIFAR-10",
+      "relation": "achieves"
+    },
+    {
+      "source": "BALD",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "AUC",
+      "target": "PathMNIST",
+      "relation": "achieves"
+    },
+    {
+      "source": "AUC",
+      "target": "OrganAMNIST",
+      "relation": "achieves"
+    },
+    {
+      "source": "AUC",
+      "target": "BloodMNIST",
+      "relation": "achieves"
+    },
+    {
+      "source": "AUC",
+      "target": "CIFAR-10",
+      "relation": "achieves"
+    },
+    {
+      "source": "BALD",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Consistency",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "AUC",
+      "target": "PathMNIST",
+      "relation": "part_of"
+    },
+    {
+      "source": "AUC",
+      "target": "OrganAMNIST",
+      "relation": "part_of"
+    },
+    {
+      "source": "AUC",
+      "target": "BloodMNIST",
+      "relation": "part_of"
+    },
+    {
+      "source": "AUC",
+      "target": "CIFAR-10",
+      "relation": "part_of"
+    },
+    {
+      "source": "Random selection",
+      "target": "active learning",
+      "relation": "applied_to"
+    },
+    {
+      "source": "existing work",
+      "target": "initial query",
+      "relation": "uses"
+    },
+    {
+      "source": "active querying",
+      "target": "random sampling",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Active learning strategies ( e.g . Entropy, Margin, VAAL)",
+      "target": "random sampling",
+      "relation": "compared_with"
+    },
+    {
+      "source": "label diversity of a query",
+      "target": "annotation importance",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ground truth",
+      "target": "uniform distribution performance",
+      "relation": "based_on"
+    },
+    {
+      "source": "pseudo-labels generated by K -means clustering",
+      "target": "label diversity evaluation",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Contrastive learning",
+      "target": "trained_on",
+      "relation": "based_on"
+    },
+    {
+      "source": "we",
+      "target": "Contrastive learning",
+      "relation": "proposes"
+    },
+    {
+      "source": "we",
+      "target": "Dataset Maps",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "we",
+      "target": "instance discrimination",
+      "relation": "applied_to"
+    },
+    {
+      "source": "contrastive learning",
+      "target": "label diversity and typical data inclusion criteria",
+      "relation": "based_on"
+    },
+    {
+      "source": "pseudolabels in clustering",
+      "target": "label diversity",
+      "relation": "applied_to"
+    },
+    {
+      "source": "instance discrimination",
+      "target": "typical data",
+      "relation": "applied_to"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "existing active querying strategies",
+      "relation": "outperforms"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "random selection",
+      "relation": "outperforms"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "Colon Pathology",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "Abdominal CT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "Blood Cell Microscope",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "CIFAR-10-LT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "cold start problem",
+      "target": "medical image analysis",
+      "relation": "part_of"
+    },
+    {
+      "source": "cold start problem",
+      "target": "computer vision",
+      "relation": "part_of"
+    },
+    {
+      "source": "vision active learning",
+      "target": "computer vision",
+      "relation": "compared_with"
+    },
+    {
+      "source": "active learning procedure",
+      "target": "image classification",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Yuan et al.",
+      "target": "cold start problem",
+      "relation": "proposes"
+    },
+    {
+      "source": "Yuan et al.",
+      "target": "NLP",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Vision active learning",
+      "target": "random selection",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Lang et al.",
+      "target": "K-center algorithm",
+      "relation": "uses"
+    },
+    {
+      "source": "Lang et al.",
+      "target": "initial queries",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Pourahmadi et al.",
+      "target": "K-means clustering algorithm",
+      "relation": "uses"
+    },
+    {
+      "source": "Pourahmadi et al.",
+      "target": "active learning",
+      "relation": "applied_to"
+    },
+    {
+      "source": "six dominant strategies",
+      "target": "cold start problem",
+      "relation": "part_of"
+    },
+    {
+      "source": "biased query",
+      "target": "intra-class factor",
+      "relation": "part_of"
+    },
+    {
+      "source": "outlier query",
+      "target": "inter-class query",
+      "relation": "compared_with"
+    },
+    {
+      "source": "label diversity",
+      "target": "selection criterion",
+      "relation": "achieves"
+    },
+    {
+      "source": "contrastive learning",
+      "target": "label diversity",
+      "relation": "trained_on"
+    },
+    {
+      "source": "K-means algorithms",
+      "target": "label diversity",
+      "relation": "based_on"
+    },
+    {
+      "source": "unsupervised method",
+      "target": "atypical queries",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Dataset Maps",
+      "target": "atypical queries",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Li et al.",
+      "target": "contrastive methods",
+      "relation": "proposes"
+    },
+    {
+      "source": "we",
+      "target": "MoCo v2",
+      "relation": "uses"
+    },
+    {
+      "source": "VAAL",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Random",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "our querying strategy",
+      "target": "PathMNIST",
+      "relation": "applied_to"
+    },
+    {
+      "source": "OrganAMNIST",
+      "target": "Appendix Figure 7",
+      "relation": "compared_with"
+    },
+    {
+      "source": "BloodMNIST",
+      "target": "Appendix Figure 7",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Ours",
+      "target": "Random",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Ours",
+      "target": "Consistency",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Ours",
+      "target": "VAAL",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Ours",
+      "target": "Margin",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Ours",
+      "target": "Entropy",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Ours",
+      "target": "Coreset",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Ours",
+      "target": "BALD",
+      "relation": "compared_with"
+    },
+    {
+      "source": "VAAL",
+      "target": "Margin",
+      "relation": "compared_with"
+    },
+    {
+      "source": "VAAL",
+      "target": "Ours",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Margin",
+      "target": "Ours",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Ours",
+      "target": "entropy metric layer",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Ours",
+      "target": "adipose",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "background",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "debris",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "lymphocytes",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "mucus",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "muscle",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "mucosa",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "stroma",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "epithelium",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "epithelium",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Margin",
+      "target": "epithelium",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Ours",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "CIFAR-10",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "CIFAR-10-LT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "K-means",
+      "target": "MoCo v2",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Dataset Map",
+      "target": "Criterion #1",
+      "relation": "based_on"
+    },
+    {
+      "source": "Dataset Map",
+      "target": "active learning setting",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Dataset Map",
+      "target": "instance discrimination task",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Active querying based on Dataset Maps",
+      "target": "Manual annotations requirement",
+      "relation": "uses"
+    },
+    {
+      "source": "Active querying based on Dataset Maps",
+      "target": "2D space stratification",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Easy-to-learn data selection strategy",
+      "target": "Ground truths",
+      "relation": "based_on"
+    },
+    {
+      "source": "Hard-to-contrast data selection strategy",
+      "target": "Pseudo-labels",
+      "relation": "based_on"
+    },
+    {
+      "source": "Blood cell classification task",
+      "target": "Deep learning models",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "hard-to-contrast data",
+      "target": "instance discrimination task",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "hard-to-learn data",
+      "target": "entire dataset",
+      "relation": "part_of"
+    },
+    {
+      "source": "easy-to-learn data",
+      "target": "majority data distribution",
+      "relation": "compared_with"
+    },
+    {
+      "source": "hard-to-contrast data",
+      "target": "vision active learning",
+      "relation": "applied_to"
+    },
+    {
+      "source": "original Dataset Map",
+      "target": "hard-to-learn and easy-to-learn",
+      "relation": "based_on"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "extracting features by self-supervised contrastive learning",
+      "relation": "uses"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "assigning clusters by K -means algorithm for label diversity",
+      "relation": "uses"
+    },
+    {
+      "source": "active querying strategy",
+      "target": "selecting hard-to-contrast data from dataset maps",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Active querying strategies",
+      "target": "longtail datasets",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "most existing works [38, 54]",
+      "target": "highly balanced annotated datasets",
+      "relation": "uses"
+    },
+    {
+      "source": "we",
+      "target": "our method and other baselines",
+      "relation": "applied_to"
+    },
+    {
+      "source": "we",
+      "target": "longtail datasets",
+      "relation": "compared_with"
+    },
+    {
+      "source": "MedMNIST",
+      "target": "PathMNIST",
+      "relation": "part_of"
+    },
+    {
+      "source": "MedMNIST",
+      "target": "BloodMNIST",
+      "relation": "part_of"
+    },
+    {
+      "source": "MedMNIST",
+      "target": "OrganAMNIST",
+      "relation": "part_of"
+    },
+    {
+      "source": "OrganAMNIST",
+      "target": "Azizi et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "PathMNIST",
+      "target": "Chen et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "BloodMNIST",
+      "target": "Chen et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "All results",
+      "target": "at least three independent runs",
+      "relation": "achieves"
+    },
+    {
+      "source": "100 independent runs for random selection",
+      "target": "random selection",
+      "relation": "trained_on"
+    },
+    {
+      "source": "UMAP",
+      "target": "feature clustering results",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Swayamdipta et al.",
+      "target": "easy-to-learn data",
+      "relation": "applied_to"
+    },
+    {
+      "source": "easy-to-learn data",
+      "target": "model training",
+      "relation": "part_of"
+    },
+    {
+      "source": "easy-to-learn data",
+      "target": "low budget regime",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "easy-to-learn data",
+      "target": "curriculum learning",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Diversity",
+      "target": "most querying strategies",
+      "relation": "part_of"
+    },
+    {
+      "source": "AUC scores",
+      "target": "different querying strategies",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "MedMNIST datasets",
+      "target": "low budget regimes",
+      "relation": "applied_to"
+    },
+    {
+      "source": "CIFAR-10-LT",
+      "target": "high budget regimes",
+      "relation": "applied_to"
+    },
+    {
+      "source": "random querying strategies",
+      "target": "enforcing label diversity",
+      "relation": "achieves"
+    },
+    {
+      "source": "active querying strategies",
+      "target": "enforcing label diversity",
+      "relation": "achieves"
+    },
+    {
+      "source": "Coreset [41]",
+      "target": "implicitly considered label diversity",
+      "relation": "based_on"
+    },
+    {
+      "source": "Coreset [41]",
+      "target": "formulating K-center problem",
+      "relation": "uses"
+    },
+    {
+      "source": "active querying strategies",
+      "target": "MedMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "active querying strategies",
+      "target": "random selection (i.i.d. to entire data distribution)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "our querying strategy",
+      "target": "MedMNIST",
+      "relation": "applied_to"
+    },
+    {
+      "source": "our querying strategy",
+      "target": "CIFAR-10-LT",
+      "relation": "applied_to"
+    },
+    {
+      "source": "K-means clustering with contrastive features",
+      "target": "our querying strategy",
+      "relation": "part_of"
+    },
+    {
+      "source": "VAAL",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "VAAL",
+      "target": "CIFAR-10-LT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Margin",
+      "target": "CIFAR-10-LT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Entropy",
+      "target": "CIFAR-10-LT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Coreset",
+      "target": "CIFAR-10-LT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "BALD",
+      "target": "CIFAR-10-LT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "PathMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "OrganAMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "BloodMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Ours",
+      "target": "CIFAR-10-LT",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "random selection",
+      "target": "six popular active querying strategies",
+      "relation": "outperforms"
+    },
+    {
+      "source": "hard-to-contrast",
+      "target": "In comparison with random selection and three other querying strategies",
+      "relation": "compared_with"
+    },
+    {
+      "source": "easy-to-learn and hard-to-learn",
+      "target": "hard-to-contrast",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Contrastive Features",
+      "target": "Active Querying Strategies",
+      "relation": "part_of"
+    },
+    {
+      "source": "Label Diversity",
+      "target": "Active Querying Strategies",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Active Querying Strategies",
+      "target": "Random Selection",
+      "relation": "compared_with"
+    },
+    {
+      "source": "K-means Clustering",
+      "target": "Active Querying Strategies",
+      "relation": "based_on"
+    },
+    {
+      "source": "Pseudo-labels",
+      "target": "Hard-to-Contrast Data",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hard-to-contrast data",
+      "target": "OrganAMNIST",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Hard-to-contrast data",
+      "target": "BloodMNIST",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Hard-to-contrast data",
+      "target": "PathMNIST",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Hard-to-contrast data",
+      "target": "OrganaMNIST",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Easy-to-Contrast",
+      "target": "Hard-to-Contrast",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Easy-to-Contrast",
+      "target": "Consistency",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Easy-to-Contrast",
+      "target": "Entropy",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Easy-to-Contrast",
+      "target": "Margin",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Easy-to-Learn",
+      "target": "Hard-to-Contrast",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Easy-to-Learn",
+      "target": "Consistency",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Easy-to-Learn",
+      "target": "Entropy",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Easy-to-Learn",
+      "target": "Margin",
+      "relation": "outperforms"
+    },
+    {
+      "source": "hard-tocontrast data selection criterion",
+      "target": "MoCo v2",
+      "relation": "trained_on"
+    },
+    {
+      "source": "hard-tocontrast data selection criterion",
+      "target": "Pearson correlation coefficient",
+      "relation": "achieves"
+    },
+    {
+      "source": "hard-tocontrast data selection criterion",
+      "target": "AUC 20",
+      "relation": "compared_with"
+    },
+    {
+      "source": "hard-tocontrast data selection criterion",
+      "target": "AUC 50",
+      "relation": "compared_with"
+    },
+    {
+      "source": "paper",
+      "target": "vision active learning",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "paper",
+      "target": "cold start problem",
+      "relation": "proposes"
+    },
+    {
+      "source": "analytical results",
+      "target": "label diversity",
+      "relation": "uses"
+    },
+    {
+      "source": "analytical results",
+      "target": "hard-to-contrast data",
+      "relation": "uses"
+    },
+    {
+      "source": "novel active querying strategy",
+      "target": "label diversity",
+      "relation": "applied_to"
+    },
+    {
+      "source": "novel active querying strategy",
+      "target": "hard-to-contrast data",
+      "relation": "applied_to"
+    },
+    {
+      "source": "initial query",
+      "target": "existing active querying strategies",
+      "relation": "outperforms"
+    },
+    {
+      "source": "initial query",
+      "target": "random selection",
+      "relation": "outperforms"
+    },
+    {
+      "source": "solution to the cold start problem",
+      "target": "image classification",
+      "relation": "applied_to"
+    },
+    {
+      "source": "This study",
+      "target": "initial queries in active learning",
+      "relation": "proposes"
+    },
+    {
+      "source": "Yehuda et al.",
+      "target": "choice of active learning strategies",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "We",
+      "target": "our strategies",
+      "relation": "applied_to"
+    },
+    {
+      "source": "academic datasets",
+      "target": "real-world domains",
+      "relation": "part_of"
+    },
+    {
+      "source": "We",
+      "target": "evaluation metrics",
+      "relation": "achieves"
+    }
+  ]
+}

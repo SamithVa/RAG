@@ -1,0 +1,1460 @@
+{
+  "entities": [
+    {
+      "name": "Xinyuan Lu",
+      "type": "Person"
+    },
+    {
+      "name": "Min-Yen Kan",
+      "type": "Person"
+    },
+    {
+      "name": "Integrative Sciences and Engineering Programme (ISEP)",
+      "type": "Organization"
+    },
+    {
+      "name": "NUS Graduate School",
+      "type": "Organization"
+    },
+    {
+      "name": "School of Computing",
+      "type": "Organization"
+    },
+    {
+      "name": "National University of Singapore",
+      "type": "Organization"
+    },
+    {
+      "name": "Facebook",
+      "type": "Organization"
+    },
+    {
+      "name": "personality information",
+      "type": "Concept"
+    },
+    {
+      "name": "recommendation systems",
+      "type": "Method"
+    },
+    {
+      "name": "myPersonality",
+      "type": "Dataset"
+    },
+    {
+      "name": "Facebook users",
+      "type": "Organization"
+    },
+    {
+      "name": "Amazon-beauty",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music",
+      "type": "Dataset"
+    },
+    {
+      "name": "Xinyuan Lu",
+      "type": "Person"
+    },
+    {
+      "name": "Min-Yen Kan",
+      "type": "Person"
+    },
+    {
+      "name": "National University of Singapore",
+      "type": "Organization"
+    },
+    {
+      "name": "Improving Recommendation Systems with User Personality Inferred from Product Reviews",
+      "type": "Method"
+    },
+    {
+      "name": "Recommendation Systems",
+      "type": "Concept"
+    },
+    {
+      "name": "Psychology",
+      "type": "Concept"
+    },
+    {
+      "name": "IRS@WSDM '23",
+      "type": "Method"
+    },
+    {
+      "name": "IRS@WSDM '23",
+      "type": "Method"
+    },
+    {
+      "name": "ACM ISBN 978-1-4503-XXXX-X/18/06...$15.00 © 2023 Association for Computing Machinery.",
+      "type": "Organization"
+    },
+    {
+      "name": "Amazon review dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Receptiviti API",
+      "type": "Method"
+    },
+    {
+      "name": "personality detection",
+      "type": "Task"
+    },
+    {
+      "name": "IBM Personality Insights",
+      "type": "Organization"
+    },
+    {
+      "name": "Humantic AI",
+      "type": "Organization"
+    },
+    {
+      "name": "Receptiviti",
+      "type": "Organization"
+    },
+    {
+      "name": "OCEAN personality model",
+      "type": "Model"
+    },
+    {
+      "name": "Openness",
+      "type": "Concept"
+    },
+    {
+      "name": "Conscientiousness",
+      "type": "Concept"
+    },
+    {
+      "name": "Extroversion",
+      "type": "Concept"
+    },
+    {
+      "name": "Agreeableness",
+      "type": "Concept"
+    },
+    {
+      "name": "Neuroticism",
+      "type": "Concept"
+    },
+    {
+      "name": "personality scores",
+      "type": "Concept"
+    },
+    {
+      "name": "neural-based recommendation systems",
+      "type": "Method"
+    },
+    {
+      "name": "extroversion",
+      "type": "Concept"
+    },
+    {
+      "name": "agreeableness",
+      "type": "Concept"
+    },
+    {
+      "name": "users' behavior",
+      "type": "Task"
+    },
+    {
+      "name": "browsing histories",
+      "type": "Dataset"
+    },
+    {
+      "name": "music domain dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "beauty domain dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "IBM Personality Insights",
+      "type": "Organization"
+    },
+    {
+      "name": "Receptiviti",
+      "type": "Organization"
+    },
+    {
+      "name": "Humantic AI",
+      "type": "Organization"
+    },
+    {
+      "name": "Receptiviti",
+      "type": "Organization"
+    },
+    {
+      "name": "Humantic.ai",
+      "type": "Organization"
+    },
+    {
+      "name": "OCEAN Model",
+      "type": "Model"
+    },
+    {
+      "name": "OCEAN Model",
+      "type": "Model"
+    },
+    {
+      "name": "personality traits",
+      "type": "Concept"
+    },
+    {
+      "name": "Openness to Experience",
+      "type": "Concept"
+    },
+    {
+      "name": "Extroversion",
+      "type": "Concept"
+    },
+    {
+      "name": "Conscientiousness",
+      "type": "Concept"
+    },
+    {
+      "name": "Agreeableness",
+      "type": "Concept"
+    },
+    {
+      "name": "Neuroticism",
+      "type": "Concept"
+    },
+    {
+      "name": "NEO Five-Factor Inventory",
+      "type": "Dataset"
+    },
+    {
+      "name": "NEO-Personality-Inventory Revised",
+      "type": "Dataset"
+    },
+    {
+      "name": "BigFive Inventory (BFI)",
+      "type": "Dataset"
+    },
+    {
+      "name": "BFI-10",
+      "type": "Dataset"
+    },
+    {
+      "name": "Ten-Item Personality Inventory (TIPI)",
+      "type": "Dataset"
+    },
+    {
+      "name": "questionnaires",
+      "type": "Method"
+    },
+    {
+      "name": "self-report",
+      "type": "Concept"
+    },
+    {
+      "name": "Automatic Personality Detection",
+      "type": "Method"
+    },
+    {
+      "name": "Personality Questionnaires",
+      "type": "Task"
+    },
+    {
+      "name": "Social Media Posts",
+      "type": "Dataset"
+    },
+    {
+      "name": "Lexical Selection",
+      "type": "Concept"
+    },
+    {
+      "name": "Grammatical Selection",
+      "type": "Concept"
+    },
+    {
+      "name": "Personality-based Recommendation Systems",
+      "type": "Method"
+    },
+    {
+      "name": "Product reviews",
+      "type": "Dataset"
+    },
+    {
+      "name": "Winoto",
+      "type": "Person"
+    },
+    {
+      "name": "Tang",
+      "type": "Person"
+    },
+    {
+      "name": "Matrix Factorization",
+      "type": "Method"
+    },
+    {
+      "name": "OCEAN scores",
+      "type": "Concept"
+    },
+    {
+      "name": "Asabere et al.",
+      "type": "Organization"
+    },
+    {
+      "name": "personality-based Recommendation Systems",
+      "type": "Task"
+    },
+    {
+      "name": "Yang and Huang",
+      "type": "Person"
+    },
+    {
+      "name": "Wu et al.",
+      "type": "Person"
+    },
+    {
+      "name": "computer games",
+      "type": "Dataset"
+    },
+    {
+      "name": "OCEAN scores",
+      "type": "Metric"
+    },
+    {
+      "name": "Euclidean distance",
+      "type": "Method"
+    },
+    {
+      "name": "Pearson's correlation",
+      "type": "Method"
+    },
+    {
+      "name": "OCEAN personality",
+      "type": "Concept"
+    },
+    {
+      "name": "purchase history",
+      "type": "Concept"
+    },
+    {
+      "name": "personality information",
+      "type": "Concept"
+    },
+    {
+      "name": "users' potential interests",
+      "type": "Concept"
+    },
+    {
+      "name": "similar purchased item",
+      "type": "Concept"
+    },
+    {
+      "name": "recommendation system",
+      "type": "Method"
+    },
+    {
+      "name": "Amazon review dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-beauty dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "beauty",
+      "type": "Concept"
+    },
+    {
+      "name": "music",
+      "type": "Concept"
+    },
+    {
+      "name": "Amazon",
+      "type": "Organization"
+    },
+    {
+      "name": "Receptivity score",
+      "type": "Metric"
+    },
+    {
+      "name": "J.McDonald",
+      "type": "Person"
+    },
+    {
+      "name": "Amazon",
+      "type": "Organization"
+    },
+    {
+      "name": "Amazon dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Receptiviti API 6",
+      "type": "Method"
+    },
+    {
+      "name": "OCEAN model",
+      "type": "Model"
+    },
+    {
+      "name": "Receptiviti",
+      "type": "Method"
+    },
+    {
+      "name": "Amazon-music dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-beauty",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music",
+      "type": "Dataset"
+    },
+    {
+      "name": "Personality 2018",
+      "type": "Dataset"
+    },
+    {
+      "name": "MovieLens dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-beauty",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music",
+      "type": "Dataset"
+    },
+    {
+      "name": "Personality'18",
+      "type": "Dataset"
+    },
+    {
+      "name": "Neural Collaborative Filtering (NCF)",
+      "type": "Method"
+    },
+    {
+      "name": "Neural Collaborative Filtering",
+      "type": "Method"
+    },
+    {
+      "name": "Multi-layer Perceptron",
+      "type": "Model"
+    },
+    {
+      "name": "personality-2018",
+      "type": "Dataset"
+    },
+    {
+      "name": "Personality-2018",
+      "type": "Dataset"
+    },
+    {
+      "name": "NCF+Most salient Personality",
+      "type": "Model"
+    },
+    {
+      "name": "NCF + Soft-labeled Personality",
+      "type": "Model"
+    },
+    {
+      "name": "NCF + Hard-coded Personality",
+      "type": "Model"
+    },
+    {
+      "name": "OCEAN",
+      "type": "Concept"
+    },
+    {
+      "name": "AML",
+      "type": "Organization"
+    },
+    {
+      "name": "NCF+MostSalientPersonality",
+      "type": "Model"
+    },
+    {
+      "name": "4-dimensional personality vector",
+      "type": "Concept"
+    },
+    {
+      "name": "user's latent vector",
+      "type": "Concept"
+    },
+    {
+      "name": "MLP",
+      "type": "Method"
+    },
+    {
+      "name": "Softmax function",
+      "type": "Method"
+    },
+    {
+      "name": "personality vectors",
+      "type": "Concept"
+    },
+    {
+      "name": "weighted sum of the five personality vectors",
+      "type": "Concept"
+    },
+    {
+      "name": "personality score",
+      "type": "Concept"
+    },
+    {
+      "name": "5-dimensional vector",
+      "type": "Model"
+    },
+    {
+      "name": "user's latent vector",
+      "type": "Dataset"
+    },
+    {
+      "name": "texts",
+      "type": "Task"
+    },
+    {
+      "name": "review texts",
+      "type": "Dataset"
+    },
+    {
+      "name": "recommendation performance",
+      "type": "Metric"
+    },
+    {
+      "name": "personality information",
+      "type": "Concept"
+    },
+    {
+      "name": "Receptiviti API",
+      "type": "Method"
+    },
+    {
+      "name": "OCEAN personality model",
+      "type": "Concept"
+    },
+    {
+      "name": "Cohen's Kappa",
+      "type": "Metric"
+    },
+    {
+      "name": "Amazon-beauty dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "personality detection from texts",
+      "type": "Task"
+    },
+    {
+      "name": "Amazonbeauty dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Openness",
+      "type": "Concept"
+    },
+    {
+      "name": "Conscientiousness",
+      "type": "Concept"
+    },
+    {
+      "name": "Extroversion",
+      "type": "Concept"
+    },
+    {
+      "name": "Agreeableness",
+      "type": "Concept"
+    },
+    {
+      "name": "Neuroticism",
+      "type": "Concept"
+    },
+    {
+      "name": "Amazon-beauty",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music",
+      "type": "Dataset"
+    },
+    {
+      "name": "OPEN",
+      "type": "Concept"
+    },
+    {
+      "name": "CON",
+      "type": "Concept"
+    },
+    {
+      "name": "EXT",
+      "type": "Concept"
+    },
+    {
+      "name": "AGR",
+      "type": "Concept"
+    },
+    {
+      "name": "NEU",
+      "type": "Concept"
+    },
+    {
+      "name": "Amazon-music dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-beauty dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "personality-enhanced NCF",
+      "type": "Model"
+    },
+    {
+      "name": "NCF + Same",
+      "type": "Method"
+    },
+    {
+      "name": "NCF + Random",
+      "type": "Method"
+    },
+    {
+      "name": "Hit Rate (HR) @K",
+      "type": "Metric"
+    },
+    {
+      "name": "Normalized Discounted Cumulative Gain (NDCG) @ K",
+      "type": "Metric"
+    },
+    {
+      "name": "Amazon-beauty",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music",
+      "type": "Dataset"
+    },
+    {
+      "name": "Personality2018",
+      "type": "Dataset"
+    },
+    {
+      "name": "NCF",
+      "type": "Model"
+    },
+    {
+      "name": "Soft-labeled NCF",
+      "type": "Method"
+    },
+    {
+      "name": "Hard-coded NCF",
+      "type": "Method"
+    },
+    {
+      "name": "Most salient personality NCF",
+      "type": "Method"
+    },
+    {
+      "name": "Personality 2018",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-beauty",
+      "type": "Dataset"
+    },
+    {
+      "name": "NCF + Softlabeled model",
+      "type": "Model"
+    },
+    {
+      "name": "HR",
+      "type": "Metric"
+    },
+    {
+      "name": "NDCG",
+      "type": "Metric"
+    },
+    {
+      "name": "Personality2018",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-beauty",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music",
+      "type": "Dataset"
+    },
+    {
+      "name": "conscientiousness",
+      "type": "Concept"
+    },
+    {
+      "name": "extroversion",
+      "type": "Concept"
+    },
+    {
+      "name": "agreeableness",
+      "type": "Concept"
+    },
+    {
+      "name": "openness",
+      "type": "Concept"
+    },
+    {
+      "name": "neuroticism",
+      "type": "Concept"
+    },
+    {
+      "name": "product reviews",
+      "type": "Dataset"
+    },
+    {
+      "name": "automated recommendation processes",
+      "type": "Task"
+    },
+    {
+      "name": "personality traits",
+      "type": "Concept"
+    },
+    {
+      "name": "introverts",
+      "type": "Person"
+    },
+    {
+      "name": "extroverts",
+      "type": "Person"
+    },
+    {
+      "name": "NCF+Random",
+      "type": "Method"
+    },
+    {
+      "name": "NCF+Same",
+      "type": "Method"
+    },
+    {
+      "name": "NCF+Most-Salient",
+      "type": "Method"
+    },
+    {
+      "name": "NCF+Soft-labeled",
+      "type": "Method"
+    },
+    {
+      "name": "NCF+Hard-Coded",
+      "type": "Method"
+    },
+    {
+      "name": "Amazon-beauty",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music",
+      "type": "Dataset"
+    },
+    {
+      "name": "Personality 2018",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-beauty",
+      "type": "Dataset"
+    },
+    {
+      "name": "Amazon-music",
+      "type": "Dataset"
+    },
+    {
+      "name": "Personality2018",
+      "type": "Dataset"
+    },
+    {
+      "name": "NCF+Soft-labeled model",
+      "type": "Model"
+    },
+    {
+      "name": "NCF+Same model",
+      "type": "Model"
+    },
+    {
+      "name": "NCF",
+      "type": "Model"
+    },
+    {
+      "name": "OCEAN",
+      "type": "Concept"
+    },
+    {
+      "name": "MBTI personality model",
+      "type": "Model"
+    },
+    {
+      "name": "Amazon dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "OCEANpersonality scores",
+      "type": "Concept"
+    },
+    {
+      "name": "Receptiviti API",
+      "type": "Method"
+    },
+    {
+      "name": "neural collaborative filtering (NCF)",
+      "type": "Model"
+    },
+    {
+      "name": "openness",
+      "type": "Concept"
+    },
+    {
+      "name": "extroversion",
+      "type": "Concept"
+    },
+    {
+      "name": "agreeableness",
+      "type": "Concept"
+    },
+    {
+      "name": "conscientiousness",
+      "type": "Concept"
+    },
+    {
+      "name": "OCEAN model",
+      "type": "Model"
+    },
+    {
+      "name": "Dr. Liangming Pan",
+      "type": "Person"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Xinyuan Lu",
+      "target": "Min-Yen Kan",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Improving Recommendation Systems with User Personality Inferred from Product Reviews",
+      "target": "Recommendation Systems",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Improving Recommendation Systems with User Personality Inferred from Product Reviews",
+      "target": "Psychology",
+      "relation": "based_on"
+    },
+    {
+      "source": "study",
+      "target": "Amazon review dataset",
+      "relation": "uses"
+    },
+    {
+      "source": "valid review texts",
+      "target": "Receptiviti API",
+      "relation": "applied_to"
+    },
+    {
+      "source": "personality distribution",
+      "target": "personality detection",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "IBM Personality Insights",
+      "target": "Receptiviti",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Humantic AI",
+      "target": "Receptiviti",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Receptiviti",
+      "target": "OCEAN personality model",
+      "relation": "uses"
+    },
+    {
+      "source": "Receptiviti API",
+      "target": "Openness",
+      "relation": "achieves"
+    },
+    {
+      "source": "Receptiviti API",
+      "target": "Conscientiousness",
+      "relation": "achieves"
+    },
+    {
+      "source": "Receptiviti API",
+      "target": "Extroversion",
+      "relation": "achieves"
+    },
+    {
+      "source": "Receptiviti API",
+      "target": "Agreeableness",
+      "relation": "achieves"
+    },
+    {
+      "source": "Receptiviti API",
+      "target": "Neuroticism",
+      "relation": "achieves"
+    },
+    {
+      "source": "inferred personality",
+      "target": "recommendation system",
+      "relation": "applied_to"
+    },
+    {
+      "source": "personality scores",
+      "target": "neural-based recommendation systems",
+      "relation": "applied_to"
+    },
+    {
+      "source": "extroversion",
+      "target": "recommendation performances",
+      "relation": "achieves"
+    },
+    {
+      "source": "agreeableness",
+      "target": "recommendation performances",
+      "relation": "achieves"
+    },
+    {
+      "source": "music domain dataset",
+      "target": "users' public product reviews",
+      "relation": "part_of"
+    },
+    {
+      "source": "beauty domain dataset",
+      "target": "users' public product reviews",
+      "relation": "part_of"
+    },
+    {
+      "source": "music domain dataset",
+      "target": "automatically inferred personality scores",
+      "relation": "part_of"
+    },
+    {
+      "source": "beauty domain dataset",
+      "target": "automatically inferred personality scores",
+      "relation": "part_of"
+    },
+    {
+      "source": "IBM Personality Insights",
+      "target": "personality-insights documentation",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Receptiviti",
+      "target": "receptiviti service",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Humantic AI",
+      "target": "humantic.ai platform",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Receptiviti",
+      "target": "personality-based datasets for recommendation",
+      "relation": "proposes"
+    },
+    {
+      "source": "Humantic.ai",
+      "target": "public data",
+      "relation": "uses"
+    },
+    {
+      "source": "extroversion and agreeableness",
+      "target": "recommendation performance",
+      "relation": "achieves"
+    },
+    {
+      "source": "leverage personality information",
+      "target": "recommendation performance",
+      "relation": "applied_to"
+    },
+    {
+      "source": "OCEAN Model",
+      "target": "personality traits extraction",
+      "relation": "based_on"
+    },
+    {
+      "source": "OCEAN Model",
+      "target": "personality traits",
+      "relation": "uses"
+    },
+    {
+      "source": "Automatic Personality Detection",
+      "target": "Personality Questionnaires",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Automatic Personality Detection",
+      "target": "Social Media Posts",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Automatic Personality Detection",
+      "target": "Lexical Selection",
+      "relation": "uses"
+    },
+    {
+      "source": "Automatic Personality Detection",
+      "target": "Grammatical Selection",
+      "relation": "uses"
+    },
+    {
+      "source": "Personality-based Recommendation Systems",
+      "target": "Product reviews",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Winoto",
+      "target": "Matrix Factorization",
+      "relation": "proposes"
+    },
+    {
+      "source": "Tang",
+      "target": "Matrix Factorization",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Asabere et al.",
+      "target": "personality-based Recommendation Systems",
+      "relation": "proposes"
+    },
+    {
+      "source": "Yang and Huang",
+      "target": "computer games",
+      "relation": "proposes"
+    },
+    {
+      "source": "Wu et al.",
+      "target": "interest groups",
+      "relation": "applied_to"
+    },
+    {
+      "source": "personality-based similarity",
+      "target": "two users' personality scores",
+      "relation": "based_on"
+    },
+    {
+      "source": "user similarity",
+      "target": "personality similarity",
+      "relation": "compared_with"
+    },
+    {
+      "source": "system accuracy",
+      "target": "larger user base",
+      "relation": "achieves"
+    },
+    {
+      "source": "personality information",
+      "target": "users' potential interests",
+      "relation": "compared_with"
+    },
+    {
+      "source": "purchase history",
+      "target": "similar purchased item",
+      "relation": "part_of"
+    },
+    {
+      "source": "previous works",
+      "target": "OCEAN personality",
+      "relation": "uses"
+    },
+    {
+      "source": "methods above",
+      "target": "recommendation system",
+      "relation": "applied_to"
+    },
+    {
+      "source": "we propose two novel ways",
+      "target": "recommendation system",
+      "relation": "proposes"
+    },
+    {
+      "source": "Amazon review dataset",
+      "target": "Amazon-beauty dataset",
+      "relation": "part_of"
+    },
+    {
+      "source": "Amazon review dataset",
+      "target": "Amazon-music dataset",
+      "relation": "part_of"
+    },
+    {
+      "source": "Amazon dataset",
+      "target": "beauty",
+      "relation": "part_of"
+    },
+    {
+      "source": "Amazon dataset",
+      "target": "music",
+      "relation": "part_of"
+    },
+    {
+      "source": "Receptiviti API 6",
+      "target": "Amazon dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Receptiviti API 6",
+      "target": "OCEAN model",
+      "relation": "based_on"
+    },
+    {
+      "source": "Receptiviti",
+      "target": "Amazon-music dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Personality 2018",
+      "target": "MovieLens dataset",
+      "relation": "based_on"
+    },
+    {
+      "source": "Neural Collaborative Filtering (NCF)",
+      "target": "Amazon-beauty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Neural Collaborative Filtering (NCF)",
+      "target": "Amazon-music",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Neural Collaborative Filtering (NCF)",
+      "target": "Personality'18",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Neural Collaborative Filtering",
+      "target": "Multi-layer Perceptron",
+      "relation": "part_of"
+    },
+    {
+      "source": "Neural Collaborative Filtering",
+      "target": "personality-2018",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Personality-2018",
+      "target": "NCF+Most salient Personality",
+      "relation": "trained_on"
+    },
+    {
+      "source": "NCF+Most salient Personality",
+      "target": "NCF",
+      "relation": "based_on"
+    },
+    {
+      "source": "NCF + Soft-labeled Personality",
+      "target": "NCF",
+      "relation": "based_on"
+    },
+    {
+      "source": "NCF + Hard-coded Personality",
+      "target": "NCF",
+      "relation": "based_on"
+    },
+    {
+      "source": "NCF + Most salient Personality",
+      "target": "OCEAN",
+      "relation": "applied_to"
+    },
+    {
+      "source": "NCF + Soft-labeled Personality",
+      "target": "OCEAN",
+      "relation": "applied_to"
+    },
+    {
+      "source": "NCF + Hard-coded Personality",
+      "target": "OCEAN",
+      "relation": "applied_to"
+    },
+    {
+      "source": "AML",
+      "target": "NCF+MostSalientPersonality",
+      "relation": "proposes"
+    },
+    {
+      "source": "NCF+MostSalientPersonality",
+      "target": "4-dimensional personality vector",
+      "relation": "uses"
+    },
+    {
+      "source": "NCF+MostSalientPersonality",
+      "target": "user's latent vector",
+      "relation": "applied_to"
+    },
+    {
+      "source": "NCF+MostSalientPersonality",
+      "target": "MLP",
+      "relation": "part_of"
+    },
+    {
+      "source": "2. NCF + Soft-labeled Personality",
+      "target": "Softmax function",
+      "relation": "uses"
+    },
+    {
+      "source": "2. NCF + Soft-labeled Personality",
+      "target": "personality vectors",
+      "relation": "uses"
+    },
+    {
+      "source": "2. NCF + Soft-labeled Personality",
+      "target": "weighted sum of the five personality vectors",
+      "relation": "achieves"
+    },
+    {
+      "source": "Receptiviti API",
+      "target": "personality detection from texts",
+      "relation": "applied_to"
+    },
+    {
+      "source": "two graduate students",
+      "target": "OCEAN personality model",
+      "relation": "trained_on"
+    },
+    {
+      "source": "two graduate students",
+      "target": "personality detection from texts",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Cohen's Kappa",
+      "target": "personality detection from texts",
+      "relation": "achieves"
+    },
+    {
+      "source": "Amazon-beauty dataset",
+      "target": "personality detection from texts",
+      "relation": "part_of"
+    },
+    {
+      "source": "Amazon-music dataset",
+      "target": "personality detection from texts",
+      "relation": "part_of"
+    },
+    {
+      "source": "personality-enhanced NCF",
+      "target": "NCF + Same",
+      "relation": "compared_with"
+    },
+    {
+      "source": "personality-enhanced NCF",
+      "target": "NCF + Random",
+      "relation": "compared_with"
+    },
+    {
+      "source": "personality-enhanced NCF",
+      "target": "Hit Rate (HR) @K",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "personality-enhanced NCF",
+      "target": "Normalized Discounted Cumulative Gain (NDCG) @ K",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Experiment Results",
+      "target": "Amazon-beauty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Experiment Results",
+      "target": "Amazon-music",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Experiment Results",
+      "target": "Personality2018",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "three personality-enhanced NCF models",
+      "target": "two baseline models",
+      "relation": "outperforms"
+    },
+    {
+      "source": "NCF with the most salient personality label",
+      "target": "NCF with random personality label",
+      "relation": "outperforms"
+    },
+    {
+      "source": "utilizing all five personality traits in Soft-labeled/Hard-coded NCF",
+      "target": "using the most salient personality trait in Most salient personality NCF",
+      "relation": "outperforms"
+    },
+    {
+      "source": "NCF + Softlabeled model",
+      "target": "other models",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Amazon-beauty",
+      "target": "Personality 2018",
+      "relation": "part_of"
+    },
+    {
+      "source": "Personality2018",
+      "target": "conscientiousness",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Personality2018",
+      "target": "extroversion",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Personality2018",
+      "target": "agreeableness",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Amazon-beauty",
+      "target": "conscientiousness",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Amazon-music",
+      "target": "openness",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Amazon-music",
+      "target": "agreeableness",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Amazon-music",
+      "target": "extroversion",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Amazon-music",
+      "target": "neuroticism",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Amazon-music",
+      "target": "conscientiousness",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "HR and NDCG results group by 5 personality traits in Amazon-beauty , Amazon-music , and Personality2018 datasets.",
+      "target": "Amazon-beauty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "HR and NDCG results group by 5 personality traits in Amazon-beauty , Amazon-music , and Personality2018 datasets.",
+      "target": "Amazon-music",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "HR and NDCG results group by 5 personality traits in Amazon-beauty , Amazon-music , and Personality2018 datasets.",
+      "target": "Personality2018",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "NCF+Soft-labeled model",
+      "target": "personality information",
+      "relation": "uses"
+    },
+    {
+      "source": "NCF+Same model",
+      "target": "without personality information",
+      "relation": "based_on"
+    },
+    {
+      "source": "open people",
+      "target": "popular trends",
+      "relation": "applied_to"
+    },
+    {
+      "source": "extroverts",
+      "target": "open",
+      "relation": "compared_with"
+    },
+    {
+      "source": "NCF",
+      "target": "",
+      "relation": "proposes"
+    },
+    {
+      "source": "OCEAN",
+      "target": "personality information",
+      "relation": "based_on"
+    },
+    {
+      "source": "MBTI personality model",
+      "target": "OCEAN",
+      "relation": "compared_with"
+    },
+    {
+      "source": "this work",
+      "target": "Amazon dataset",
+      "relation": "based_on"
+    },
+    {
+      "source": "this work",
+      "target": "Receptiviti API",
+      "relation": "uses"
+    },
+    {
+      "source": "this work",
+      "target": "neural collaborative filtering (NCF)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "openness",
+      "target": "music recommendation",
+      "relation": "part_of"
+    },
+    {
+      "source": "extroversion",
+      "target": "music recommendation",
+      "relation": "part_of"
+    },
+    {
+      "source": "agreeableness",
+      "target": "music recommendation",
+      "relation": "part_of"
+    },
+    {
+      "source": "conscientiousness",
+      "target": "beauty recommendation",
+      "relation": "part_of"
+    },
+    {
+      "source": "OCEAN model",
+      "target": "",
+      "relation": "achieves"
+    },
+    {
+      "source": "Dr. Liangming Pan",
+      "target": "",
+      "relation": "authored_by"
+    }
+  ]
+}

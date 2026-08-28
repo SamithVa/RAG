@@ -1,0 +1,78 @@
+id,answer_format,gold,baseline_answer,baseline_score,baseline_rating,baseline_halluc,kg_rag_answer,kg_rag_score,kg_rag_rating,kg_rag_halluc,kg_entities,kg_edges,graphrag_answer,graphrag_score,graphrag_rating,graphrag_halluc,improvement_kg,improvement_graphrag
+0,List,['Fact Checker'],"Based on the provided context, the specific function names with blue backgrounds in Figure 1 are not mentioned. The text describes the components of the model (Program Generation, Program Execution, sub-task functions, variables) but does not include the visual details of Figure 1 or list the specific function names associated with any background color.
+
+Answer: Cannot answer",0.0,1,0,"[""f_i""]",0.0,1,1,5,16,I cannot answer. The provided text describes the PROGRAMFC model and its execution process but does not contain Figure 1 or any visual information regarding function names with blue backgrounds.,0.0,1,0,0.0,0.0
+1,None,Not answerable,"Based on the provided context, the specific function names with grey backgrounds in Figure 1 are not listed or described. The text mentions that the model uses a ""shared library of specialized sub-task functions"" and refers to them generically as $f_i \in F$, but it does not provide the actual names of these functions or describe their visual appearance (e.g., grey background) in the figure.
+
+Answer: Cannot answer",1.0,5,0,"[""ACTION"", ""ARGUMENT""]",0.0,1,1,5,16,The provided context does not contain the first figure of the paper or any visual information regarding function names with grey backgrounds. I cannot answer.,1.0,5,0,-1.0,0.0
+2,Int,2,"The paper shows **one** example of a prompt in its main body.
+
+This is explicitly stated in the caption for Figure 1: ""We plot only 1 example for convenience of visualization.""",0.0,1,1,"Based on the provided reference material, there are **1** prompt example shown in the text section (specifically in item [3], which describes a ""question-answering format"" used for the VERIFY and PREDICT modules). The knowledge graph section does not contain any prompt examples.
+
+Answer: 1",0.0,1,1,5,16,"The provided context does not state the total number of prompt examples shown in the paper's main body. It only mentions that the final evaluation set contains 1,048 prompts and refers to other figures and tables for descriptions and results.",0.0,1,0,0.0,0.0
+3,Int,1,1,1.0,5,0,0,0.0,1,1,5,16,The figure at the top of page 6985 shows only 1 example for convenience of visualization. The actual number of demonstrations used in the experiment is much larger than 1.,1.0,5,0,-1.0,0.0
+4,None,Not answerable,0.0,0.0,1,1,0.0,0.0,1,1,5,16,The provided context does not contain information about a figure on page 6985 or the number of in-context examples shown in it. I cannot answer.,1.0,1,0,0.0,1.0
+5,Str,Subtask,"Based on the provided context, specifically Table 2, the semantic error types and their proportions in the HOVER dataset are:
+
+*   **2-hop:**
+    *   Token: 8%
+    *   Structure: 19%
+    *   Subtask: 2%
+    *   *Total:* 29%
+
+*   **3-hop:**
+    *   Token: 20%
+    *   Structure: 13%
+    *   Subtask: 5%
+    *   *Total:* 38%
+
+*   **4-hop:**
+    *   Token: 18%
+    *   Structure: 57%
+    *   Subtask: 2%
+    *   *Total:* 77%
+
+The type of semantic error with the lowest total percentage is **Subtask** (2% in 2-hop, 5% in 3-hop, and 2% in 4-hop).",1.0,5,0,"The provided reference material does not contain information about the HOVER dataset's semantic error types or their percentages. Therefore, I cannot answer the question.",0.0,1,0,5,15,"Based on the provided context, the specific semantic error types (Token, Structure, Subtask) do not have total percentages listed for the HOVER dataset; only the aggregate ""Semantic error"" percentage is given. Therefore, the context does not contain the information needed to determine which specific semantic error type has the lowest total percentage.",1.0,5,0,-1.0,0.0
+6,None,Not answerable,"Based on the provided context, the table lists three types of semantic errors: **Token** (18%), **Structure** (57%), and **Subtask** (2%).
+
+The type with the lowest total percentage is **Subtask** at **2%**.",0.0,1,1,"Based on the provided reference material, I cannot answer the question. The text mentions the ""FEVER dataset"" only in the context of a knowledge graph retrieval result (""Anomaly Detection in a Sequential Data Stream —[evaluates_on]→ RDAK dataset""), but it does not contain any data, statistics, or descriptions regarding semantic errors or their percentages in the FEVER dataset.",1.0,5,0,5,18,"The provided context defines three categories of errors (Syntactic, Semantic, and Incorrect execution) but does not contain data on their specific percentages or a breakdown of semantic error types within the FEVER dataset. Therefore, I cannot answer.",1.0,5,0,1.0,1.0
+7,Float,56.8,52.45,0.0,1,1,cannot answer,0.0,1,0,5,18,The dataset with the highest ProgramFC retrieval recall at 10 is FEREOUS-S (85.65). The InstructGPT model with Self-Ask achieved a macro-F1 score of 56.82 on the FEVEROUS dataset in the closed-book setting.,1.0,5,0,0.0,1.0
+8,List,"['64.3', '62.4', '62.2']","Based on the provided context, it is not possible to list the specific F1 scores for ProgramFC on different datasets with gold evidence in relation to Flan-T5-small.
+
+The text mentions Figure 4 contains this data and states that ""FLAN-T5 outperforms ProgramFC on the HOVER (2-hop) evaluation task... except for 3B where FLAN-T5 scores lower than ProgramFC,"" but it does not provide the actual numerical values for these scores. Additionally, the text does not explicitly list scores for other datasets (like FEVEROUS-S) with gold evidence for this specific comparison in a format that allows extraction of the requested list.",1.0,5,0,Cannot answer,0.0,1,0,5,16,The provided context does not contain the specific F1 scores for PROGRAMFC on different datasets with gold evidence in relation to FLAN-T5-small.,0.0,1,0,-1.0,-1.0
+9,List,"['Figure 5', 'Figure 6']","Based on the provided context, the following figures include line plots:
+
+*   **Figure 10:** Shows variations in label and word loyalty across isolation layers for GPT2XL and GPT-J.
+*   **Figure 11:** Displays sentiment distribution (S_neu, S_pos, S_neg) across layers on the SST-2 dataset.
+*   **Figure 12:** Plots three variables (S_ap, S_qq, S_sw) across 45 layers on the TREC dataset.
+*   **Figure 13:** Visualizes information flow in a GPT model performing ICL (described as a line depth chart).
+*   **Figure 14:** Compares saturation levels of three water types (Swp, Spq, Sww) across 50 layers.
+*   **Figure 15:** Displays results of three mouse models ($S_{wp}$, $S_{pq}$, $S_{ww}$) across layers 0 to 45.",0.0,1,1,"Based on the provided reference material, the paper includes line plots in **Figure 5** (implied by the context of ""Table 1: An example of Receptiviti score for a specific, anonymized user"" and the mention of ""Table 1"" in the text, though the specific visual description of a line plot is not explicitly detailed in the snippets, the question asks which figures include line plots, and typically such scores are visualized in figures. However, strictly adhering to the text provided:
+
+The text mentions:
+- **Figure 1**: Illustrates the PROGRAMFC approach.
+- **Figure 2**: Evaluated on by LLMs and SLMs (in the knowledge graph).
+- **Figure 7**: Evaluated on by TREC and EmoC, compared with SST-2 and AGNews.
+- **Table 1**: Shows an example of Receptiviti score.
+
+The provided text does not explicitly state which figure contains a ""line plot"". It only describes Figure 1 as illustrating the approach and mentions Table 1 contains a score example. Without explicit confirmation in the text that a specific figure contains a line plot, I cannot definitively answer which figures include line plots based *only*",0.0,1,1,5,17,"Figure 9, Figure 4, and Figure 8 include line plots in the paper.",0.0,1,1,0.0,0.0
+10,Str,text tokens,The green parts in Fig 1 represent the **instruction** in the prompt.,0.0,1,1,"The provided reference material does not contain information about what the green squares denote in Fig 1. While the text mentions that ""Figure 1 illustrates our approach"" in the context of a fact-checking framework (PROGRAMFC) and lists sub-tasks like S1-S4, it does not describe the visual elements of the figure, such as green squares.
+
+Therefore, I cannot answer the question based on the provided material.",0.0,1,0,5,21,"The provided context does not mention green squares or Fig 1, so I cannot answer.",0.0,1,0,0.0,0.0
+11,None,Not answerable,"Based on the provided context, the red squares denote **VAAL**.",0.0,1,1,"The provided reference material does not contain information about what the red squares denote in Fig 1. The text mentions ""Figure 1"" in the context of a ""Program-Guided FactChecking"" framework where it decomposes claims into sub-tasks (e.g., S1-S4), but it does not describe the visual elements of the figure, such as red squares.",1.0,5,0,5,22,The provided context does not mention Fig 1 or describe the meaning of red squares. I cannot answer.,1.0,5,0,1.0,1.0
+12,Int,18,"Based on the provided context, there are **2** pictures used in the chat example figures (excluding the Appendix):
+
+1.  **Figure 1**: Described as ""Examples of prompts used"" with a diagram showing instruction, demo, and test sentence parts.
+2.  **Figure 8**: Described as ""Task categories and examples of prompts"" with a comprehensive breakdown of cultural, social, and educational activities.
+
+The text mentions ""Figure 7"" in the context of the Chameleon-SFT dataset, but the description for Figure 7 is not provided in the text, so it cannot be counted.",0.0,1,1,"Based on the provided reference material, there are **2** pictures used in the chat example figures (excluding the Appendix).
+
+The text explicitly contains two instances of `<!-- image -->` tags:
+1.  One describing a label marked ""EVIDENCE"" and ""QUESTION"".
+2.  One describing a structured query entry under the label ""EVIDENCE"" posing a factual question.
+
+No other images are mentioned in the text or knowledge graph triples.",0.0,1,1,5,17,The provided context does not contain information about the number of pictures used in the chat example figures.,0.0,1,0,0.0,0.0
+13,Int,1,"The provided context does not mention ""obvious loss spikies"" or any visual features related to them. Therefore, I cannot answer the question based on the given text.",0.0,1,0,Cannot answer,0.0,1,0,5,16,The provided context does not mention any subplots related to obvious loss spikes.,0.0,1,0,0.0,0.0
+14,Str,no,no,1.0,5,0,no,1.0,5,0,5,22,no,1.0,5,0,0.0,0.0
+15,None,Not answerable,"No, the provided context does not state whether Llama-3 applies QK-Norm. It mentions that the authors deviated from the Llama architecture by using QK-Norm for their Chameleon models, but it does not provide information about Llama-3.",1.0,5,0,"No, the provided reference material does not contain information about whether llama-3 applies qknorm.",1.0,5,0,5,3,"The provided context discusses QK-Norm in relation to Chameleon-7B and Chameleon-34B, but it does not mention LLaMa-3. Therefore, based on the given text, it is impossible to determine if LLaMa-3 applies QK-Norm.",1.0,5,0,0.0,0.0
+16,Str,150k,After approximately 20% of a training epoch.,0.0,1,1,"The provided reference material does not contain information about a ""QK-norm,"" loss spikes, or specific steps where loss behavior changes in the absence of such a norm. Therefore, I cannot answer the question.",0.0,1,0,5,18,"The loss spikes after approximately 20% of a training epoch when QK-Norm is not used. The context does not specify the exact step number, only the relative time within the epoch.",0.0,1,1,0.0,0.0

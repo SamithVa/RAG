@@ -1,0 +1,61 @@
+# LangChain / RAG
+langchain>=0.4.0
+langchain-core>=0.4.0
+langchain-community>=0.4.0
+langchain-chroma>=0.2.0
+langchain-text-splitters>=0.4.0
+langchain-openai>=0.4.0
+
+# Vector DB
+chromadb>=0.5.0
+
+# Embedding / Reranking
+sentence-transformers>=3.0.0
+rank_bm25>=0.2.2
+
+# LLM inference (vLLM serves both chat and embedding models)
+openai>=1.0.0
+
+# Graph store: networkx + GraphML (file-based; no DB server). networkx listed below.
+
+# Data processing
+pandas>=2.2.1
+numpy>=1.26.0
+pyvis>=0.3.2
+networkx>=3.2.1
+
+# Data scraping
+requests>=2.32.0
+beautifulsoup4>=4.12.3
+pypdf>=4.2.0
+
+# Evaluation
+ragas>=0.2.0
+
+# Utilities
+python-dotenv>=1.0.1
+tqdm>=4.66.4
+pyyaml>=6.0
+
+
+docling
+matplotlib
+tqdm
+networkx
+pillow
+spacy
+transformers
+
+# GraphRAG + RAG-Techniques notebooks
+langchain-classic>=1.0        # ContextualCompressionRetriever / LLMChainExtractor (langchain 1.x split)
+faiss-cpu>=1.8                # FAISS vector store (graph_rag notebook)
+scikit-learn>=1.4             # cosine_similarity (graph_rag notebook)
+nltk>=3.8                     # WordNet lemmatizer (graph_rag notebook)
+
+# Interactive app
+gradio>=4.44                  # app.py — upload PDF, pick RAG method, index, ask
+pymupdf>=1.24                 # PDF text/image extraction (multi_model_rag notebook)
+# spaCy English model used by graphrag concept extraction is NOT on PyPI — install once:
+#   python -m spacy download en_core_web_sm
+
+rank-bm25

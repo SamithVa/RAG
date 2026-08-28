@@ -1,0 +1,250 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 750px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+             #loadingBar {
+                 position:absolute;
+                 top:0px;
+                 left:0px;
+                 width: 100%;
+                 height: 750px;
+                 background-color:rgba(200,200,200,0.8);
+                 -webkit-transition: all 0.5s ease;
+                 -moz-transition: all 0.5s ease;
+                 -ms-transition: all 0.5s ease;
+                 -o-transition: all 0.5s ease;
+                 transition: all 0.5s ease;
+                 opacity:1;
+             }
+
+             #bar {
+                 position:absolute;
+                 top:0px;
+                 left:0px;
+                 width:20px;
+                 height:20px;
+                 margin:auto auto auto auto;
+                 border-radius:11px;
+                 border:2px solid rgba(30,30,30,0.05);
+                 background: rgb(0, 173, 246); /* Old browsers */
+                 box-shadow: 2px 0px 4px rgba(0,0,0,0.4);
+             }
+
+             #border {
+                 position:absolute;
+                 top:10px;
+                 left:10px;
+                 width:500px;
+                 height:23px;
+                 margin:auto auto auto auto;
+                 box-shadow: 0px 0px 4px rgba(0,0,0,0.2);
+                 border-radius:10px;
+             }
+
+             #text {
+                 position:absolute;
+                 top:8px;
+                 left:530px;
+                 width:30px;
+                 height:50px;
+                 margin:auto auto auto auto;
+                 font-size:22px;
+                 color: #000000;
+             }
+
+             div.outerBorder {
+                 position:relative;
+                 top:400px;
+                 width:600px;
+                 height:44px;
+                 margin:auto auto auto auto;
+                 border:8px solid rgba(0,0,0,0.1);
+                 background: rgb(252,252,252); /* Old browsers */
+                 background: -moz-linear-gradient(top,  rgba(252,252,252,1) 0%, rgba(237,237,237,1) 100%); /* FF3.6+ */
+                 background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgba(252,252,252,1)), color-stop(100%,rgba(237,237,237,1))); /* Chrome,Safari4+ */
+                 background: -webkit-linear-gradient(top,  rgba(252,252,252,1) 0%,rgba(237,237,237,1) 100%); /* Chrome10+,Safari5.1+ */
+                 background: -o-linear-gradient(top,  rgba(252,252,252,1) 0%,rgba(237,237,237,1) 100%); /* Opera 11.10+ */
+                 background: -ms-linear-gradient(top,  rgba(252,252,252,1) 0%,rgba(237,237,237,1) 100%); /* IE10+ */
+                 background: linear-gradient(to bottom,  rgba(252,252,252,1) 0%,rgba(237,237,237,1) 100%); /* W3C */
+                 filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#fcfcfc', endColorstr='#ededed',GradientType=0 ); /* IE6-9 */
+                 border-radius:72px;
+                 box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+             }
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+            <div id="loadingBar">
+              <div class="outerBorder">
+                <div id="text">0%</div>
+                <div id="border">
+                  <div id="bar"></div>
+                </div>
+              </div>
+            </div>
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"group": "Person", "id": "4ea44706eb0c", "label": "Xinyuan Lu", "shape": "dot", "size": 10}, {"group": "Person", "id": "4ebd6eda3975", "label": "Min-Yen Kan", "shape": "dot", "size": 10}, {"group": "Concept", "id": "0e13bf59be4b", "label": "personality information", "shape": "dot", "size": 10}, {"group": "Concept", "id": "7eb836c2b8ef", "label": "users\u0027 potential interests", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "b6f1baf8ee55", "label": "Amazon-beauty", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "6459429026dc", "label": "Personality 2018", "shape": "dot", "size": 10}, {"group": "Concept", "id": "792fcedf9fae", "label": "conscientiousness", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "4a7ac30cdad2", "label": "MovieLens dataset", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "376845d5d772", "label": "Amazon-music", "shape": "dot", "size": 10}, {"group": "Concept", "id": "536801a526cb", "label": "openness", "shape": "dot", "size": 10}, {"group": "Concept", "id": "a725d336756c", "label": "agreeableness", "shape": "dot", "size": 10}, {"group": "Concept", "id": "b564edbe03c6", "label": "extroversion", "shape": "dot", "size": 10}, {"group": "Concept", "id": "b70abc6b6bf1", "label": "neuroticism", "shape": "dot", "size": 10}, {"group": "Method", "id": "40fdd5a3498b", "label": "Improving Recommendation Systems with User Personality Inferred from Product Reviews", "shape": "dot", "size": 10}, {"group": "Concept", "id": "ed5e5fc9927d", "label": "Recommendation Systems", "shape": "dot", "size": 10}, {"group": "Concept", "id": "1d5b12153a4d", "label": "Psychology", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "215fd39bbe33", "label": "Amazon review dataset", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "a478131e35f9", "label": "Amazon-beauty dataset", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "6ad52bf7ad24", "label": "Amazon-music dataset", "shape": "dot", "size": 10}, {"group": "Task", "id": "3c9658dee087", "label": "personality detection from texts", "shape": "dot", "size": 10}, {"group": "Method", "id": "b5dc9145c347", "label": "Receptiviti API", "shape": "dot", "size": 10}, {"group": "Concept", "id": "97718a1ce6b3", "label": "Openness", "shape": "dot", "size": 10}, {"group": "Concept", "id": "f513b34853dd", "label": "Conscientiousness", "shape": "dot", "size": 10}, {"group": "Concept", "id": "b64f0f4c527e", "label": "Extroversion", "shape": "dot", "size": 10}, {"group": "Concept", "id": "daf45622d057", "label": "Agreeableness", "shape": "dot", "size": 10}, {"group": "Concept", "id": "a4cba78fc70f", "label": "Neuroticism", "shape": "dot", "size": 10}, {"group": "Organization", "id": "b8db7eb56b7e", "label": "IBM Personality Insights", "shape": "dot", "size": 10}, {"group": "Organization", "id": "403e42fc457c", "label": "Receptiviti", "shape": "dot", "size": 10}, {"group": "Model", "id": "a75954541fc5", "label": "OCEAN personality model", "shape": "dot", "size": 10}, {"group": "Organization", "id": "816658ac24d8", "label": "Humantic AI", "shape": "dot", "size": 10}, {"group": "Concept", "id": "fa5d705924d3", "label": "personality scores", "shape": "dot", "size": 10}, {"group": "Method", "id": "77f1e76707d3", "label": "neural-based recommendation systems", "shape": "dot", "size": 10}, {"group": "Model", "id": "90d5c27fe57f", "label": "OCEAN Model", "shape": "dot", "size": 10}, {"group": "Concept", "id": "ce443d72f381", "label": "personality traits", "shape": "dot", "size": 10}, {"group": "Method", "id": "ab0e2036fb81", "label": "Automatic Personality Detection", "shape": "dot", "size": 10}, {"group": "Task", "id": "e6e6e96e5b3b", "label": "Personality Questionnaires", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "b8f72bab75ae", "label": "Social Media Posts", "shape": "dot", "size": 10}, {"group": "Concept", "id": "2abc7e4e3aaa", "label": "Lexical Selection", "shape": "dot", "size": 10}, {"group": "Concept", "id": "b4c0e2d63aa8", "label": "Grammatical Selection", "shape": "dot", "size": 10}, {"group": "Method", "id": "471063931a8e", "label": "Personality-based Recommendation Systems", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "0570537c21ea", "label": "Product reviews", "shape": "dot", "size": 10}, {"group": "Person", "id": "0d1c968f5e8a", "label": "Winoto", "shape": "dot", "size": 10}, {"group": "Method", "id": "e9e12dad34dd", "label": "Matrix Factorization", "shape": "dot", "size": 10}, {"group": "Person", "id": "f7f873beef2f", "label": "Tang", "shape": "dot", "size": 10}, {"group": "Organization", "id": "c33b0e1f6264", "label": "Asabere et al.", "shape": "dot", "size": 10}, {"group": "Task", "id": "c579a229cbb0", "label": "personality-based Recommendation Systems", "shape": "dot", "size": 10}, {"group": "Person", "id": "121d2f20cb05", "label": "Yang and Huang", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "f6e95d7c2c59", "label": "computer games", "shape": "dot", "size": 10}, {"group": "Concept", "id": "a0c10d266dc0", "label": "purchase history", "shape": "dot", "size": 10}, {"group": "Concept", "id": "3cdd5e25da2d", "label": "similar purchased item", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "18a04d0c4b96", "label": "Amazon dataset", "shape": "dot", "size": 10}, {"group": "Concept", "id": "bd273e238dc0", "label": "beauty", "shape": "dot", "size": 10}, {"group": "Concept", "id": "18d676991926", "label": "music", "shape": "dot", "size": 10}, {"group": "Method", "id": "45be6ee1249d", "label": "Receptiviti API 6", "shape": "dot", "size": 10}, {"group": "Model", "id": "139354864213", "label": "OCEAN model", "shape": "dot", "size": 10}, {"group": "Method", "id": "ea705c443668", "label": "Neural Collaborative Filtering (NCF)", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "250bdc3b92c0", "label": "Personality\u002718", "shape": "dot", "size": 10}, {"group": "Method", "id": "28db7d6d1ba2", "label": "Neural Collaborative Filtering", "shape": "dot", "size": 10}, {"group": "Model", "id": "834730b1b560", "label": "Multi-layer Perceptron", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "31468fbcb03f", "label": "personality-2018", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "98f892804de5", "label": "Personality-2018", "shape": "dot", "size": 10}, {"group": "Model", "id": "8a3579dc0ac8", "label": "NCF+Most salient Personality", "shape": "dot", "size": 10}, {"group": "Model", "id": "079da685030f", "label": "NCF", "shape": "dot", "size": 10}, {"group": "Model", "id": "d953d7068d33", "label": "NCF + Soft-labeled Personality", "shape": "dot", "size": 10}, {"group": "Concept", "id": "d9a814d4bccf", "label": "OCEAN", "shape": "dot", "size": 10}, {"group": "Model", "id": "4dff1542d3ba", "label": "NCF + Hard-coded Personality", "shape": "dot", "size": 10}, {"group": "Organization", "id": "c043056a0a32", "label": "AML", "shape": "dot", "size": 10}, {"group": "Model", "id": "6653714018cd", "label": "NCF+MostSalientPersonality", "shape": "dot", "size": 10}, {"group": "Concept", "id": "67ff404e5c32", "label": "4-dimensional personality vector", "shape": "dot", "size": 10}, {"group": "Concept", "id": "86534391e4cd", "label": "user\u0027s latent vector", "shape": "dot", "size": 10}, {"group": "Method", "id": "afcc00c33b87", "label": "MLP", "shape": "dot", "size": 10}, {"group": "Metric", "id": "15b6db2fe3aa", "label": "Cohen\u0027s Kappa", "shape": "dot", "size": 10}, {"group": "Model", "id": "a38667afe8b1", "label": "personality-enhanced NCF", "shape": "dot", "size": 10}, {"group": "Method", "id": "532e85cafe2a", "label": "NCF + Same", "shape": "dot", "size": 10}, {"group": "Method", "id": "409c1612ae6d", "label": "NCF + Random", "shape": "dot", "size": 10}, {"group": "Metric", "id": "f2f76b5236da", "label": "Hit Rate (HR) @K", "shape": "dot", "size": 10}, {"group": "Metric", "id": "b28fe936a6ee", "label": "Normalized Discounted Cumulative Gain (NDCG) @ K", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "476f75153dba", "label": "Personality2018", "shape": "dot", "size": 10}, {"group": "Model", "id": "f0e41b8dc0fa", "label": "NCF+Soft-labeled model", "shape": "dot", "size": 10}, {"group": "Model", "id": "a0077a64a97c", "label": "MBTI personality model", "shape": "dot", "size": 10}, {"group": "Model", "id": "91491a19842e", "label": "PROGRAMFC", "shape": "dot", "size": 10}, {"group": "Task", "id": "01658739b3d3", "label": "Fact-Checking", "shape": "dot", "size": 10}, {"group": "Method", "id": "fc61b58f0462", "label": "Large Language Models", "shape": "dot", "size": 10}, {"group": "Concept", "id": "bf44b8689212", "label": "In-context Learning", "shape": "dot", "size": 10}, {"group": "Task", "id": "caf2b892d336", "label": "FactChecking", "shape": "dot", "size": 10}, {"group": "Method", "id": "08003b975450", "label": "Program Generation", "shape": "dot", "size": 10}, {"group": "Model", "id": "9ef4472b02eb", "label": "Large Language Models (LLMs)", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "da95feece334", "label": "HOVER", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "dc4017889f87", "label": "FEVEROUS", "shape": "dot", "size": 10}, {"group": "Model", "id": "7edb7bdeed0c", "label": "fact-checking model F", "shape": "dot", "size": 10}, {"group": "Task", "id": "b87631e48a9b", "label": "fact-checking", "shape": "dot", "size": 10}, {"group": "Model", "id": "2377d8bd8d9a", "label": "BERT-FC", "shape": "dot", "size": 10}, {"group": "Model", "id": "24b7f5e560cf", "label": "LisT5", "shape": "dot", "size": 10}, {"group": "Model", "id": "608f58d2df6a", "label": "RoBERTa-NLI", "shape": "dot", "size": 10}, {"group": "Model", "id": "f743ca696c19", "label": "DeBERTaV3-NLI", "shape": "dot", "size": 10}, {"group": "Model", "id": "86f96760feda", "label": "MULTIVERS", "shape": "dot", "size": 10}, {"group": "Model", "id": "7bdf3fadec30", "label": "FLAN-T5", "shape": "dot", "size": 10}, {"group": "Method", "id": "e81509b38d06", "label": "Codex", "shape": "dot", "size": 10}, {"group": "Model", "id": "b177cd4f05d2", "label": "FLAN-T5-small (80M parameters)", "shape": "dot", "size": 10}, {"group": "Model", "id": "0b62409c8b55", "label": "FLAN-T5-XXL (11B)", "shape": "dot", "size": 10}, {"group": "Metric", "id": "16ad35137531", "label": "Incorrect execution", "shape": "dot", "size": 10}, {"group": "Task", "id": "596b0ccab1a5", "label": "fake news detection", "shape": "dot", "size": 10}, {"group": "Task", "id": "cbd44fe05761", "label": "multi-modal fact-checking", "shape": "dot", "size": 10}, {"group": "Model", "id": "6f7a8e153d77", "label": "large language models", "shape": "dot", "size": 10}, {"group": "Task", "id": "01199732845b", "label": "text classification", "shape": "dot", "size": 10}, {"group": "Task", "id": "e72f8046dc4d", "label": "mathematical reasoning", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "9c677286866a", "label": "Wikipedia", "shape": "dot", "size": 10}, {"group": "Person", "id": "38a7c3fd1ba4", "label": "Soleimani et al.", "shape": "dot", "size": 10}, {"group": "Person", "id": "05935b26cc31", "label": "Jiang et al.", "shape": "dot", "size": 10}, {"group": "Person", "id": "79f679ad3597", "label": "Nie et al.", "shape": "dot", "size": 10}, {"group": "Person", "id": "28850b998744", "label": "He et al.", "shape": "dot", "size": 10}, {"group": "Task", "id": "52a04dfa637e", "label": "two-hop claims", "shape": "dot", "size": 10}, {"group": "Task", "id": "9a2e4436f3c5", "label": "four-hop claims", "shape": "dot", "size": 10}, {"group": "Person", "id": "aa2185252c1c", "label": "Wadden et al.", "shape": "dot", "size": 10}, {"group": "Task", "id": "279948249746", "label": "QUESTION", "shape": "dot", "size": 10}, {"group": "Method", "id": "0b4c12d7e0a7", "label": "VERIFY", "shape": "dot", "size": 10}, {"group": "Task", "id": "42b443a7b1b7", "label": "Open-book", "shape": "dot", "size": 10}, {"group": "Task", "id": "a04d53a65718", "label": "Closed-book", "shape": "dot", "size": 10}, {"group": "Method", "id": "5e4e7572bfc2", "label": "answer generation framework", "shape": "dot", "size": 10}, {"group": "Method", "id": "a52b2f3ef021", "label": "ProgramFC", "shape": "dot", "size": 10}, {"group": "Metric", "id": "256213cb179b", "label": "HOVER (4-hop)", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "f623e75af30e", "label": "D", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "17055ee196fe", "label": "HOVER 4-hop dataset", "shape": "dot", "size": 10}, {"group": "Task", "id": "8da2777cf762", "label": "automated fact-checking", "shape": "dot", "size": 10}, {"group": "Concept", "id": "81861c829fa0", "label": "natural language processing", "shape": "dot", "size": 10}, {"group": "Person", "id": "3db4140220a3", "label": "Thorne and Vlachos, 2018", "shape": "dot", "size": 10}, {"group": "Person", "id": "86bd1d08177c", "label": "Glockner et al., 2022", "shape": "dot", "size": 10}, {"group": "Person", "id": "802a02c2a0db", "label": "Guo et al., 2022", "shape": "dot", "size": 10}, {"group": "Person", "id": "50a1cc33cdfa", "label": "Jiang et al., 2020", "shape": "dot", "size": 10}, {"group": "Person", "id": "aae09add84fe", "label": "Nguyen et al., 2020", "shape": "dot", "size": 10}, {"group": "Person", "id": "0fda0d5489a6", "label": "Aly and Vlachos, 2022", "shape": "dot", "size": 10}, {"group": "Person", "id": "0556311bebfe", "label": "Chen et al., 2022a", "shape": "dot", "size": 10}, {"group": "Person", "id": "0c1f04161f13", "label": "James Cameron", "shape": "dot", "size": 10}, {"group": "Model", "id": "90c19d88a4c7", "label": "Interstellar", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "239a0f8e1cf8", "label": "mbzuai-nlp/ProgramFC", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "fceadee4c973", "label": "HOVER dataset", "shape": "dot", "size": 10}, {"group": "Task", "id": "2c2a8539c5c7", "label": "three-hop claims", "shape": "dot", "size": 10}, {"group": "Method", "id": "3e8d139fb84c", "label": "one-step prediction", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "ecf432ad7736", "label": "FEREOUS-S", "shape": "dot", "size": 10}, {"group": "Method", "id": "1d534d09f971", "label": "One-step Retrieval", "shape": "dot", "size": 10}, {"group": "Method", "id": "d13fdbd5baa7", "label": "fact-checking system", "shape": "dot", "size": 10}, {"group": "Concept", "id": "bfbfa724b634", "label": "Explanability", "shape": "dot", "size": 10}, {"group": "Concept", "id": "7267eacef238", "label": "Data efficiency", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "539371440736", "label": "FEVER", "shape": "dot", "size": 10}, {"group": "Person", "id": "60b8805d419f", "label": "Thorne et al.", "shape": "dot", "size": 10}, {"group": "Method", "id": "cfa06d13beaf", "label": "Zhou et al.", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "f31752332148", "label": "Chameleon-SFT", "shape": "dot", "size": 10}, {"group": "Concept", "id": "6697223491a6", "label": "Chain-of-Thought Reasoning", "shape": "dot", "size": 10}, {"group": "Person", "id": "18c0f220e85e", "label": "Wei et al.", "shape": "dot", "size": 10}, {"group": "Person", "id": "953ccb9cf770", "label": "Kojima et al.", "shape": "dot", "size": 10}, {"group": "Person", "id": "b45bbbf5eaab", "label": "Wang et al.", "shape": "dot", "size": 10}, {"group": "Method", "id": "5421556ca9f9", "label": "instruction tuning", "shape": "dot", "size": 10}, {"group": "Method", "id": "9f5d7ebb2c97", "label": "CoT", "shape": "dot", "size": 10}, {"group": "Method", "id": "7382d0100f9a", "label": "program-guided reasoning", "shape": "dot", "size": 10}, {"group": "Method", "id": "d8388cb6c84f", "label": "tool-augmented language models", "shape": "dot", "size": 10}, {"group": "Task", "id": "9c00fa000251", "label": "claim verification", "shape": "dot", "size": 10}, {"group": "Person", "id": "cfc4cb2513ca", "label": "Pan et al.", "shape": "dot", "size": 10}, {"group": "Model", "id": "9b5677c0863c", "label": "interpreter", "shape": "dot", "size": 10}, {"group": "Method", "id": "521238487fe2", "label": "reasoning program P", "shape": "dot", "size": 10}, {"group": "Concept", "id": "3f6a30b519b2", "label": "claim C", "shape": "dot", "size": 10}, {"group": "Method", "id": "048b2989a0e5", "label": "f i", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "04be80e72b51", "label": "A i", "shape": "dot", "size": 10}, {"group": "Method", "id": "7e2034cd6ec1", "label": "V i = f i ( A i )", "shape": "dot", "size": 10}, {"group": "Model", "id": "00a36d1346d0", "label": "T5", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "509e0f60845d", "label": "FewNERD", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "68ee069c15c3", "label": "TACREV", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "6ac2a6d9b2d3", "label": "ACE05", "shape": "dot", "size": 10}, {"group": "Method", "id": "d1b0be53e64d", "label": "retriever component", "shape": "dot", "size": 10}, {"group": "Concept", "id": "1786fb1196d8", "label": "gold evidence", "shape": "dot", "size": 10}, {"group": "Concept", "id": "d6e021776445", "label": "retrieved evidence", "shape": "dot", "size": 10}, {"group": "Task", "id": "fc2f77893a8c", "label": "open-book retrieval mode", "shape": "dot", "size": 10}, {"group": "Task", "id": "adf4347f66d9", "label": "closed-book retrieval mode", "shape": "dot", "size": 10}, {"group": "Method", "id": "fb6a72bbc33f", "label": "RAG", "shape": "dot", "size": 10}, {"group": "Method", "id": "ed17b999a003", "label": "question answering system", "shape": "dot", "size": 10}, {"group": "Person", "id": "9c0cfdb4d369", "label": "Yang et al.", "shape": "dot", "size": 10}, {"group": "Model", "id": "1a73752402ba", "label": "PROGRAMFC (IV)", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "7b9a4d2fdee0", "label": "FEVEROUS-S", "shape": "dot", "size": 10}, {"group": "Method", "id": "4daa6d686a53", "label": "pretrained Transformers", "shape": "dot", "size": 10}, {"group": "Method", "id": "d92ba6d150fc", "label": "FC/NLI fine-tuned models", "shape": "dot", "size": 10}, {"group": "Method", "id": "777cd23e04e9", "label": "in-context learning models", "shape": "dot", "size": 10}, {"group": "Model", "id": "30dc139c6b40", "label": "InstructGPT", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "abd96e074853", "label": "text-davinci-002", "shape": "dot", "size": 10}, {"group": "Person", "id": "b08ff18abe17", "label": "Ouyang et al.", "shape": "dot", "size": 10}, {"group": "Task", "id": "dda84144b017", "label": "NER", "shape": "dot", "size": 10}, {"group": "Task", "id": "82786167e8b7", "label": "EAE", "shape": "dot", "size": 10}, {"group": "Task", "id": "adf72a0db2cb", "label": "RE", "shape": "dot", "size": 10}, {"group": "Task", "id": "4e67af4d9f8c", "label": "ED", "shape": "dot", "size": 10}, {"group": "Model", "id": "e8024c40f5ca", "label": "SLMs", "shape": "dot", "size": 10}, {"group": "Model", "id": "f75599290ec7", "label": "GPT-4", "shape": "dot", "size": 10}, {"group": "Dataset", "id": "4bc60aa2c59b", "label": "FewNER", "shape": "dot", "size": 10}, {"group": "Method", "id": "c2b945fc68e3", "label": "ZS-CoT", "shape": "dot", "size": 10}]);
+                  edges = new vis.DataSet([{"arrows": "to", "from": "4ea44706eb0c", "label": "authored_by", "to": "4ebd6eda3975", "width": 1}, {"arrows": "to", "from": "0e13bf59be4b", "label": "compared_with", "to": "7eb836c2b8ef", "width": 1}, {"arrows": "to", "from": "b6f1baf8ee55", "label": "part_of", "to": "6459429026dc", "width": 1}, {"arrows": "to", "from": "b6f1baf8ee55", "label": "evaluates_on", "to": "792fcedf9fae", "width": 1}, {"arrows": "to", "from": "6459429026dc", "label": "based_on", "to": "4a7ac30cdad2", "width": 1}, {"arrows": "to", "from": "376845d5d772", "label": "evaluates_on", "to": "536801a526cb", "width": 1}, {"arrows": "to", "from": "376845d5d772", "label": "evaluates_on", "to": "a725d336756c", "width": 1}, {"arrows": "to", "from": "376845d5d772", "label": "evaluates_on", "to": "b564edbe03c6", "width": 1}, {"arrows": "to", "from": "376845d5d772", "label": "evaluates_on", "to": "b70abc6b6bf1", "width": 1}, {"arrows": "to", "from": "376845d5d772", "label": "evaluates_on", "to": "792fcedf9fae", "width": 1}, {"arrows": "to", "from": "40fdd5a3498b", "label": "applied_to", "to": "ed5e5fc9927d", "width": 1}, {"arrows": "to", "from": "40fdd5a3498b", "label": "based_on", "to": "1d5b12153a4d", "width": 1}, {"arrows": "to", "from": "215fd39bbe33", "label": "part_of", "to": "a478131e35f9", "width": 1}, {"arrows": "to", "from": "215fd39bbe33", "label": "part_of", "to": "6ad52bf7ad24", "width": 1}, {"arrows": "to", "from": "a478131e35f9", "label": "part_of", "to": "3c9658dee087", "width": 1}, {"arrows": "to", "from": "6ad52bf7ad24", "label": "part_of", "to": "3c9658dee087", "width": 1}, {"arrows": "to", "from": "b5dc9145c347", "label": "achieves", "to": "97718a1ce6b3", "width": 1}, {"arrows": "to", "from": "b5dc9145c347", "label": "achieves", "to": "f513b34853dd", "width": 1}, {"arrows": "to", "from": "b5dc9145c347", "label": "achieves", "to": "b64f0f4c527e", "width": 1}, {"arrows": "to", "from": "b5dc9145c347", "label": "achieves", "to": "daf45622d057", "width": 1}, {"arrows": "to", "from": "b5dc9145c347", "label": "achieves", "to": "a4cba78fc70f", "width": 1}, {"arrows": "to", "from": "b5dc9145c347", "label": "applied_to", "to": "3c9658dee087", "width": 1}, {"arrows": "to", "from": "b8db7eb56b7e", "label": "compared_with", "to": "403e42fc457c", "width": 1}, {"arrows": "to", "from": "403e42fc457c", "label": "uses", "to": "a75954541fc5", "width": 1}, {"arrows": "to", "from": "403e42fc457c", "label": "evaluates_on", "to": "6ad52bf7ad24", "width": 1}, {"arrows": "to", "from": "816658ac24d8", "label": "compared_with", "to": "403e42fc457c", "width": 1}, {"arrows": "to", "from": "fa5d705924d3", "label": "applied_to", "to": "77f1e76707d3", "width": 1}, {"arrows": "to", "from": "90d5c27fe57f", "label": "uses", "to": "ce443d72f381", "width": 1}, {"arrows": "to", "from": "ab0e2036fb81", "label": "compared_with", "to": "e6e6e96e5b3b", "width": 1}, {"arrows": "to", "from": "ab0e2036fb81", "label": "evaluates_on", "to": "b8f72bab75ae", "width": 1}, {"arrows": "to", "from": "ab0e2036fb81", "label": "uses", "to": "2abc7e4e3aaa", "width": 1}, {"arrows": "to", "from": "ab0e2036fb81", "label": "uses", "to": "b4c0e2d63aa8", "width": 1}, {"arrows": "to", "from": "471063931a8e", "label": "evaluates_on", "to": "0570537c21ea", "width": 1}, {"arrows": "to", "from": "0d1c968f5e8a", "label": "proposes", "to": "e9e12dad34dd", "width": 1}, {"arrows": "to", "from": "f7f873beef2f", "label": "authored_by", "to": "e9e12dad34dd", "width": 1}, {"arrows": "to", "from": "c33b0e1f6264", "label": "proposes", "to": "c579a229cbb0", "width": 1}, {"arrows": "to", "from": "121d2f20cb05", "label": "proposes", "to": "f6e95d7c2c59", "width": 1}, {"arrows": "to", "from": "a0c10d266dc0", "label": "part_of", "to": "3cdd5e25da2d", "width": 1}, {"arrows": "to", "from": "18a04d0c4b96", "label": "part_of", "to": "bd273e238dc0", "width": 1}, {"arrows": "to", "from": "18a04d0c4b96", "label": "part_of", "to": "18d676991926", "width": 1}, {"arrows": "to", "from": "45be6ee1249d", "label": "evaluates_on", "to": "18a04d0c4b96", "width": 1}, {"arrows": "to", "from": "45be6ee1249d", "label": "based_on", "to": "139354864213", "width": 1}, {"arrows": "to", "from": "ea705c443668", "label": "evaluates_on", "to": "b6f1baf8ee55", "width": 1}, {"arrows": "to", "from": "ea705c443668", "label": "evaluates_on", "to": "376845d5d772", "width": 1}, {"arrows": "to", "from": "ea705c443668", "label": "evaluates_on", "to": "250bdc3b92c0", "width": 1}, {"arrows": "to", "from": "28db7d6d1ba2", "label": "part_of", "to": "834730b1b560", "width": 1}, {"arrows": "to", "from": "28db7d6d1ba2", "label": "trained_on", "to": "31468fbcb03f", "width": 1}, {"arrows": "to", "from": "98f892804de5", "label": "trained_on", "to": "8a3579dc0ac8", "width": 1}, {"arrows": "to", "from": "8a3579dc0ac8", "label": "based_on", "to": "079da685030f", "width": 1}, {"arrows": "to", "from": "d953d7068d33", "label": "based_on", "to": "079da685030f", "width": 1}, {"arrows": "to", "from": "d953d7068d33", "label": "applied_to", "to": "d9a814d4bccf", "width": 1}, {"arrows": "to", "from": "d9a814d4bccf", "label": "based_on", "to": "0e13bf59be4b", "width": 1}, {"arrows": "to", "from": "4dff1542d3ba", "label": "based_on", "to": "079da685030f", "width": 1}, {"arrows": "to", "from": "4dff1542d3ba", "label": "applied_to", "to": "d9a814d4bccf", "width": 1}, {"arrows": "to", "from": "c043056a0a32", "label": "proposes", "to": "6653714018cd", "width": 1}, {"arrows": "to", "from": "6653714018cd", "label": "uses", "to": "67ff404e5c32", "width": 1}, {"arrows": "to", "from": "6653714018cd", "label": "applied_to", "to": "86534391e4cd", "width": 1}, {"arrows": "to", "from": "6653714018cd", "label": "part_of", "to": "afcc00c33b87", "width": 1}, {"arrows": "to", "from": "15b6db2fe3aa", "label": "achieves", "to": "3c9658dee087", "width": 1}, {"arrows": "to", "from": "a38667afe8b1", "label": "compared_with", "to": "532e85cafe2a", "width": 1}, {"arrows": "to", "from": "a38667afe8b1", "label": "compared_with", "to": "409c1612ae6d", "width": 1}, {"arrows": "to", "from": "a38667afe8b1", "label": "evaluates_on", "to": "f2f76b5236da", "width": 1}, {"arrows": "to", "from": "a38667afe8b1", "label": "evaluates_on", "to": "b28fe936a6ee", "width": 1}, {"arrows": "to", "from": "476f75153dba", "label": "evaluates_on", "to": "792fcedf9fae", "width": 1}, {"arrows": "to", "from": "476f75153dba", "label": "evaluates_on", "to": "b564edbe03c6", "width": 1}, {"arrows": "to", "from": "476f75153dba", "label": "evaluates_on", "to": "a725d336756c", "width": 1}, {"arrows": "to", "from": "f0e41b8dc0fa", "label": "uses", "to": "0e13bf59be4b", "width": 1}, {"arrows": "to", "from": "a0077a64a97c", "label": "compared_with", "to": "d9a814d4bccf", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "proposes", "to": "01658739b3d3", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "uses", "to": "fc61b58f0462", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "based_on", "to": "bf44b8689212", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "proposes", "to": "caf2b892d336", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "part_of", "to": "08003b975450", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "uses", "to": "9ef4472b02eb", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "evaluates_on", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "evaluates_on", "to": "dc4017889f87", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "proposes", "to": "7edb7bdeed0c", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "applied_to", "to": "b87631e48a9b", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "compared_with", "to": "2377d8bd8d9a", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "compared_with", "to": "24b7f5e560cf", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "compared_with", "to": "608f58d2df6a", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "compared_with", "to": "f743ca696c19", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "compared_with", "to": "86f96760feda", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "applied_to", "to": "7bdf3fadec30", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "compared_with", "to": "7bdf3fadec30", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "compared_with", "to": "e81509b38d06", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "compared_with", "to": "b177cd4f05d2", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "achieves", "to": "0b62409c8b55", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "evaluates_on", "to": "16ad35137531", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "applied_to", "to": "596b0ccab1a5", "width": 1}, {"arrows": "to", "from": "91491a19842e", "label": "applied_to", "to": "cbd44fe05761", "width": 1}, {"arrows": "to", "from": "bf44b8689212", "label": "part_of", "to": "6f7a8e153d77", "width": 1}, {"arrows": "to", "from": "bf44b8689212", "label": "applied_to", "to": "01199732845b", "width": 1}, {"arrows": "to", "from": "bf44b8689212", "label": "applied_to", "to": "e72f8046dc4d", "width": 1}, {"arrows": "to", "from": "08003b975450", "label": "uses", "to": "e81509b38d06", "width": 1}, {"arrows": "to", "from": "da95feece334", "label": "uses", "to": "9c677286866a", "width": 1}, {"arrows": "to", "from": "dc4017889f87", "label": "uses", "to": "9c677286866a", "width": 1}, {"arrows": "to", "from": "2377d8bd8d9a", "label": "authored_by", "to": "38a7c3fd1ba4", "width": 1}, {"arrows": "to", "from": "24b7f5e560cf", "label": "authored_by", "to": "05935b26cc31", "width": 1}, {"arrows": "to", "from": "608f58d2df6a", "label": "authored_by", "to": "79f679ad3597", "width": 1}, {"arrows": "to", "from": "f743ca696c19", "label": "authored_by", "to": "28850b998744", "width": 1}, {"arrows": "to", "from": "f743ca696c19", "label": "compared_with", "to": "52a04dfa637e", "width": 1}, {"arrows": "to", "from": "f743ca696c19", "label": "applied_to", "to": "9a2e4436f3c5", "width": 1}, {"arrows": "to", "from": "86f96760feda", "label": "authored_by", "to": "aa2185252c1c", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "applied_to", "to": "279948249746", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "uses", "to": "0b4c12d7e0a7", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "applied_to", "to": "42b443a7b1b7", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "applied_to", "to": "a04d53a65718", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "part_of", "to": "5e4e7572bfc2", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "evaluates_on", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "achieves", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "evaluates_on", "to": "dc4017889f87", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "achieves", "to": "dc4017889f87", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "outperforms", "to": "a52b2f3ef021", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "compared_with", "to": "a52b2f3ef021", "width": 1}, {"arrows": "to", "from": "7bdf3fadec30", "label": "evaluates_on", "to": "256213cb179b", "width": 1}, {"arrows": "to", "from": "e81509b38d06", "label": "trained_on", "to": "f623e75af30e", "width": 1}, {"arrows": "to", "from": "e81509b38d06", "label": "evaluates_on", "to": "17055ee196fe", "width": 1}, {"arrows": "to", "from": "e81509b38d06", "label": "achieves", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "e81509b38d06", "label": "achieves", "to": "dc4017889f87", "width": 1}, {"arrows": "to", "from": "e81509b38d06", "label": "uses", "to": "91491a19842e", "width": 1}, {"arrows": "to", "from": "b177cd4f05d2", "label": "outperforms", "to": "0b62409c8b55", "width": 1}, {"arrows": "to", "from": "8da2777cf762", "label": "part_of", "to": "81861c829fa0", "width": 1}, {"arrows": "to", "from": "3db4140220a3", "label": "evaluates_on", "to": "8da2777cf762", "width": 1}, {"arrows": "to", "from": "86bd1d08177c", "label": "evaluates_on", "to": "8da2777cf762", "width": 1}, {"arrows": "to", "from": "802a02c2a0db", "label": "evaluates_on", "to": "8da2777cf762", "width": 1}, {"arrows": "to", "from": "50a1cc33cdfa", "label": "evaluates_on", "to": "8da2777cf762", "width": 1}, {"arrows": "to", "from": "aae09add84fe", "label": "evaluates_on", "to": "8da2777cf762", "width": 1}, {"arrows": "to", "from": "0fda0d5489a6", "label": "evaluates_on", "to": "8da2777cf762", "width": 1}, {"arrows": "to", "from": "0556311bebfe", "label": "evaluates_on", "to": "8da2777cf762", "width": 1}, {"arrows": "to", "from": "0c1f04161f13", "label": "authored_by", "to": "90c19d88a4c7", "width": 1}, {"arrows": "to", "from": "239a0f8e1cf8", "label": "applied_to", "to": "8da2777cf762", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "proposes", "to": "239a0f8e1cf8", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "evaluates_on", "to": "fceadee4c973", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "outperforms", "to": "52a04dfa637e", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "part_of", "to": "52a04dfa637e", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "outperforms", "to": "2c2a8539c5c7", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "outperforms", "to": "9a2e4436f3c5", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "uses", "to": "7bdf3fadec30", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "outperforms", "to": "3e8d139fb84c", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "evaluates_on", "to": "256213cb179b", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "applied_to", "to": "ecf432ad7736", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "outperforms", "to": "1d534d09f971", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "achieves", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "a52b2f3ef021", "label": "achieves", "to": "dc4017889f87", "width": 1}, {"arrows": "to", "from": "ecf432ad7736", "label": "achieves", "to": "1d534d09f971", "width": 1}, {"arrows": "to", "from": "ecf432ad7736", "label": "achieves", "to": "a52b2f3ef021", "width": 1}, {"arrows": "to", "from": "1d534d09f971", "label": "compared_with", "to": "a52b2f3ef021", "width": 1}, {"arrows": "to", "from": "1d534d09f971", "label": "applied_to", "to": "ecf432ad7736", "width": 1}, {"arrows": "to", "from": "d13fdbd5baa7", "label": "part_of", "to": "bfbfa724b634", "width": 1}, {"arrows": "to", "from": "d13fdbd5baa7", "label": "part_of", "to": "7267eacef238", "width": 1}, {"arrows": "to", "from": "539371440736", "label": "authored_by", "to": "60b8805d419f", "width": 1}, {"arrows": "to", "from": "539371440736", "label": "evaluates_on", "to": "05935b26cc31", "width": 1}, {"arrows": "to", "from": "cfa06d13beaf", "label": "authored_by", "to": "f31752332148", "width": 1}, {"arrows": "to", "from": "6697223491a6", "label": "authored_by", "to": "18c0f220e85e", "width": 1}, {"arrows": "to", "from": "6697223491a6", "label": "authored_by", "to": "953ccb9cf770", "width": 1}, {"arrows": "to", "from": "6697223491a6", "label": "authored_by", "to": "b45bbbf5eaab", "width": 1}, {"arrows": "to", "from": "18c0f220e85e", "label": "authored_by", "to": "5421556ca9f9", "width": 1}, {"arrows": "to", "from": "9f5d7ebb2c97", "label": "based_on", "to": "6697223491a6", "width": 1}, {"arrows": "to", "from": "9f5d7ebb2c97", "label": "authored_by", "to": "18c0f220e85e", "width": 1}, {"arrows": "to", "from": "7382d0100f9a", "label": "compared_with", "to": "d8388cb6c84f", "width": 1}, {"arrows": "to", "from": "9c00fa000251", "label": "authored_by", "to": "cfc4cb2513ca", "width": 1}, {"arrows": "to", "from": "9b5677c0863c", "label": "uses", "to": "521238487fe2", "width": 1}, {"arrows": "to", "from": "9b5677c0863c", "label": "evaluates_on", "to": "3f6a30b519b2", "width": 1}, {"arrows": "to", "from": "048b2989a0e5", "label": "applied_to", "to": "04be80e72b51", "width": 1}, {"arrows": "to", "from": "7e2034cd6ec1", "label": "applied_to", "to": "e81509b38d06", "width": 1}, {"arrows": "to", "from": "00a36d1346d0", "label": "evaluates_on", "to": "509e0f60845d", "width": 1}, {"arrows": "to", "from": "00a36d1346d0", "label": "evaluates_on", "to": "68ee069c15c3", "width": 1}, {"arrows": "to", "from": "00a36d1346d0", "label": "evaluates_on", "to": "6ac2a6d9b2d3", "width": 1}, {"arrows": "to", "from": "d1b0be53e64d", "label": "part_of", "to": "5e4e7572bfc2", "width": 1}, {"arrows": "to", "from": "1786fb1196d8", "label": "evaluates_on", "to": "5e4e7572bfc2", "width": 1}, {"arrows": "to", "from": "d6e021776445", "label": "evaluates_on", "to": "5e4e7572bfc2", "width": 1}, {"arrows": "to", "from": "fc2f77893a8c", "label": "applied_to", "to": "5e4e7572bfc2", "width": 1}, {"arrows": "to", "from": "adf4347f66d9", "label": "applied_to", "to": "5e4e7572bfc2", "width": 1}, {"arrows": "to", "from": "fb6a72bbc33f", "label": "based_on", "to": "5e4e7572bfc2", "width": 1}, {"arrows": "to", "from": "ed17b999a003", "label": "compared_with", "to": "5e4e7572bfc2", "width": 1}, {"arrows": "to", "from": "9c0cfdb4d369", "label": "authored_by", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "1a73752402ba", "label": "evaluates_on", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "1a73752402ba", "label": "evaluates_on", "to": "7b9a4d2fdee0", "width": 1}, {"arrows": "to", "from": "4daa6d686a53", "label": "compared_with", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "4daa6d686a53", "label": "compared_with", "to": "7b9a4d2fdee0", "width": 1}, {"arrows": "to", "from": "d92ba6d150fc", "label": "compared_with", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "d92ba6d150fc", "label": "compared_with", "to": "7b9a4d2fdee0", "width": 1}, {"arrows": "to", "from": "777cd23e04e9", "label": "compared_with", "to": "da95feece334", "width": 1}, {"arrows": "to", "from": "777cd23e04e9", "label": "compared_with", "to": "7b9a4d2fdee0", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "part_of", "to": "abd96e074853", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "authored_by", "to": "b08ff18abe17", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "applied_to", "to": "dda84144b017", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "compared_with", "to": "dda84144b017", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "applied_to", "to": "82786167e8b7", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "applied_to", "to": "adf72a0db2cb", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "compared_with", "to": "adf72a0db2cb", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "applied_to", "to": "4e67af4d9f8c", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "applied_to", "to": "e8024c40f5ca", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "compared_with", "to": "f75599290ec7", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "part_of", "to": "f75599290ec7", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "evaluates_on", "to": "4bc60aa2c59b", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "evaluates_on", "to": "68ee069c15c3", "width": 1}, {"arrows": "to", "from": "30dc139c6b40", "label": "evaluates_on", "to": "6ac2a6d9b2d3", "width": 1}, {"arrows": "to", "from": "c2b945fc68e3", "label": "authored_by", "to": "953ccb9cf770", "width": 1}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": false
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "enabled": true,
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+                      network.on("stabilizationProgress", function(params) {
+                          document.getElementById('loadingBar').removeAttribute("style");
+                          var maxWidth = 496;
+                          var minWidth = 20;
+                          var widthFactor = params.iterations/params.total;
+                          var width = Math.max(minWidth,maxWidth * widthFactor);
+                          document.getElementById('bar').style.width = width + 'px';
+                          document.getElementById('text').innerHTML = Math.round(widthFactor*100) + '%';
+                      });
+                      network.once("stabilizationIterationsDone", function() {
+                          document.getElementById('text').innerHTML = '100%';
+                          document.getElementById('bar').style.width = '496px';
+                          document.getElementById('loadingBar').style.opacity = 0;
+                          // really clean the dom element
+                          setTimeout(function () {document.getElementById('loadingBar').style.display = 'none';}, 500);
+                      });
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

@@ -1,0 +1,2593 @@
+{
+  "entities": [
+    {
+      "name": "Yubo Ma",
+      "type": "Person"
+    },
+    {
+      "name": "Yixin Cao",
+      "type": "Person"
+    },
+    {
+      "name": "YongChing Hong",
+      "type": "Person"
+    },
+    {
+      "name": "Aixin Sun",
+      "type": "Person"
+    },
+    {
+      "name": "S-Lab",
+      "type": "Organization"
+    },
+    {
+      "name": "Nanyang Technological University",
+      "type": "Organization"
+    },
+    {
+      "name": "Singapore Management University",
+      "type": "Organization"
+    },
+    {
+      "name": "Yubo Ma",
+      "type": "Person"
+    },
+    {
+      "name": "Yixin Cao",
+      "type": "Person"
+    },
+    {
+      "name": "YongChing Hong",
+      "type": "Person"
+    },
+    {
+      "name": "Aixin Sun",
+      "type": "Person"
+    },
+    {
+      "name": "S-Lab",
+      "type": "Organization"
+    },
+    {
+      "name": "Nanyang Technological University",
+      "type": "Organization"
+    },
+    {
+      "name": "Singapore Management University",
+      "type": "Organization"
+    },
+    {
+      "name": "Large Language Models (LLMs)",
+      "type": "Model"
+    },
+    {
+      "name": "fine-tuned SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "information extraction (IE) tasks",
+      "type": "Task"
+    },
+    {
+      "name": "adaptive fi lter-thenrerank paradigm",
+      "type": "Method"
+    },
+    {
+      "name": "Large Language Models",
+      "type": "Model"
+    },
+    {
+      "name": "factual question answering",
+      "type": "Task"
+    },
+    {
+      "name": "arithmetic reasoning",
+      "type": "Task"
+    },
+    {
+      "name": "logical reasoning",
+      "type": "Task"
+    },
+    {
+      "name": "information extraction (IE)",
+      "type": "Task"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "Small Language Models (SLMs)",
+      "type": "Model"
+    },
+    {
+      "name": "Named Entity Recognition",
+      "type": "Task"
+    },
+    {
+      "name": "Relation Extraction",
+      "type": "Task"
+    },
+    {
+      "name": "Event Detection",
+      "type": "Task"
+    },
+    {
+      "name": "Event Argument Extraction",
+      "type": "Task"
+    },
+    {
+      "name": "in-context learning (ICL)",
+      "type": "Method"
+    },
+    {
+      "name": "fine-tuning",
+      "type": "Method"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "filter-then-rerank framework",
+      "type": "Method"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "few-shot IE tasks",
+      "type": "Task"
+    },
+    {
+      "name": "Information Extraction",
+      "type": "Task"
+    },
+    {
+      "name": "instruction tuning",
+      "type": "Method"
+    },
+    {
+      "name": "FlanT5",
+      "type": "Model"
+    },
+    {
+      "name": "few-shot IE tasks",
+      "type": "Task"
+    },
+    {
+      "name": "ICL paradigm",
+      "type": "Method"
+    },
+    {
+      "name": "Few-shot IE",
+      "type": "Task"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "Agrawal et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Li et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Zhang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wadhwa et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Jimenez Gutierrez et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Qin et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wei et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Gao et al.",
+      "type": "Person"
+    },
+    {
+      "name": "QA4RE",
+      "type": "Method"
+    },
+    {
+      "name": "CONLL03",
+      "type": "Dataset"
+    },
+    {
+      "name": "OntoNotes",
+      "type": "Dataset"
+    },
+    {
+      "name": "FewNERD",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACRED",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACREV",
+      "type": "Dataset"
+    },
+    {
+      "name": "ACE05",
+      "type": "Dataset"
+    },
+    {
+      "name": "MAVEN",
+      "type": "Dataset"
+    },
+    {
+      "name": "ERE",
+      "type": "Dataset"
+    },
+    {
+      "name": "Natural Language Understanding",
+      "type": "Task"
+    },
+    {
+      "name": "Named Entity Recognition",
+      "type": "Task"
+    },
+    {
+      "name": "Relation Extraction",
+      "type": "Task"
+    },
+    {
+      "name": "Event Detection",
+      "type": "Task"
+    },
+    {
+      "name": "Event Argument Extraction",
+      "type": "Task"
+    },
+    {
+      "name": "Named Entity Recognition",
+      "type": "Task"
+    },
+    {
+      "name": "Relation Extraction",
+      "type": "Task"
+    },
+    {
+      "name": "Event Detection",
+      "type": "Task"
+    },
+    {
+      "name": "Event Argument Extraction",
+      "type": "Task"
+    },
+    {
+      "name": "1962 National Football League",
+      "type": "Concept"
+    },
+    {
+      "name": "Sheraton Hotel",
+      "type": "Concept"
+    },
+    {
+      "name": "Comprision International Taiwan",
+      "type": "Concept"
+    },
+    {
+      "name": "Eden Social Welfare Foundation",
+      "type": "Concept"
+    },
+    {
+      "name": "ACE05",
+      "type": "Dataset"
+    },
+    {
+      "name": "ERE",
+      "type": "Dataset"
+    },
+    {
+      "name": "RAMS",
+      "type": "Dataset"
+    },
+    {
+      "name": "Ebner et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Few-shot Set",
+      "type": "Dataset"
+    },
+    {
+      "name": "K-shot sampling strategy",
+      "type": "Method"
+    },
+    {
+      "name": "micro-F1 score",
+      "type": "Metric"
+    },
+    {
+      "name": "head-F1 score",
+      "type": "Metric"
+    },
+    {
+      "name": "Wang et al., 2023b",
+      "type": "Person"
+    },
+    {
+      "name": "FSLS (Ma et al., 2022a)",
+      "type": "Model"
+    },
+    {
+      "name": "KnowPrompt (Chen et al., 2022b)",
+      "type": "Model"
+    },
+    {
+      "name": "PAIE (Ma et al., 2022b)",
+      "type": "Model"
+    },
+    {
+      "name": "UIE (Lu et al., 2022c)",
+      "type": "Model"
+    },
+    {
+      "name": "UIE",
+      "type": "Method"
+    },
+    {
+      "name": "Lu et al.",
+      "type": "Person"
+    },
+    {
+      "name": "ICL abilities",
+      "type": "Concept"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "D",
+      "type": "Dataset"
+    },
+    {
+      "name": "s",
+      "type": "Task"
+    },
+    {
+      "name": "y",
+      "type": "Metric"
+    },
+    {
+      "name": "PE,I,f ( D,s)",
+      "type": "Method"
+    },
+    {
+      "name": "Figure 1",
+      "type": "Dataset"
+    },
+    {
+      "name": "I",
+      "type": "Concept"
+    },
+    {
+      "name": "f ( E ( D,s ))",
+      "type": "Method"
+    },
+    {
+      "name": "x",
+      "type": "Concept"
+    },
+    {
+      "name": "Prompt format f5",
+      "type": "Method"
+    },
+    {
+      "name": "f ( y )",
+      "type": "Method"
+    },
+    {
+      "name": "Chat-GPT",
+      "type": "Model"
+    },
+    {
+      "name": "CODEX",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMA-13B",
+      "type": "Model"
+    },
+    {
+      "name": "Vicuna-13B",
+      "type": "Model"
+    },
+    {
+      "name": "F1 score",
+      "type": "Metric"
+    },
+    {
+      "name": "Named Entity Recognition (NER)",
+      "type": "Task"
+    },
+    {
+      "name": "Relation Extraction (RE)",
+      "type": "Task"
+    },
+    {
+      "name": "Event Detection (ED)",
+      "type": "Task"
+    },
+    {
+      "name": "Event Argument Extraction (EAE)",
+      "type": "Task"
+    },
+    {
+      "name": "FSLS",
+      "type": "Method"
+    },
+    {
+      "name": "UIE",
+      "type": "Model"
+    },
+    {
+      "name": "ChatGPT",
+      "type": "Model"
+    },
+    {
+      "name": "CODEX",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMA-13B",
+      "type": "Model"
+    },
+    {
+      "name": "Vicuna-13B",
+      "type": "Model"
+    },
+    {
+      "name": "code-davinci-002",
+      "type": "Model"
+    },
+    {
+      "name": "text-davinci-003",
+      "type": "Model"
+    },
+    {
+      "name": "gpt-4-0314",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Method"
+    },
+    {
+      "name": "GPT4",
+      "type": "Method"
+    },
+    {
+      "name": "CODEX",
+      "type": "Dataset"
+    },
+    {
+      "name": "Liu et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Su et al.",
+      "type": "Person"
+    },
+    {
+      "name": "NER",
+      "type": "Task"
+    },
+    {
+      "name": "FewNERD",
+      "type": "Dataset"
+    },
+    {
+      "name": "ChatGPT",
+      "type": "Model"
+    },
+    {
+      "name": "F1 Score",
+      "type": "Metric"
+    },
+    {
+      "name": "Random sampling",
+      "type": "Method"
+    },
+    {
+      "name": "Sentence embedding",
+      "type": "Method"
+    },
+    {
+      "name": "EPR",
+      "type": "Method"
+    },
+    {
+      "name": "Rubin et al.",
+      "type": "Person"
+    },
+    {
+      "name": "CoTBench",
+      "type": "Dataset"
+    },
+    {
+      "name": "SuperGLUE",
+      "type": "Dataset"
+    },
+    {
+      "name": "JSON instructions",
+      "type": "Method"
+    },
+    {
+      "name": "text instructions",
+      "type": "Method"
+    },
+    {
+      "name": "uniform random demonstrations",
+      "type": "Method"
+    },
+    {
+      "name": "model-chosen demonstrations",
+      "type": "Method"
+    },
+    {
+      "name": "probability-ranking demonstrations",
+      "type": "Method"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "Figure 2",
+      "type": "Dataset"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "SLMs",
+      "type": "Method"
+    },
+    {
+      "name": "MAVEN",
+      "type": "Dataset"
+    },
+    {
+      "name": "RAMS",
+      "type": "Dataset"
+    },
+    {
+      "name": "CONLL",
+      "type": "Dataset"
+    },
+    {
+      "name": "LLaMA",
+      "type": "Model"
+    },
+    {
+      "name": "Vicuna",
+      "type": "Model"
+    },
+    {
+      "name": "ChatGPT",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "CODEX",
+      "type": "Model"
+    },
+    {
+      "name": "NER",
+      "type": "Task"
+    },
+    {
+      "name": "EAE",
+      "type": "Task"
+    },
+    {
+      "name": "RE",
+      "type": "Task"
+    },
+    {
+      "name": "ED",
+      "type": "Task"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "IE task",
+      "type": "Task"
+    },
+    {
+      "name": "instruction format",
+      "type": "Concept"
+    },
+    {
+      "name": "demo number",
+      "type": "Concept"
+    },
+    {
+      "name": "demo selector",
+      "type": "Concept"
+    },
+    {
+      "name": "prompt format",
+      "type": "Concept"
+    },
+    {
+      "name": "sentence embedding",
+      "type": "Method"
+    },
+    {
+      "name": "Table 1",
+      "type": "Dataset"
+    },
+    {
+      "name": "LLaMA",
+      "type": "Model"
+    },
+    {
+      "name": "V100 GPU",
+      "type": "Organization"
+    },
+    {
+      "name": "Roberta",
+      "type": "Model"
+    },
+    {
+      "name": "T5",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMA",
+      "type": "Model"
+    },
+    {
+      "name": "CODEX",
+      "type": "Model"
+    },
+    {
+      "name": "FewNERD",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACREV",
+      "type": "Dataset"
+    },
+    {
+      "name": "ACE05",
+      "type": "Dataset"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "IE Tasks",
+      "type": "Task"
+    },
+    {
+      "name": "Zhang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wei et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "The New Yorker",
+      "type": "Organization"
+    },
+    {
+      "name": "filter-then-rerank paradigm",
+      "type": "Method"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "IE samples",
+      "type": "Task"
+    },
+    {
+      "name": "SLMs",
+      "type": "Method"
+    },
+    {
+      "name": "RoBERTa-large",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "FewNERD (NER)",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACREV (RE)",
+      "type": "Dataset"
+    },
+    {
+      "name": "ACE05 (ED)",
+      "type": "Dataset"
+    },
+    {
+      "name": "FewNERD",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACREV",
+      "type": "Dataset"
+    },
+    {
+      "name": "Micro-F1 score",
+      "type": "Metric"
+    },
+    {
+      "name": "Confidence score",
+      "type": "Concept"
+    },
+    {
+      "name": "LLM reranking",
+      "type": "Method"
+    },
+    {
+      "name": "ACE05",
+      "type": "Dataset"
+    },
+    {
+      "name": "FewNERD",
+      "type": "Task"
+    },
+    {
+      "name": "TACREV",
+      "type": "Task"
+    },
+    {
+      "name": "LLM reranking",
+      "type": "Method"
+    },
+    {
+      "name": "micro-F1 score",
+      "type": "Metric"
+    },
+    {
+      "name": "LLMs",
+      "type": "Method"
+    },
+    {
+      "name": "SLM-based methods without LLM reranking",
+      "type": "Method"
+    },
+    {
+      "name": "SLMs as the filter and LLMs as the reranker",
+      "type": "Method"
+    },
+    {
+      "name": "MCQ prompts",
+      "type": "Concept"
+    },
+    {
+      "name": "Figure 5",
+      "type": "Dataset"
+    },
+    {
+      "name": "Appendix F.1",
+      "type": "Dataset"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "SLMs",
+      "type": "Method"
+    },
+    {
+      "name": "IE tasks",
+      "type": "Task"
+    },
+    {
+      "name": "Table 2",
+      "type": "Dataset"
+    },
+    {
+      "name": "FewNERD",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACREV",
+      "type": "Dataset"
+    },
+    {
+      "name": "ACE05",
+      "type": "Dataset"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "adaptive filter-then-rerank approach",
+      "type": "Method"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "MCQ prompts",
+      "type": "Concept"
+    },
+    {
+      "name": "FewNERD",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACREV",
+      "type": "Dataset"
+    },
+    {
+      "name": "ACE05",
+      "type": "Dataset"
+    },
+    {
+      "name": "FSLS",
+      "type": "Method"
+    },
+    {
+      "name": "KnowPrompt",
+      "type": "Method"
+    },
+    {
+      "name": "Vicuna-13B",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Model"
+    },
+    {
+      "name": "Lu et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wei et al.",
+      "type": "Person"
+    },
+    {
+      "name": "adaptive filter-then-rerank paradigm",
+      "type": "Method"
+    },
+    {
+      "name": "SLM-based methods",
+      "type": "Model"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "Small LM",
+      "type": "Model"
+    },
+    {
+      "name": "Large LM",
+      "type": "Model"
+    },
+    {
+      "name": "hierarchical entity linking process",
+      "type": "Task"
+    },
+    {
+      "name": "filter-then-rerank method",
+      "type": "Method"
+    },
+    {
+      "name": "LLMs with ICL",
+      "type": "Dataset"
+    },
+    {
+      "name": "Supervised SLMs",
+      "type": "Dataset"
+    },
+    {
+      "name": "FSLS",
+      "type": "Model"
+    },
+    {
+      "name": "KnowPrompt",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Dataset"
+    },
+    {
+      "name": "F1",
+      "type": "Metric"
+    },
+    {
+      "name": "Our method",
+      "type": "Method"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "Table 3",
+      "type": "Dataset"
+    },
+    {
+      "name": "Table 4",
+      "type": "Dataset"
+    },
+    {
+      "name": "Figure 7",
+      "type": "Dataset"
+    },
+    {
+      "name": "NER",
+      "type": "Task"
+    },
+    {
+      "name": "RE",
+      "type": "Task"
+    },
+    {
+      "name": "direct ICL",
+      "type": "Method"
+    },
+    {
+      "name": "filter-then-rerank system",
+      "type": "Method"
+    },
+    {
+      "name": "CoT",
+      "type": "Concept"
+    },
+    {
+      "name": "Demo",
+      "type": "Concept"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Model"
+    },
+    {
+      "name": "CODEX",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Method"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Model"
+    },
+    {
+      "name": "SLM Previous SoTA + Ensemble (S)",
+      "type": "Model"
+    },
+    {
+      "name": "Vicuna-13B",
+      "type": "Model"
+    },
+    {
+      "name": "FewNERD (NER)",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACREV (RE)",
+      "type": "Dataset"
+    },
+    {
+      "name": "ACE (ED)",
+      "type": "Dataset"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "FewNER",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACREV",
+      "type": "Dataset"
+    },
+    {
+      "name": "ACE05",
+      "type": "Dataset"
+    },
+    {
+      "name": "Demos with explanations",
+      "type": "Method"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "InstructGPT",
+      "type": "Model"
+    },
+    {
+      "name": "Finite Impulse Response (FIR) filter performance",
+      "type": "Concept"
+    },
+    {
+      "name": "Optimum",
+      "type": "Method"
+    },
+    {
+      "name": "USD",
+      "type": "Method"
+    },
+    {
+      "name": "OTHER",
+      "type": "Method"
+    },
+    {
+      "name": "Energy",
+      "type": "Concept"
+    },
+    {
+      "name": "Commodity",
+      "type": "Concept"
+    },
+    {
+      "name": "FIR Filter Performance",
+      "type": "Task"
+    },
+    {
+      "name": "p-error",
+      "type": "Metric"
+    },
+    {
+      "name": "Linear",
+      "type": "Method"
+    },
+    {
+      "name": "CD",
+      "type": "Method"
+    },
+    {
+      "name": "Zero-Search",
+      "type": "Method"
+    },
+    {
+      "name": "Optimum filter",
+      "type": "Concept"
+    },
+    {
+      "name": "USD filter",
+      "type": "Concept"
+    },
+    {
+      "name": "Full Band Approximation",
+      "type": "Model"
+    },
+    {
+      "name": "Modified CD Approximation",
+      "type": "Model"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Method"
+    },
+    {
+      "name": "GPT-4",
+      "type": "Model"
+    },
+    {
+      "name": "FewNERD (20-shot)",
+      "type": "Dataset"
+    },
+    {
+      "name": "TACREV (100-shot)",
+      "type": "Dataset"
+    },
+    {
+      "name": "ACE05 (20-shot)",
+      "type": "Dataset"
+    },
+    {
+      "name": "LLMs",
+      "type": "Model"
+    },
+    {
+      "name": "SLM",
+      "type": "Model"
+    },
+    {
+      "name": "adaptive filter-then-rerank paradigm",
+      "type": "Method"
+    },
+    {
+      "name": "IE tasks",
+      "type": "Task"
+    },
+    {
+      "name": "F1",
+      "type": "Metric"
+    },
+    {
+      "name": "gpt-4",
+      "type": "Model"
+    },
+    {
+      "name": "few-shot IE tasks",
+      "type": "Task"
+    },
+    {
+      "name": "SLMs",
+      "type": "Model"
+    },
+    {
+      "name": "LLM rerankers",
+      "type": "Method"
+    },
+    {
+      "name": "Guo et al., 2017",
+      "type": "Person"
+    },
+    {
+      "name": "RIE2020 Industry Alignment Fund - Industry Collaboration Projects (IAF-ICP) Funding Initiative",
+      "type": "Organization"
+    },
+    {
+      "name": "Singapore Ministry of Education (MOE)",
+      "type": "Organization"
+    },
+    {
+      "name": "AcRF Tier 1 grant",
+      "type": "Concept"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Yubo Ma",
+      "target": "Yixin Cao",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Yixin Cao",
+      "target": "YongChing Hong",
+      "relation": "authored_by"
+    },
+    {
+      "source": "YongChing Hong",
+      "target": "Aixin Sun",
+      "relation": "authored_by"
+    },
+    {
+      "source": "large language models (llms)",
+      "target": "information extraction (ie) tasks",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "current advanced llms",
+      "target": "fine-tuned slms",
+      "relation": "compared_with"
+    },
+    {
+      "source": "adaptive filter-thenrerank paradigm",
+      "target": "slms",
+      "relation": "applied_to"
+    },
+    {
+      "source": "adaptive filter-thenrerank paradigm",
+      "target": "large language models (llms)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLMs",
+      "target": "Small Language Models (SLMs)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Named Entity Recognition",
+      "target": "Relation Extraction",
+      "relation": "part_of"
+    },
+    {
+      "source": "Relation Extraction",
+      "target": "Event Detection",
+      "relation": "part_of"
+    },
+    {
+      "source": "Event Detection",
+      "target": "Event Argument Extraction",
+      "relation": "part_of"
+    },
+    {
+      "source": "Named Entity Recognition",
+      "target": "Event Argument Extraction",
+      "relation": "part_of"
+    },
+    {
+      "source": "in-context learning (ICL)",
+      "target": "LLMs",
+      "relation": "applied_to"
+    },
+    {
+      "source": "fine-tuning",
+      "target": "Small Language Models (SLMs)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLMs",
+      "target": "SLMs",
+      "relation": "compared_with"
+    },
+    {
+      "source": "filter-then-rerank framework",
+      "target": "SLMs",
+      "relation": "uses"
+    },
+    {
+      "source": "filter-then-rerank framework",
+      "target": "LLMs",
+      "relation": "uses"
+    },
+    {
+      "source": "filter-then-rerank framework",
+      "target": "few-shot IE tasks",
+      "relation": "applied_to"
+    },
+    {
+      "source": "filter-then-rerank framework",
+      "target": "previous methods",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Wei et al.",
+      "target": "instruction tuning",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Wadhwa et al.",
+      "target": "Instruction Extraction",
+      "relation": "proposes"
+    },
+    {
+      "source": "Wang et al.",
+      "target": "Instruction Extraction",
+      "relation": "proposes"
+    },
+    {
+      "source": "Lu et al.",
+      "target": "Instruction Extraction",
+      "relation": "proposes"
+    },
+    {
+      "source": "Chung et al.",
+      "target": "FlanT5",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Ding et al.",
+      "target": "LLMs as annotators",
+      "relation": "proposes"
+    },
+    {
+      "source": "Josifoski et al.",
+      "target": "LLMs as annotators",
+      "relation": "proposes"
+    },
+    {
+      "source": "QA4RE",
+      "target": "IE tasks",
+      "relation": "applied_to"
+    },
+    {
+      "source": "CONLL03",
+      "target": "Named Entity Recognition (NER)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "OntoNotes",
+      "target": "Named Entity Recognition (NER)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FewNERD",
+      "target": "Named Entity Recognition (NER)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "TACRED",
+      "target": "Relation Extraction (RE)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "TACREV",
+      "target": "Relation Extraction (RE)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ACE05",
+      "target": "Event Detection (ED)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "MAVEN",
+      "target": "Event Detection (ED)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ERE",
+      "target": "Event Detection (ED)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "NER",
+      "target": "1962 National Football League",
+      "relation": "applied_to"
+    },
+    {
+      "source": "NER",
+      "target": "Sheraton Hotel",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Relation Extraction",
+      "target": "Comprision International Taiwan",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Relation Extraction",
+      "target": "Eden Social Welfare Foundation",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Event Argument Extraction",
+      "target": "ACE05",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Event Argument Extraction",
+      "target": "ERE",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Event Argument Extraction",
+      "target": "RAMS",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Event Argument Extraction",
+      "target": "Ebner et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "Few-shot Set",
+      "target": "RE tasks",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Few-shot Set",
+      "target": "other task",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "micro-F1 score",
+      "target": "NER",
+      "relation": "applied_to"
+    },
+    {
+      "source": "micro-F1 score",
+      "target": "RE",
+      "relation": "applied_to"
+    },
+    {
+      "source": "micro-F1 score",
+      "target": "ED",
+      "relation": "applied_to"
+    },
+    {
+      "source": "head-F1 score",
+      "target": "EAE task",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Vanilla fine-tuning",
+      "target": "all tasks",
+      "relation": "applied_to"
+    },
+    {
+      "source": "FSLS (Ma et al., 2022a)",
+      "target": "NER",
+      "relation": "applied_to"
+    },
+    {
+      "source": "FSLS (Ma et al., 2022a)",
+      "target": "ED",
+      "relation": "applied_to"
+    },
+    {
+      "source": "KnowPrompt (Chen et al., 2022b)",
+      "target": "RE",
+      "relation": "applied_to"
+    },
+    {
+      "source": "PAIE (Ma et al., 2022b)",
+      "target": "EAE task",
+      "relation": "applied_to"
+    },
+    {
+      "source": "UIE (Lu et al., 2022c)",
+      "target": "all tasks",
+      "relation": "applied_to"
+    },
+    {
+      "source": "UIE",
+      "target": "all tasks",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLMs",
+      "target": "ICL abilities",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "PE,I,f ( D,s)",
+      "target": "LLMs",
+      "relation": "uses"
+    },
+    {
+      "source": "Figure 1",
+      "target": "four IE tasks",
+      "relation": "compared_with"
+    },
+    {
+      "source": "f ( E ( D,s ))",
+      "target": "demo selector",
+      "relation": "part_of"
+    },
+    {
+      "source": "f ( x )",
+      "target": "question",
+      "relation": "part_of"
+    },
+    {
+      "source": "f ( y )",
+      "target": "extraction results",
+      "relation": "achieves"
+    },
+    {
+      "source": "Chat-GPT",
+      "target": "main experiments",
+      "relation": "applied_to"
+    },
+    {
+      "source": "CODEX",
+      "target": "main experiments",
+      "relation": "applied_to"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "main experiments",
+      "relation": "applied_to"
+    },
+    {
+      "source": "GPT-4",
+      "target": "Appendix D.3",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLaMA-13B",
+      "target": "instruction-tuned counterpart",
+      "relation": "part_of"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "instruction-tuned counterpart",
+      "relation": "part_of"
+    },
+    {
+      "source": "FSLS",
+      "target": "Fine-tuning",
+      "relation": "compared_with"
+    },
+    {
+      "source": "UIE",
+      "target": "Fine-tuning",
+      "relation": "compared_with"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "Fine-tuning",
+      "relation": "compared_with"
+    },
+    {
+      "source": "CODEX",
+      "target": "Fine-tuning",
+      "relation": "compared_with"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "Fine-tuning",
+      "relation": "compared_with"
+    },
+    {
+      "source": "LLaMA-13B",
+      "target": "Fine-tuning",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "Fine-tuning",
+      "relation": "compared_with"
+    },
+    {
+      "source": "LLaMA-13B",
+      "target": "pretrained models",
+      "relation": "part_of"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "pretrained models",
+      "relation": "part_of"
+    },
+    {
+      "source": "FSLS",
+      "target": "semi-supervised methods",
+      "relation": "part_of"
+    },
+    {
+      "source": "UIE",
+      "target": "semi-supervised methods",
+      "relation": "part_of"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "semi-supervised methods",
+      "relation": "part_of"
+    },
+    {
+      "source": "CODEX",
+      "target": "semi-supervised methods",
+      "relation": "part_of"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "semi-supervised methods",
+      "relation": "part_of"
+    },
+    {
+      "source": "code-davinci-002",
+      "target": "Demo selector E",
+      "relation": "uses"
+    },
+    {
+      "source": "text-davinci-003",
+      "target": "Demo selector E",
+      "relation": "uses"
+    },
+    {
+      "source": "gpt-4-0314",
+      "target": "Demo selector E",
+      "relation": "uses"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "Demo selector E",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT4",
+      "target": "Demo selector E",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "CODEX",
+      "target": "EAE task",
+      "relation": "part_of"
+    },
+    {
+      "source": "Liu et al.",
+      "target": "demo retriever E",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Su et al.",
+      "target": "demo retriever E",
+      "relation": "compared_with"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "FewNERD",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "F1 Score",
+      "relation": "achieves"
+    },
+    {
+      "source": "Random sampling",
+      "target": "Embed",
+      "relation": "compared_with"
+    },
+    {
+      "source": "EPR",
+      "target": "Rubin et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "The study",
+      "target": "CoTBench",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "The study",
+      "target": "SuperGLUE",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "JSON instructions",
+      "target": "text instructions",
+      "relation": "outperforms"
+    },
+    {
+      "source": "text instructions",
+      "target": "JSON instructions",
+      "relation": "outperforms"
+    },
+    {
+      "source": "probability-ranking demonstrations",
+      "target": "optimal number of demonstrations per question on CoT-Board-oven",
+      "relation": "outperforms"
+    },
+    {
+      "source": "probability-ranking demonstrations",
+      "target": "optimal number of demonstrations per question on SuperGLUE",
+      "relation": "outperforms"
+    },
+    {
+      "source": "LLMs",
+      "target": "SLMs",
+      "relation": "outperforms"
+    },
+    {
+      "source": "SLMs",
+      "target": "LLMs",
+      "relation": "part_of"
+    },
+    {
+      "source": "LLMs",
+      "target": "Figure 2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "SLMs",
+      "target": "Figure 2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLMs",
+      "target": "MAVEN",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLMs",
+      "target": "RAMS",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLMs",
+      "target": "CONLL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLaMA",
+      "target": "proprietary LLMs",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Vicuna",
+      "target": "proprietary LLMs",
+      "relation": "compared_with"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "NER",
+      "relation": "achieves"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "EAE",
+      "relation": "achieves"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "RE",
+      "relation": "outperforms"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "ED",
+      "relation": "outperforms"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "NER",
+      "relation": "applied_to"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "EAE",
+      "relation": "applied_to"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "RE",
+      "relation": "applied_to"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "ED",
+      "relation": "applied_to"
+    },
+    {
+      "source": "CODEX",
+      "target": "NER",
+      "relation": "applied_to"
+    },
+    {
+      "source": "CODEX",
+      "target": "EAE",
+      "relation": "applied_to"
+    },
+    {
+      "source": "CODEX",
+      "target": "RE",
+      "relation": "applied_to"
+    },
+    {
+      "source": "CODEX",
+      "target": "ED",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Lu et al.",
+      "target": "LLMs",
+      "relation": "proposes"
+    },
+    {
+      "source": "we",
+      "target": "LLMs",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "diverse instruction strategies",
+      "target": "IE task",
+      "relation": "applied_to"
+    },
+    {
+      "source": "increasing the number of samples in demonstrations",
+      "target": "performance",
+      "relation": "compared_with"
+    },
+    {
+      "source": "selection strategy of demonstration",
+      "target": "retrieval based on sentence embedding",
+      "relation": "uses"
+    },
+    {
+      "source": "LLaMA",
+      "target": "Table 1",
+      "relation": "trained_on"
+    },
+    {
+      "source": "batch size as 1",
+      "target": "memory limit",
+      "relation": "based_on"
+    },
+    {
+      "source": "LLaMA",
+      "target": "FewNERD",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLaMA",
+      "target": "TACREV",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLaMA",
+      "target": "ACE05",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Roberta",
+      "target": "FewNERD",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Roberta",
+      "target": "TACREV",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Roberta",
+      "target": "ACE05",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "T5",
+      "target": "FewNERD",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "T5",
+      "target": "TACREV",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "T5",
+      "target": "ACE05",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "CODEX",
+      "target": "FewNERD",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "CODEX",
+      "target": "TACREV",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "CODEX",
+      "target": "ACE05",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLMs",
+      "target": "IE Tasks",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLMs",
+      "target": "SLMs",
+      "relation": "compared_with"
+    },
+    {
+      "source": "filter-then-rerank paradigm",
+      "target": "SLMs",
+      "relation": "uses"
+    },
+    {
+      "source": "filter-then-rerank paradigm",
+      "target": "LLMs",
+      "relation": "uses"
+    },
+    {
+      "source": "Zhang et al.",
+      "target": "2023a",
+      "relation": "authored_by"
+    },
+    {
+      "source": "LLMs",
+      "target": "IE samples",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLMs",
+      "target": "SLMs",
+      "relation": "compared_with"
+    },
+    {
+      "source": "RoBERTa-large",
+      "target": "SLMs",
+      "relation": "applied_to"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "SLMs",
+      "relation": "applied_to"
+    },
+    {
+      "source": "FewNERD (NER)",
+      "target": "LLM re-ranking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "TACREV (RE)",
+      "target": "LLM re-ranking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ACE05 (ED)",
+      "target": "LLM re-ranking",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FewNERD",
+      "target": "Micro-F1 score",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FewNERD",
+      "target": "Confidence score",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "TACREV",
+      "target": "Micro-F1 score",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "TACREV",
+      "target": "Confidence score",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLM reranking",
+      "target": "FewNERD",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLM reranking",
+      "target": "TACREV",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLM reranking",
+      "target": "FewNERD",
+      "relation": "outperforms"
+    },
+    {
+      "source": "LLM reranking",
+      "target": "TACREV",
+      "relation": "outperforms"
+    },
+    {
+      "source": "ACE05",
+      "target": "micro-F1 score",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FewNERD",
+      "target": "micro-F1 score",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "TACREV",
+      "target": "micro-F1 score",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLM reranking",
+      "target": "ACE05",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLM reranking",
+      "target": "FewNERD",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLM reranking",
+      "target": "TACREV",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLM reranking",
+      "target": "Named Entity Recognition and Textual Entailment tasks",
+      "relation": "achieves"
+    },
+    {
+      "source": "LLMs",
+      "target": "hard samples",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLMs",
+      "target": "easy samples",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLMs",
+      "target": "SLMs",
+      "relation": "compared_with"
+    },
+    {
+      "source": "SLMs as the filter and LLMs as the reranker",
+      "target": "SLM-based methods without LLM reranking",
+      "relation": "part_of"
+    },
+    {
+      "source": "LLMs",
+      "target": "external knowledge",
+      "relation": "uses"
+    },
+    {
+      "source": "LLMs",
+      "target": "complex reasoning",
+      "relation": "uses"
+    },
+    {
+      "source": "LLMs",
+      "target": "erroneous predictions initially made by SLMs",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Figure 5",
+      "target": "LLM-based reranking (blue lines)",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Figure 5",
+      "target": "very easy samples",
+      "relation": "achieves"
+    },
+    {
+      "source": "LLMs",
+      "target": "easy samples",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "SLMs",
+      "target": "negative samples",
+      "relation": "trained_on"
+    },
+    {
+      "source": "false-positive predictions",
+      "target": "negative samples",
+      "relation": "applied_to"
+    },
+    {
+      "source": "hallucination",
+      "target": "false-positive predictions",
+      "relation": "part_of"
+    },
+    {
+      "source": "span boundary mismatch",
+      "target": "false-positive predictions",
+      "relation": "part_of"
+    },
+    {
+      "source": "Table 2",
+      "target": "various datasets and subsets",
+      "relation": "compared_with"
+    },
+    {
+      "source": "SLMs",
+      "target": "LLMs",
+      "relation": "outperforms"
+    },
+    {
+      "source": "adaptive filter-then-rerank approach",
+      "target": "SLMs",
+      "relation": "uses"
+    },
+    {
+      "source": "hard samples",
+      "target": "topN predictions from SLMs",
+      "relation": "part_of"
+    },
+    {
+      "source": "topN predictions from SLMs",
+      "target": "LLMs",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLMs",
+      "target": "MCQ prompts",
+      "relation": "based_on"
+    },
+    {
+      "source": "FewNERD",
+      "target": "NER task",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "TACREV",
+      "target": "RE task",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ACE05",
+      "target": "ED task",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "FSLS",
+      "target": "KnowPrompt",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "InstructGPT",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "GPT-4",
+      "relation": "compared_with"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "GPT-4",
+      "relation": "compared_with"
+    },
+    {
+      "source": "FSLS",
+      "target": "KnowPrompt",
+      "relation": "part_of"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "InstructGPT",
+      "relation": "part_of"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "GPT-4",
+      "relation": "part_of"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "GPT-4",
+      "relation": "part_of"
+    },
+    {
+      "source": "FSLS or KnowPrompt",
+      "target": "LMS",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Vicuna-13B, InstructGPT or GPT-4",
+      "target": "LLMs",
+      "relation": "trained_on"
+    },
+    {
+      "source": "chain-of-thought reasoning",
+      "target": "Wei et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "adaptive filter-then-rerank paradigm",
+      "target": "SLM-based methods",
+      "relation": "part_of"
+    },
+    {
+      "source": "adaptive filter-then-rerank paradigm",
+      "target": "LLMs",
+      "relation": "part_of"
+    },
+    {
+      "source": "adaptive filter-then-rerank paradigm",
+      "target": "Small LM",
+      "relation": "uses"
+    },
+    {
+      "source": "adaptive filter-then-rerank paradigm",
+      "target": "Large LM",
+      "relation": "uses"
+    },
+    {
+      "source": "hierarchical entity linking process",
+      "target": "labeled snippets",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "hierarchical entity linking process",
+      "target": "per:origin and cities_of_residence categories",
+      "relation": "applied_to"
+    },
+    {
+      "source": "hierarchical entity linking process",
+      "target": "category-cued prompts",
+      "relation": "based_on"
+    },
+    {
+      "source": "filter-then-rerank method",
+      "target": "LLMs with ICL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "filter-then-rerank method",
+      "target": "Supervised SLMs",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "filter-then-rerank method",
+      "target": "FSLS",
+      "relation": "compared_with"
+    },
+    {
+      "source": "filter-then-rerank method",
+      "target": "KnowPrompt",
+      "relation": "compared_with"
+    },
+    {
+      "source": "filter-then-rerank method",
+      "target": "InstructGPT",
+      "relation": "applied_to"
+    },
+    {
+      "source": "filter-then-rerank method",
+      "target": "F1",
+      "relation": "achieves"
+    },
+    {
+      "source": "Our method",
+      "target": "hard samples",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Our method",
+      "target": "LLMs",
+      "relation": "uses"
+    },
+    {
+      "source": "GPT-4",
+      "target": "hard samples",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "NER",
+      "relation": "compared_with"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "RE",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-4",
+      "target": "InstructGPT",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Our method",
+      "target": "direct ICL",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Our method",
+      "target": "budget and latency",
+      "relation": "achieves"
+    },
+    {
+      "source": "CODEX",
+      "target": "FewNERD (NER)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "CODEX",
+      "target": "TACREV (RE)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "CODEX",
+      "target": "ACE (ED)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLM InstructGPT",
+      "target": "TACREV (RE)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4",
+      "target": "FewNERD (NER)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4",
+      "target": "TACREV (RE)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "SLM Previous SoTA + Ensemble (S)",
+      "target": "FewNERD (NER)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "SLM Previous SoTA + Ensemble (S)",
+      "target": "TACREV (RE)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "SLM Previous SoTA + Ensemble (S)",
+      "target": "ACE (ED)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "FewNERD (NER)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "TACREV (RE)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Vicuna-13B",
+      "target": "ACE (ED)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4",
+      "target": "FewNER",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4",
+      "target": "TACREV",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4",
+      "target": "ACE05",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "FewNER",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "TACREV",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "ACE05",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Demos with explanations",
+      "target": "LLMs",
+      "relation": "uses"
+    },
+    {
+      "source": "InstructGPT",
+      "target": "reranking ability of LLMs",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Zero-Search",
+      "target": "Modified CD Approximation",
+      "relation": "uses"
+    },
+    {
+      "source": "Linear",
+      "target": "Full Band Approximation",
+      "relation": "uses"
+    },
+    {
+      "source": "CD",
+      "target": "Full Band Approximation",
+      "relation": "uses"
+    },
+    {
+      "source": "CD",
+      "target": "Modified CD Approximation",
+      "relation": "uses"
+    },
+    {
+      "source": "Zero-Search",
+      "target": "Full Band Approximation",
+      "relation": "uses"
+    },
+    {
+      "source": "Zero-Search",
+      "target": "Modified CD Approximation",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Optimum filter",
+      "target": "Government and Energy markets",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "USD filter",
+      "target": "Commodity market",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Modified CD Approximation",
+      "target": "standard CD approximation",
+      "relation": "outperforms"
+    },
+    {
+      "source": "filter",
+      "target": "reranker",
+      "relation": "part_of"
+    },
+    {
+      "source": "GPT-4",
+      "target": "FewNERD (20-shot)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4",
+      "target": "TACREV (100-shot)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-4",
+      "target": "ACE05 (20-shot)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLMs",
+      "target": "IE-related prompts",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLMs",
+      "target": "hard samples",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "adaptive filter-then-rerank paradigm",
+      "target": "LLMs",
+      "relation": "part_of"
+    },
+    {
+      "source": "adaptive filter-then-rerank paradigm",
+      "target": "SLM",
+      "relation": "part_of"
+    },
+    {
+      "source": "adaptive filter-then-rerank paradigm",
+      "target": "few-shot IE tasks",
+      "relation": "achieves"
+    },
+    {
+      "source": "adaptive filter-then-rerank paradigm",
+      "target": "latency and budget costs",
+      "relation": "compared_with"
+    },
+    {
+      "source": "adaptive filter-then-rerank paradigm",
+      "target": "maximum probabilities from SLMs",
+      "relation": "uses"
+    },
+    {
+      "source": "SLMs-based filters or advanced difficulty metric",
+      "target": "Llm rerankers' performance",
+      "relation": "applied_to"
+    },
+    {
+      "source": "calibrating SLMsbased filters or developing an advanced difficulty metric",
+      "target": "future work",
+      "relation": "part_of"
+    },
+    {
+      "source": "RIE2020 Industry Alignment Fund - Industry Collaboration Projects (IAF-ICP) Funding Initiative",
+      "target": "This study",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Singapore Ministry of Education (MOE)",
+      "target": "This study",
+      "relation": "authored_by"
+    },
+    {
+      "source": "cash and in-kind contribution from the industry partner(s)",
+      "target": "This study",
+      "relation": "authored_by"
+    }
+  ]
+}

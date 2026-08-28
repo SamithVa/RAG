@@ -1,0 +1,3069 @@
+{
+  "entities": [
+    {
+      "name": "Lean Wang",
+      "type": "Person"
+    },
+    {
+      "name": "Lei Li",
+      "type": "Person"
+    },
+    {
+      "name": "Damai Dai",
+      "type": "Person"
+    },
+    {
+      "name": "Deli Chen",
+      "type": "Person"
+    },
+    {
+      "name": "Hao Zhou",
+      "type": "Person"
+    },
+    {
+      "name": "Fandong Meng",
+      "type": "Person"
+    },
+    {
+      "name": "Jie Zhou",
+      "type": "Person"
+    },
+    {
+      "name": "Xu Sun",
+      "type": "Person"
+    },
+    {
+      "name": "Peking University",
+      "type": "Organization"
+    },
+    {
+      "name": "WeChat AI",
+      "type": "Organization"
+    },
+    {
+      "name": "Tencent Inc.",
+      "type": "Organization"
+    },
+    {
+      "name": "Pattern Recognition Center",
+      "type": "Organization"
+    },
+    {
+      "name": "WeChat AI",
+      "type": "Organization"
+    },
+    {
+      "name": "Tencent Inc.",
+      "type": "Organization"
+    },
+    {
+      "name": "China",
+      "type": "Concept"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "In-context learning (ICL)",
+      "type": "Task"
+    },
+    {
+      "name": "large language models (LLMs)",
+      "type": "Method"
+    },
+    {
+      "name": "label words",
+      "type": "Concept"
+    },
+    {
+      "name": "demonstration examples",
+      "type": "Dataset"
+    },
+    {
+      "name": "information flow lens",
+      "type": "Method"
+    },
+    {
+      "name": "anchor re-weighting method",
+      "type": "Method"
+    },
+    {
+      "name": "demonstration compression technique",
+      "type": "Method"
+    },
+    {
+      "name": "analysis framework for diagnosing ICL errors in GPT2-XL",
+      "type": "Method"
+    },
+    {
+      "name": "In-context Learning",
+      "type": "Concept"
+    },
+    {
+      "name": "large language models",
+      "type": "Model"
+    },
+    {
+      "name": "text classification",
+      "type": "Task"
+    },
+    {
+      "name": "mathematical reasoning",
+      "type": "Task"
+    },
+    {
+      "name": "label-words-are-anchors",
+      "type": "Method"
+    },
+    {
+      "name": "GPT model",
+      "type": "Model"
+    },
+    {
+      "name": "GPT model",
+      "type": "Model"
+    },
+    {
+      "name": "Brown et al.",
+      "type": "Person"
+    },
+    {
+      "name": "sentiment analysis",
+      "type": "Task"
+    },
+    {
+      "name": "saliency scores",
+      "type": "Metric"
+    },
+    {
+      "name": "ICL",
+      "type": "Concept"
+    },
+    {
+      "name": "Shallow Layers model",
+      "type": "Model"
+    },
+    {
+      "name": "Deep Layers model",
+      "type": "Model"
+    },
+    {
+      "name": "shallow-to-deep knowledge distillation",
+      "type": "Method"
+    },
+    {
+      "name": "multi-label classification",
+      "type": "Task"
+    },
+    {
+      "name": "sentiment analysis",
+      "type": "Task"
+    },
+    {
+      "name": "text",
+      "type": "Dataset"
+    },
+    {
+      "name": "Shallow Layers Model",
+      "type": "Model"
+    },
+    {
+      "name": "Tan",
+      "type": "Person"
+    },
+    {
+      "name": "Deep Layers Model",
+      "type": "Model"
+    },
+    {
+      "name": "Knowledge Distillation",
+      "type": "Method"
+    },
+    {
+      "name": "Shallow Model",
+      "type": "Model"
+    },
+    {
+      "name": "Deep Model",
+      "type": "Model"
+    },
+    {
+      "name": "Information Aggregation Layer",
+      "type": "Method"
+    },
+    {
+      "name": "Aggregation + Distillation Inputs",
+      "type": "Method"
+    },
+    {
+      "name": "Deep Neural Network Layers",
+      "type": "Method"
+    },
+    {
+      "name": "Label Prediction",
+      "type": "Task"
+    },
+    {
+      "name": "Information Flow with Labels as Anchors",
+      "type": "Method"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "Radford et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wang and Komatsuzaki",
+      "type": "Person"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "text classification benchmarks",
+      "type": "Dataset"
+    },
+    {
+      "name": "ICL",
+      "type": "Concept"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "anchor re-weighting method",
+      "type": "Method"
+    },
+    {
+      "name": "label words",
+      "type": "Concept"
+    },
+    {
+      "name": "demonstrations",
+      "type": "Dataset"
+    },
+    {
+      "name": "pre-calculated anchor representations",
+      "type": "Method"
+    },
+    {
+      "name": "inference",
+      "type": "Task"
+    },
+    {
+      "name": "error analysis",
+      "type": "Method"
+    },
+    {
+      "name": "label confusion matrix",
+      "type": "Metric"
+    },
+    {
+      "name": "anchor key vectors",
+      "type": "Concept"
+    },
+    {
+      "name": "GPT",
+      "type": "Model"
+    },
+    {
+      "name": "Simonyan et al.",
+      "type": "Person"
+    },
+    {
+      "name": "attention matrix",
+      "type": "Concept"
+    },
+    {
+      "name": "saliency matrix",
+      "type": "Concept"
+    },
+    {
+      "name": "ICL",
+      "type": "Task"
+    },
+    {
+      "name": "cross-entropy objective",
+      "type": "Metric"
+    },
+    {
+      "name": "classification problem",
+      "type": "Task"
+    },
+    {
+      "name": "label words",
+      "type": "Concept"
+    },
+    {
+      "name": "target position",
+      "type": "Concept"
+    },
+    {
+      "name": "text part",
+      "type": "Concept"
+    },
+    {
+      "name": "S wp",
+      "type": "Metric"
+    },
+    {
+      "name": "S pq",
+      "type": "Metric"
+    },
+    {
+      "name": "S ww",
+      "type": "Metric"
+    },
+    {
+      "name": "TREC dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "Zhao et al.",
+      "type": "Person"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "Radford et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Dai et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Stanford Sentiment Treebank Binary (SST-2)",
+      "type": "Dataset"
+    },
+    {
+      "name": "Socher et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Text REtrieval Conference Question Classification (TREC)",
+      "type": "Dataset"
+    },
+    {
+      "name": "Li and Roth",
+      "type": "Person"
+    },
+    {
+      "name": "Hovy et al.",
+      "type": "Person"
+    },
+    {
+      "name": "AG's news topic classification dataset (AGNews)",
+      "type": "Dataset"
+    },
+    {
+      "name": "Zhang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "EmoContext (EmoC)",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chatterjee et al.",
+      "type": "Person"
+    },
+    {
+      "name": "S pq",
+      "type": "Metric"
+    },
+    {
+      "name": "S wp",
+      "type": "Metric"
+    },
+    {
+      "name": "S ww",
+      "type": "Metric"
+    },
+    {
+      "name": "label words",
+      "type": "Concept"
+    },
+    {
+      "name": "demonstration examples",
+      "type": "Dataset"
+    },
+    {
+      "name": "ICL information flow",
+      "type": "Method"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "$S_{wp}$",
+      "type": "Model"
+    },
+    {
+      "name": "$S_{pq}$",
+      "type": "Model"
+    },
+    {
+      "name": "$S_{ww}$",
+      "type": "Model"
+    },
+    {
+      "name": "S_pq",
+      "type": "Method"
+    },
+    {
+      "name": "S_wp",
+      "type": "Method"
+    },
+    {
+      "name": "S_ww",
+      "type": "Method"
+    },
+    {
+      "name": "AGNews dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "GPT-J (6B)",
+      "type": "Model"
+    },
+    {
+      "name": "Wang and Komatsuzaki, 2021",
+      "type": "Person"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-XL",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "Label Loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "Word Loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "Jaccard similarity",
+      "type": "Method"
+    },
+    {
+      "name": "ICL",
+      "type": "Method"
+    },
+    {
+      "name": "label words",
+      "type": "Concept"
+    },
+    {
+      "name": "non-label words",
+      "type": "Concept"
+    },
+    {
+      "name": "Deep Layers: Information Extraction",
+      "type": "Method"
+    },
+    {
+      "name": "attention matrices",
+      "type": "Concept"
+    },
+    {
+      "name": "AUC-ROC",
+      "type": "Metric"
+    },
+    {
+      "name": "Kobayashi et al.",
+      "type": "Person"
+    },
+    {
+      "name": "AUC-ROC",
+      "type": "Metric"
+    },
+    {
+      "name": "0.5",
+      "type": "Concept"
+    },
+    {
+      "name": "R l",
+      "type": "Method"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "deep layers",
+      "type": "Concept"
+    },
+    {
+      "name": "shallow layers",
+      "type": "Concept"
+    },
+    {
+      "name": "middle and deep layers",
+      "type": "Concept"
+    },
+    {
+      "name": "label words",
+      "type": "Concept"
+    },
+    {
+      "name": "attention distributions",
+      "type": "Concept"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "AUCROC_I",
+      "type": "Metric"
+    },
+    {
+      "name": "R_I",
+      "type": "Metric"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "AUCROC_I",
+      "type": "Metric"
+    },
+    {
+      "name": "R_I",
+      "type": "Metric"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "TREC",
+      "type": "Dataset"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "Emoc",
+      "type": "Dataset"
+    },
+    {
+      "name": "Anchors",
+      "type": "Concept"
+    },
+    {
+      "name": "ICL improvements",
+      "type": "Method"
+    },
+    {
+      "name": "ICL",
+      "type": "Method"
+    },
+    {
+      "name": "Anchor Re-weighting",
+      "type": "Method"
+    },
+    {
+      "name": "Context compression technique",
+      "type": "Method"
+    },
+    {
+      "name": "anchor distances",
+      "type": "Concept"
+    },
+    {
+      "name": "logistic regression",
+      "type": "Model"
+    },
+    {
+      "name": "logistic regression",
+      "type": "Model"
+    },
+    {
+      "name": "Eq. (7)",
+      "type": "Method"
+    },
+    {
+      "name": "β i 0",
+      "type": "Concept"
+    },
+    {
+      "name": "attention weights A ( q, p i )",
+      "type": "Concept"
+    },
+    {
+      "name": "ICL",
+      "type": "Task"
+    },
+    {
+      "name": "X train ",
+      "type": "Dataset"
+    },
+    {
+      "name": "Y train ",
+      "type": "Dataset"
+    },
+    {
+      "name": "classification loss L",
+      "type": "Metric"
+    },
+    {
+      "name": "Anchor Re-weighting",
+      "type": "Method"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "Anchoring Re-weighting",
+      "type": "Method"
+    },
+    {
+      "name": "Vanilla ICL (1-shot)",
+      "type": "Model"
+    },
+    {
+      "name": "Vanilla ICL (5-shot)",
+      "type": "Model"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "EmoC",
+      "type": "Dataset"
+    },
+    {
+      "name": "Zhao et al. (2021)",
+      "type": "Person"
+    },
+    {
+      "name": "Anchor Re-weighting",
+      "type": "Method"
+    },
+    {
+      "name": "Vanilla In-Context Learning ( 1-shot per class )",
+      "type": "Method"
+    },
+    {
+      "name": "Vanilla In-Context Learning ( 5-shot per class )",
+      "type": "Method"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "TREC",
+      "type": "Dataset"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "EmoC",
+      "type": "Dataset"
+    },
+    {
+      "name": "GPT-like models",
+      "type": "Model"
+    },
+    {
+      "name": "Hiddenanchor",
+      "type": "Method"
+    },
+    {
+      "name": "Min et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Hiddenanchor",
+      "type": "Method"
+    },
+    {
+      "name": "Textanchor",
+      "type": "Method"
+    },
+    {
+      "name": "Hiddenrandom",
+      "type": "Method"
+    },
+    {
+      "name": "Hiddenrandom-top",
+      "type": "Method"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "TREC",
+      "type": "Dataset"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "EmoC",
+      "type": "Dataset"
+    },
+    {
+      "name": "Our method",
+      "type": "Method"
+    },
+    {
+      "name": "ICL (GPT2-X)",
+      "type": "Method"
+    },
+    {
+      "name": "Text anchor",
+      "type": "Method"
+    },
+    {
+      "name": "Hidden random",
+      "type": "Method"
+    },
+    {
+      "name": "Hidden random-top",
+      "type": "Method"
+    },
+    {
+      "name": "Hidden anchor",
+      "type": "Method"
+    },
+    {
+      "name": "ICL (GPT-J)",
+      "type": "Method"
+    },
+    {
+      "name": "Hiddenanchor",
+      "type": "Method"
+    },
+    {
+      "name": "label loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "word loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "classification accuracy",
+      "type": "Metric"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "ICL",
+      "type": "Task"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "Hiddenanchor",
+      "type": "Method"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "TREC",
+      "type": "Dataset"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "EmoC",
+      "type": "Dataset"
+    },
+    {
+      "name": "ICL",
+      "type": "Task"
+    },
+    {
+      "name": "PCA-like method",
+      "type": "Method"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "TREC dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "AUC-ROC metric",
+      "type": "Metric"
+    },
+    {
+      "name": "Abbreviation",
+      "type": "Concept"
+    },
+    {
+      "name": "Entity",
+      "type": "Concept"
+    },
+    {
+      "name": "Description",
+      "type": "Concept"
+    },
+    {
+      "name": "Person",
+      "type": "Concept"
+    },
+    {
+      "name": "Location",
+      "type": "Concept"
+    },
+    {
+      "name": "Number",
+      "type": "Concept"
+    },
+    {
+      "name": "Confusion ij",
+      "type": "Metric"
+    },
+    {
+      "name": "Contend matrix",
+      "type": "Concept"
+    },
+    {
+      "name": "Entity-Description",
+      "type": "Task"
+    },
+    {
+      "name": "Person-Location",
+      "type": "Task"
+    },
+    {
+      "name": "Location-Number",
+      "type": "Task"
+    },
+    {
+      "name": "TREC",
+      "type": "Dataset"
+    },
+    {
+      "name": "ICL",
+      "type": "Model"
+    },
+    {
+      "name": "anchor-based analysis framework",
+      "type": "Method"
+    },
+    {
+      "name": "Min et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Yoo et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wei et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Liu et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Ye et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Li et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Zhao et al.",
+      "type": "Person"
+    },
+    {
+      "name": "von Oswald et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Dai et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Xie et al.",
+      "type": "Person"
+    },
+    {
+      "name": "GPT2XL",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "anchor re-weighting method",
+      "type": "Method"
+    },
+    {
+      "name": "demonstration compression technique",
+      "type": "Method"
+    },
+    {
+      "name": "analysis framework",
+      "type": "Method"
+    },
+    {
+      "name": "GPT2-XL (1.5B)",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-J (6B)",
+      "type": "Model"
+    },
+    {
+      "name": "Tencent Research Grant",
+      "type": "Organization"
+    },
+    {
+      "name": "National Natural Science Foundation of China",
+      "type": "Organization"
+    },
+    {
+      "name": "Xu Sun",
+      "type": "Person"
+    },
+    {
+      "name": "in-context learning (ICL)",
+      "type": "Concept"
+    },
+    {
+      "name": "classification tasks",
+      "type": "Task"
+    },
+    {
+      "name": "generative tasks",
+      "type": "Task"
+    },
+    {
+      "name": "chain of thought prompting (CoT)",
+      "type": "Method"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "Radford et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Wang and Komatsuzaki",
+      "type": "Person"
+    },
+    {
+      "name": "Stanford Sentiment Treebank Binary (SST2)",
+      "type": "Dataset"
+    },
+    {
+      "name": "Socher et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Text REtrieval Conference Question Classification (TREC)",
+      "type": "Task"
+    },
+    {
+      "name": "Li and Roth",
+      "type": "Person"
+    },
+    {
+      "name": "Hovy et al.",
+      "type": "Person"
+    },
+    {
+      "name": "AG's news topic classification dataset (AGNews)",
+      "type": "Dataset"
+    },
+    {
+      "name": "Zhang et al.",
+      "type": "Person"
+    },
+    {
+      "name": "EmoContext (EmoC)",
+      "type": "Dataset"
+    },
+    {
+      "name": "Chatterjee et al.",
+      "type": "Person"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "Komatsuzaki",
+      "type": "Person"
+    },
+    {
+      "name": "S wp",
+      "type": "Concept"
+    },
+    {
+      "name": "S pq",
+      "type": "Concept"
+    },
+    {
+      "name": "S ww",
+      "type": "Concept"
+    },
+    {
+      "name": "TREC",
+      "type": "Dataset"
+    },
+    {
+      "name": "EmoC",
+      "type": "Dataset"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "3T MRI scanner",
+      "type": "Method"
+    },
+    {
+      "name": "Word Loyalty",
+      "type": "Method"
+    },
+    {
+      "name": "Label Loyalty",
+      "type": "Concept"
+    },
+    {
+      "name": "GPT2XL",
+      "type": "Model"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "Loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "Blue Model",
+      "type": "Model"
+    },
+    {
+      "name": "Red Model",
+      "type": "Model"
+    },
+    {
+      "name": "Purple Model",
+      "type": "Model"
+    },
+    {
+      "name": "Isolation Layer Num",
+      "type": "Concept"
+    },
+    {
+      "name": "First",
+      "type": "Method"
+    },
+    {
+      "name": "Last",
+      "type": "Method"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "last-in-first-out",
+      "type": "Concept"
+    },
+    {
+      "name": "classification",
+      "type": "Task"
+    },
+    {
+      "name": "loyalty scores",
+      "type": "Metric"
+    },
+    {
+      "name": "Loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "Isolation Layer Num",
+      "type": "Concept"
+    },
+    {
+      "name": "Label Loyalty",
+      "type": "Method"
+    },
+    {
+      "name": "Word Loyalty",
+      "type": "Method"
+    },
+    {
+      "name": "last-in-first-out",
+      "type": "Model"
+    },
+    {
+      "name": "AUCROC",
+      "type": "Metric"
+    },
+    {
+      "name": "AUCROC",
+      "type": "Metric"
+    },
+    {
+      "name": "attention distributions on the label words of the target position",
+      "type": "Concept"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "TREC",
+      "type": "Dataset"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "EmoC",
+      "type": "Dataset"
+    },
+    {
+      "name": "GPT2-XL",
+      "type": "Model"
+    },
+    {
+      "name": "GPT-J-6B",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMA-33B",
+      "type": "Model"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "Wei et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Touvron et al.",
+      "type": "Person"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "TREC",
+      "type": "Dataset"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "EmoC",
+      "type": "Dataset"
+    },
+    {
+      "name": "SSR",
+      "type": "Metric"
+    },
+    {
+      "name": "Supervision Loss",
+      "type": "Concept"
+    },
+    {
+      "name": "Penalty Loss",
+      "type": "Concept"
+    },
+    {
+      "name": "Regularisation Loss",
+      "type": "Concept"
+    },
+    {
+      "name": "Label Loyalty (First)",
+      "type": "Concept"
+    },
+    {
+      "name": "Label Loyalty (Last)",
+      "type": "Concept"
+    },
+    {
+      "name": "Word Loyalty (First)",
+      "type": "Concept"
+    },
+    {
+      "name": "Word Loyalty (Last)",
+      "type": "Concept"
+    },
+    {
+      "name": "Label Loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "Word Loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "GPT2XL",
+      "type": "Model"
+    },
+    {
+      "name": "Label Loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "Word Loyalty",
+      "type": "Metric"
+    },
+    {
+      "name": "Isolation Forests",
+      "type": "Method"
+    },
+    {
+      "name": "GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "Anchor Re-weighting",
+      "type": "Method"
+    },
+    {
+      "name": "GPT-2-Tiny",
+      "type": "Model"
+    },
+    {
+      "name": "AUCROC",
+      "type": "Metric"
+    },
+    {
+      "name": "R_i",
+      "type": "Metric"
+    },
+    {
+      "name": "LLaMA-30B",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMA-30B-Pro",
+      "type": "Model"
+    },
+    {
+      "name": "Label Words (First)",
+      "type": "Task"
+    },
+    {
+      "name": "Label Words (Last)",
+      "type": "Task"
+    },
+    {
+      "name": "Random (First)",
+      "type": "Task"
+    },
+    {
+      "name": "Random (Last)",
+      "type": "Task"
+    },
+    {
+      "name": "LLaMA-30B-Pro",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMA-30B",
+      "type": "Model"
+    },
+    {
+      "name": "fidelity score",
+      "type": "Metric"
+    },
+    {
+      "name": "Last",
+      "type": "Concept"
+    },
+    {
+      "name": "Label Words",
+      "type": "Concept"
+    },
+    {
+      "name": "Random",
+      "type": "Concept"
+    },
+    {
+      "name": "First",
+      "type": "Concept"
+    },
+    {
+      "name": "Distance Ratio",
+      "type": "Metric"
+    },
+    {
+      "name": "Lost Volatility",
+      "type": "Metric"
+    },
+    {
+      "name": "No Isolation",
+      "type": "Method"
+    },
+    {
+      "name": "isolation attack",
+      "type": "Task"
+    },
+    {
+      "name": "Lost Volatility",
+      "type": "Concept"
+    },
+    {
+      "name": "Label Words",
+      "type": "Concept"
+    },
+    {
+      "name": "Random Words",
+      "type": "Concept"
+    },
+    {
+      "name": "LLaMA-30B",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMA-30B-Pro",
+      "type": "Model"
+    },
+    {
+      "name": "Anchor Re-weighting",
+      "type": "Method"
+    },
+    {
+      "name": "Adam optimizer",
+      "type": "Method"
+    },
+    {
+      "name": "GPT2-XL model",
+      "type": "Model"
+    },
+    {
+      "name": "LLaMA33B",
+      "type": "Model"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "Anomaly Detection in a Sequential Data Stream",
+      "type": "Task"
+    },
+    {
+      "name": "RDAK dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "AutoEncoder framework",
+      "type": "Method"
+    },
+    {
+      "name": "ANN",
+      "type": "Model"
+    },
+    {
+      "name": "MLP",
+      "type": "Model"
+    },
+    {
+      "name": "RDAK",
+      "type": "Dataset"
+    },
+    {
+      "name": "AutoEncoder framework",
+      "type": "Method"
+    },
+    {
+      "name": "ANN",
+      "type": "Model"
+    },
+    {
+      "name": "MLP",
+      "type": "Model"
+    },
+    {
+      "name": "AutoEncoder framework",
+      "type": "Method"
+    },
+    {
+      "name": "anomaly detection in sequential data streams",
+      "type": "Task"
+    },
+    {
+      "name": "RDAK dataset",
+      "type": "Dataset"
+    },
+    {
+      "name": "GPT2-XL GPT-J",
+      "type": "Model"
+    },
+    {
+      "name": "SST-2",
+      "type": "Dataset"
+    },
+    {
+      "name": "TREC",
+      "type": "Dataset"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "EmoC",
+      "type": "Dataset"
+    },
+    {
+      "name": "Hiddenanchor",
+      "type": "Method"
+    },
+    {
+      "name": "AGNews",
+      "type": "Dataset"
+    },
+    {
+      "name": "J",
+      "type": "Method"
+    },
+    {
+      "name": "ˆ k",
+      "type": "Model"
+    },
+    {
+      "name": "Confusion ij",
+      "type": "Metric"
+    },
+    {
+      "name": "AUCROC",
+      "type": "Method"
+    },
+    {
+      "name": "Confusion ij",
+      "type": "Metric"
+    },
+    {
+      "name": "Zhao et al.",
+      "type": "Person"
+    },
+    {
+      "name": "Abbreviation",
+      "type": "Model"
+    },
+    {
+      "name": "Entity",
+      "type": "Model"
+    },
+    {
+      "name": "Description",
+      "type": "Model"
+    },
+    {
+      "name": "Person",
+      "type": "Model"
+    },
+    {
+      "name": "Location",
+      "type": "Model"
+    },
+    {
+      "name": "Number",
+      "type": "Model"
+    },
+    {
+      "name": "Abbreviation",
+      "type": "Concept"
+    },
+    {
+      "name": "Entity",
+      "type": "Concept"
+    },
+    {
+      "name": "Description",
+      "type": "Concept"
+    },
+    {
+      "name": "Person",
+      "type": "Concept"
+    },
+    {
+      "name": "Location",
+      "type": "Concept"
+    },
+    {
+      "name": "Number",
+      "type": "Concept"
+    },
+    {
+      "name": "Abbreviation",
+      "type": "Concept"
+    },
+    {
+      "name": "Entity",
+      "type": "Concept"
+    },
+    {
+      "name": "Description",
+      "type": "Concept"
+    },
+    {
+      "name": "Person",
+      "type": "Concept"
+    },
+    {
+      "name": "Location",
+      "type": "Concept"
+    },
+    {
+      "name": "Number",
+      "type": "Concept"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Pattern Recognition Center",
+      "target": "WeChat AI",
+      "relation": "part_of"
+    },
+    {
+      "source": "WeChat AI",
+      "target": "Tencent Inc.",
+      "relation": "part_of"
+    },
+    {
+      "source": "Tencent Inc.",
+      "target": "China",
+      "relation": "based_on"
+    },
+    {
+      "source": "Information flow lens",
+      "target": "Label words",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Anchor re-weighting method",
+      "target": "In-context learning (ICL)",
+      "relation": "proposes"
+    },
+    {
+      "source": "Demonstration compression technique",
+      "target": "In-context learning (ICL)",
+      "relation": "proposes"
+    },
+    {
+      "source": "Analysis framework for diagnosing ICL errors in GPT2-XL",
+      "target": "GPT2-XL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Large language models (LLMs)",
+      "target": "In-context learning (ICL)",
+      "relation": "uses"
+    },
+    {
+      "source": "In-context Learning",
+      "target": "large language models",
+      "relation": "part_of"
+    },
+    {
+      "source": "In-context Learning",
+      "target": "text classification",
+      "relation": "applied_to"
+    },
+    {
+      "source": "In-context Learning",
+      "target": "mathematical reasoning",
+      "relation": "applied_to"
+    },
+    {
+      "source": "label-words-are-anchors",
+      "target": "GPT model",
+      "relation": "applied_to"
+    },
+    {
+      "source": "uses",
+      "target": "GPT model",
+      "relation": "applied_to"
+    },
+    {
+      "source": "proposes",
+      "target": "saliency scores",
+      "relation": "based_on"
+    },
+    {
+      "source": "evaluates_on",
+      "target": "sentiment analysis",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Shallow Layers model",
+      "target": "Deep Layers model",
+      "relation": "trained_on"
+    },
+    {
+      "source": "shallow-to-deep knowledge distillation",
+      "target": "Shallow Layers model",
+      "relation": "proposes"
+    },
+    {
+      "source": "shallow-to-deep knowledge distillation",
+      "target": "Deep Layers model",
+      "relation": "proposes"
+    },
+    {
+      "source": "deep neural network",
+      "target": "multi-label classification",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "dual-layer deep neural network",
+      "target": "sentiment analysis",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Shallow Layers Model",
+      "target": "Tan",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Deep Layers Model",
+      "target": "Knowledge Distillation",
+      "relation": "proposes"
+    },
+    {
+      "source": "Shallow Model",
+      "target": "Intermediate Representations",
+      "relation": "uses"
+    },
+    {
+      "source": "Input Triplets ×2",
+      "target": "Deep Model",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Intermediate outputs from Shallow Model",
+      "target": "Deep Model",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Knowledge distillation",
+      "target": "Deep Model",
+      "relation": "based_on"
+    },
+    {
+      "source": "Simple (shallow) model",
+      "target": "Multi-label classifier",
+      "relation": "part_of"
+    },
+    {
+      "source": "Complex (deep) model",
+      "target": "Multi-label classifier",
+      "relation": "part_of"
+    },
+    {
+      "source": "Information Flow with Labels as Anchors",
+      "target": "GPT2-XL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Information Flow with Labels as Anchors",
+      "target": "GPT-J",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Information Flow with Labels as Anchors",
+      "target": "text classification benchmarks",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Information Flow with Labels as Anchors",
+      "target": "Radford et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "Information Flow with Labels as Anchors",
+      "target": "Wang and Komatsuzaki",
+      "relation": "based_on"
+    },
+    {
+      "source": "anchor re-weighting method",
+      "target": "ICL",
+      "relation": "applied_to"
+    },
+    {
+      "source": "anchor re-weighting method",
+      "target": "standard ICL baselines",
+      "relation": "compared_with"
+    },
+    {
+      "source": "pre-calculated anchor representations",
+      "target": "model predictions",
+      "relation": "based_on"
+    },
+    {
+      "source": "error analysis",
+      "target": "ICL on GPT2-XL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "label confusion matrix",
+      "target": "distance distribution of anchor key vectors",
+      "relation": "part_of"
+    },
+    {
+      "source": "Saliency technique",
+      "target": "GPT",
+      "relation": "uses"
+    },
+    {
+      "source": "Taylor expansion",
+      "target": "GPT",
+      "relation": "based_on"
+    },
+    {
+      "source": "Simonyan et al.",
+      "target": "Saliency technique",
+      "relation": "authored_by"
+    },
+    {
+      "source": "S wp",
+      "target": "label words",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "S pq",
+      "target": "final decision-making",
+      "relation": "applied_to"
+    },
+    {
+      "source": "S ww",
+      "target": "patterns identified by S wp and S pq",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Abbreviation",
+      "target": "first subword",
+      "relation": "part_of"
+    },
+    {
+      "source": "Zhao et al.",
+      "target": "TREC dataset",
+      "relation": "authored_by"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "Radford et al.",
+      "relation": "based_on"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "Dai et al.",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Stanford Sentiment Treebank Binary (SST-2)",
+      "target": "Socher et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Text REtrieval Conference Question Classification (TREC)",
+      "target": "Li and Roth",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Text REtrieval Conference Question Classification (TREC)",
+      "target": "Hovy et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "AG's news topic classification dataset (AGNews)",
+      "target": "Zhang et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "EmoContext (EmoC)",
+      "target": "Chatterjee et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Figure 3",
+      "target": "S pq",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Figure 3",
+      "target": "S wp",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Figure 3",
+      "target": "S ww",
+      "relation": "compared_with"
+    },
+    {
+      "source": "hypothesis",
+      "target": "label words",
+      "relation": "based_on"
+    },
+    {
+      "source": "shallow layers",
+      "target": "information aggregation",
+      "relation": "part_of"
+    },
+    {
+      "source": "deep layers",
+      "target": "final prediction",
+      "relation": "applied_to"
+    },
+    {
+      "source": "S_pq",
+      "target": "AGNews dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "S_wp",
+      "target": "AGNews dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "S_ww",
+      "target": "AGNews dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "S_pq",
+      "target": "SST-2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "S_wp",
+      "target": "SST-2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "S_ww",
+      "target": "SST-2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-J (6B)",
+      "target": "Wang and Komatsuzaki, 2021",
+      "relation": "authored_by"
+    },
+    {
+      "source": "GPT-J (6B)",
+      "target": "GPT2-XL",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Figure 4",
+      "target": "GPT-XL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Figure 4",
+      "target": "GPT-J",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Label Loyalty",
+      "target": "Word Loyalty",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Word Loyalty",
+      "target": "Jaccard similarity",
+      "relation": "uses"
+    },
+    {
+      "source": "label words",
+      "target": "ICL",
+      "relation": "applied_to"
+    },
+    {
+      "source": "label words",
+      "target": "non-label words",
+      "relation": "outperforms"
+    },
+    {
+      "source": "AUC-ROC",
+      "target": "model prediction",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Kobayashi et al.",
+      "target": "attention",
+      "relation": "authored_by"
+    },
+    {
+      "source": "tracks",
+      "target": "AUC-ROC",
+      "relation": "uses"
+    },
+    {
+      "source": "approaches",
+      "target": "0.8",
+      "relation": "achieves"
+    },
+    {
+      "source": "signifies",
+      "target": "strong correlation between attention distributions on label words of the target position and the model's final prediction",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "validating that the model extracts information from label words in deep layers to form the final prediction",
+      "target": "model",
+      "relation": "applied_to"
+    },
+    {
+      "source": "delineate correlation metrics for GPT2-XL and GPT-J, averaged across four datasets",
+      "target": "Figures 5a and 5b",
+      "relation": "compared_with"
+    },
+    {
+      "source": "sum up the attention matrices of all attention heads in the l th layer for convenience of analysis",
+      "target": "(a) GPT2-XL (total 48 layers)",
+      "relation": "part_of"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "AUCROC_I",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "R_I",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-J",
+      "target": "AUCROC_I",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-J",
+      "target": "R_I",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "AUCROC_I",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "R_I",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT-J",
+      "target": "AUCROC_I",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT-J",
+      "target": "R_I",
+      "relation": "achieves"
+    },
+    {
+      "source": "AUCROC_I",
+      "target": "SST-2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "AUCROC_I",
+      "target": "TREC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "AUCROC_I",
+      "target": "AGNews",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "AUCROC_I",
+      "target": "Emoc",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "R_I",
+      "target": "SST-2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "R_I",
+      "target": "TREC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "R_I",
+      "target": "AGNews",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "R_I",
+      "target": "Emoc",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Anchors",
+      "target": "ICL improvements",
+      "relation": "based_on"
+    },
+    {
+      "source": "proposes",
+      "target": "ICL",
+      "relation": "applied_to"
+    },
+    {
+      "source": "propose an anchor re-weighting method",
+      "target": "Anchor Re-weighting",
+      "relation": "uses"
+    },
+    {
+      "source": "explores a context compression technique",
+      "target": "Context compression technique",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "utilize anchor distances",
+      "target": "anchor distances",
+      "relation": "compared_with"
+    },
+    {
+      "source": "draw parallels between ICL and logistic regression",
+      "target": "logistic regression",
+      "relation": "based_on"
+    },
+    {
+      "source": "logistic regression",
+      "target": "Eq. (7)",
+      "relation": "based_on"
+    },
+    {
+      "source": "Eq. (7)",
+      "target": "β i 0",
+      "relation": "part_of"
+    },
+    {
+      "source": "Eq. (7)",
+      "target": "attention weights A ( q, p i )",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Eq. (7)",
+      "target": "X train ",
+      "relation": "trained_on"
+    },
+    {
+      "source": "Eq. (7)",
+      "target": "Y train ",
+      "relation": "achieves"
+    },
+    {
+      "source": "Eq. (7)",
+      "target": "classification loss L",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Eq. (7)",
+      "target": "ICL",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "demonstration contributions",
+      "relation": "part_of"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "traditional adapters",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "Anchor Re-weighting",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Anchoring Re-weighting",
+      "target": "Vanilla ICL (1-shot)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Anchoring Re-weighting",
+      "target": "Vanilla ICL (5-shot)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Anchoring Re-weighting",
+      "target": "SST-2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Anchoring Re-weighting",
+      "target": "EmoC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Zhao et al. (2021)",
+      "target": "Vanilla ICL (5-shot)",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "Vanilla In-Context Learning ( 1-shot per class )",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "Vanilla In-Context Learning ( 5-shot per class )",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "SST-2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "TREC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "AGNews",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "EmoC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "Average",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "ICL task",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "formatting information",
+      "relation": "uses"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "label words",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "baselines",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Min et al.",
+      "target": "2022b",
+      "relation": "proposes"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "Textanchor",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "Hiddenrandom",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "Hiddenrandom-top",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Our method",
+      "target": "GPT2-XL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Our method",
+      "target": "GPT-J",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Our method",
+      "target": "SST-2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Our method",
+      "target": "TREC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Our method",
+      "target": "AGNews",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Our method",
+      "target": "EmoC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Our method",
+      "target": "GPT2-XL",
+      "relation": "outperforms"
+    },
+    {
+      "source": "Our method",
+      "target": "GPT-J",
+      "relation": "outperforms"
+    },
+    {
+      "source": "ICL (GPT2-X)",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ICL (GPT2-X)",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ICL (GPT2-X)",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "Text anchor",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Text anchor",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Text anchor",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hidden random",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden random",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden random",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hidden random-top",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden random-top",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden random-top",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hidden anchor",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden anchor",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden anchor",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "ICL (GPT-J)",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ICL (GPT-J)",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "ICL (GPT-J)",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "Text anchor",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Text anchor",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Text anchor",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hidden random",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden random",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden random",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hidden random-top",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden random-top",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden random-top",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hidden anchor",
+      "target": "Label Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden anchor",
+      "target": "Word Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hidden anchor",
+      "target": "Acc.",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "label loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "word loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "classification accuracy",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "GPT-J",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "ICL",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "GPT2-XL",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "GPT2-XL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "GPT-J",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "SST-2",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "TREC",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "AGNews",
+      "relation": "achieves"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "EmoC",
+      "relation": "achieves"
+    },
+    {
+      "source": "PCA-like method",
+      "target": "ICL",
+      "relation": "applied_to"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "TREC dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Confusion ij",
+      "target": "AUC-ROC metric",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "Abbreviation",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "Entity",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "Person",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "Location",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Confusion pred ij",
+      "target": "Confusion ij",
+      "relation": "proposes"
+    },
+    {
+      "source": "Figure 6",
+      "target": "TREC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "anchor-based analysis framework",
+      "target": "ICL",
+      "relation": "applied_to"
+    },
+    {
+      "source": "label words serve as anchors in in-context learning for aggregating and distributing the task-relevant information flow",
+      "target": "ICL accuracy",
+      "relation": "proposes"
+    },
+    {
+      "source": "anchor re-weighting method",
+      "target": "ICL accuracy",
+      "relation": "applied_to"
+    },
+    {
+      "source": "demonstration compression technique",
+      "target": "ICL inference",
+      "relation": "applied_to"
+    },
+    {
+      "source": "analysis framework",
+      "target": "real-world dataset",
+      "relation": "applied_to"
+    },
+    {
+      "source": "experimental results with attention manipulation and analysis of predictions correlation",
+      "target": "hypothesis holds well in GPT2XL and GPT-J models",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "hypothesis that label words serve as anchors in in-context learning for aggregating and distributing the task-relevant information flow",
+      "target": "three practical applications",
+      "relation": "based_on"
+    },
+    {
+      "source": "Our study",
+      "target": "in-context learning (ICL)",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Our study",
+      "target": "classification tasks",
+      "relation": "applied_to"
+    },
+    {
+      "source": "GPT2-XL (1.5B)",
+      "target": "GPT-J (6B)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT2-XL (1.5B)",
+      "target": "Radford et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "GPT-J (6B)",
+      "target": "Wang and Komatsuzaki",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Tencent Research Grant",
+      "target": "This work",
+      "relation": "part_of"
+    },
+    {
+      "source": "National Natural Science Foundation of China",
+      "target": "This work",
+      "relation": "part_of"
+    },
+    {
+      "source": "Xu Sun",
+      "target": "This work",
+      "relation": "authored_by"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "Radford et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "GPT-J",
+      "target": "Wang and Komatsuzaki",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Stanford Sentiment Treebank Binary (SST2)",
+      "target": "Socher et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Text REtrieval Conference Question Classification (TREC)",
+      "target": "Li and Roth",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Text REtrieval Conference Question Classification (TREC)",
+      "target": "Hovy et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "AG's news topic classification dataset (AGNews)",
+      "target": "Zhang et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "EmoContext (EmoC)",
+      "target": "Chatterjee et al.",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Figure 7",
+      "target": "TREC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Figure 7",
+      "target": "EmoC",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Figure 7",
+      "target": "SST-2",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Figure 7",
+      "target": "AGNews",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Lesion Layout",
+      "target": "3T MRI scanner",
+      "relation": "uses"
+    },
+    {
+      "source": "Table 5",
+      "target": "GPT2XL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Table 5",
+      "target": "AGNews",
+      "relation": "based_on"
+    },
+    {
+      "source": "First",
+      "target": "Last",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT-J",
+      "target": "last-in-first-out",
+      "relation": "applied_to"
+    },
+    {
+      "source": "last-in-first-out",
+      "target": "classification",
+      "relation": "part_of"
+    },
+    {
+      "source": "Label Loyalty",
+      "target": "Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Word Loyalty",
+      "target": "Loyalty",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Isolation Layer Num",
+      "target": "Loyalty",
+      "relation": "part_of"
+    },
+    {
+      "source": "last-in-first-out",
+      "target": "Label Loyalty",
+      "relation": "based_on"
+    },
+    {
+      "source": "last-in-first-out",
+      "target": "Word Loyalty",
+      "relation": "based_on"
+    },
+    {
+      "source": "AUCROC",
+      "target": "attention distributions on the label words of the target position",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT2-XL",
+      "target": "semantically-unrelated label ICL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT-J-6B",
+      "target": "semantically-unrelated label ICL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLaMA-33B",
+      "target": "SST-2",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Wei et al.",
+      "target": "semantically-unrelated label ICL",
+      "relation": "proposes"
+    },
+    {
+      "source": "Touvron et al.",
+      "target": "LLaMA-33B",
+      "relation": "authored_by"
+    },
+    {
+      "source": "Sum of Squared Residuals",
+      "target": "training phase across 50 layers for the EmoC dataset using the EmoCLR-only method",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "supervision loss",
+      "target": "penalty and regularisation objectives",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Isolation Layer Num",
+      "target": "Loyalty",
+      "relation": "part_of"
+    },
+    {
+      "source": "Label Loyalty (First)",
+      "target": "Word Loyalty (First) and Word Loyalty (Last)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Label Loyalty (Last)",
+      "target": "Word Loyalty (First) and Word Loyalty (Last)",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT2XL",
+      "target": "Label Loyalty",
+      "relation": "achieves"
+    },
+    {
+      "source": "GPT2XL",
+      "target": "Word Loyalty",
+      "relation": "achieves"
+    },
+    {
+      "source": "Isolation Forests",
+      "target": "Label Loyalty",
+      "relation": "uses"
+    },
+    {
+      "source": "Isolation Forests",
+      "target": "Word Loyalty",
+      "relation": "uses"
+    },
+    {
+      "source": "GPT-J",
+      "target": "Anchor Re-weighting",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLaMA-30B",
+      "target": "Label Words (First)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLaMA-30B",
+      "target": "Label Words (Last)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLaMA-30B",
+      "target": "Random (First)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLaMA-30B",
+      "target": "Random (Last)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLaMA-30B-Pro",
+      "target": "Label Words (First)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLaMA-30B-Pro",
+      "target": "Label Words (Last)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLaMA-30B-Pro",
+      "target": "Random (First)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLaMA-30B-Pro",
+      "target": "Random (Last)",
+      "relation": "applied_to"
+    },
+    {
+      "source": "LLaMA-30B-Pro",
+      "target": "LLaMA-30B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "fidelity score",
+      "target": "LLaMA-30B-Pro",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "fidelity score",
+      "target": "LLaMA-30B",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "fidelity score",
+      "target": "Last",
+      "relation": "applied_to"
+    },
+    {
+      "source": "fidelity score",
+      "target": "Label Words",
+      "relation": "applied_to"
+    },
+    {
+      "source": "fidelity score",
+      "target": "Random",
+      "relation": "applied_to"
+    },
+    {
+      "source": "fidelity score",
+      "target": "First",
+      "relation": "applied_to"
+    },
+    {
+      "source": "fidelity score",
+      "target": "Random",
+      "relation": "applied_to"
+    },
+    {
+      "source": "distance ratio",
+      "target": "Lost Volatility",
+      "relation": "part_of"
+    },
+    {
+      "source": "stability",
+      "target": "Label Words",
+      "relation": "achieves"
+    },
+    {
+      "source": "stability",
+      "target": "Random Words",
+      "relation": "achieves"
+    },
+    {
+      "source": "no isolation",
+      "target": "label words",
+      "relation": "compared_with"
+    },
+    {
+      "source": "no isolation",
+      "target": "random",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Label Words",
+      "target": "Random Words",
+      "relation": "compared_with"
+    },
+    {
+      "source": "LLaMA-30B",
+      "target": "Lost Volatility",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "LLaMA-30B-Pro",
+      "target": "Lost Volatility",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Anchor Re-weighting",
+      "target": "Adam optimizer",
+      "relation": "uses"
+    },
+    {
+      "source": "GPT2-XL model",
+      "target": "LLaMA33B",
+      "relation": "compared_with"
+    },
+    {
+      "source": "LLaMA33B",
+      "target": "SST-2",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Anomaly Detection in a Sequential Data Stream",
+      "target": "RDAK dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "AutoEncoder framework",
+      "target": "ANN",
+      "relation": "part_of"
+    },
+    {
+      "source": "AutoEncoder framework",
+      "target": "MLP",
+      "relation": "based_on"
+    },
+    {
+      "source": "AutoEncoder framework",
+      "target": "Anomaly Detection in a Sequential Data Stream",
+      "relation": "applied_to"
+    },
+    {
+      "source": "RDAK",
+      "target": "AutoEncoder framework",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "AutoEncoder framework",
+      "target": "ANN",
+      "relation": "part_of"
+    },
+    {
+      "source": "AutoEncoder framework",
+      "target": "MLP",
+      "relation": "based_on"
+    },
+    {
+      "source": "AutoEncoder framework",
+      "target": "anomaly detection in sequential data streams",
+      "relation": "applied_to"
+    },
+    {
+      "source": "model",
+      "target": "RDAK dataset",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "GPT2-XL GPT-J",
+      "target": "SST-2",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT2-XL GPT-J",
+      "target": "TREC",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT2-XL GPT-J",
+      "target": "AGNews",
+      "relation": "compared_with"
+    },
+    {
+      "source": "GPT2-XL GPT-J",
+      "target": "EmoC",
+      "relation": "compared_with"
+    },
+    {
+      "source": "Hiddenanchor",
+      "target": "AGNews",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Confusion ij",
+      "target": "AUCROC",
+      "relation": "based_on"
+    },
+    {
+      "source": "Confusion ij",
+      "target": "ICL",
+      "relation": "evaluates_on"
+    },
+    {
+      "source": "Confusion ij",
+      "target": "output labels of the model",
+      "relation": "applied_to"
+    },
+    {
+      "source": "Confusion ij",
+      "target": "insufficient probability calibration",
+      "relation": "achieves"
+    },
+    {
+      "source": "Zhao et al.",
+      "target": "Insufficient output probability calibration in ICL",
+      "relation": "authored_by"
+    }
+  ]
+}

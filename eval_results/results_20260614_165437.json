@@ -1,0 +1,814 @@
+{
+  "summary": {
+    "baseline": {
+      "mean_accuracy": 0.3529,
+      "mean_rating": 2.412,
+      "hallucination_rate": 0.5294,
+      "mean_latency_ms": 1849.15,
+      "by_format": {
+        "List": {
+          "count": 3,
+          "mean_score": 0.3333
+        },
+        "None": {
+          "count": 5,
+          "mean_score": 0.4
+        },
+        "Int": {
+          "count": 4,
+          "mean_score": 0.25
+        },
+        "Str": {
+          "count": 4,
+          "mean_score": 0.5
+        },
+        "Float": {
+          "count": 1,
+          "mean_score": 0.0
+        }
+      },
+      "answerable": 0.3333,
+      "not_answerable": 0.4
+    },
+    "kg_rag": {
+      "mean_accuracy": 0.2353,
+      "mean_rating": 1.941,
+      "hallucination_rate": 0.4118,
+      "mean_latency_ms": 1352.89,
+      "by_format": {
+        "List": {
+          "count": 3,
+          "mean_score": 0.0
+        },
+        "None": {
+          "count": 5,
+          "mean_score": 0.6
+        },
+        "Int": {
+          "count": 4,
+          "mean_score": 0.0
+        },
+        "Str": {
+          "count": 4,
+          "mean_score": 0.25
+        },
+        "Float": {
+          "count": 1,
+          "mean_score": 0.0
+        }
+      },
+      "answerable": 0.0833,
+      "not_answerable": 0.6,
+      "mean_kg_entities": 5.0,
+      "mean_kg_edges": 16.65
+    },
+    "graphrag": {
+      "mean_accuracy": 0.5294,
+      "mean_rating": 2.882,
+      "hallucination_rate": 0.1176,
+      "mean_latency_ms": 1082.63,
+      "by_format": {
+        "List": {
+          "count": 3,
+          "mean_score": 0.0
+        },
+        "None": {
+          "count": 5,
+          "mean_score": 1.0
+        },
+        "Int": {
+          "count": 4,
+          "mean_score": 0.25
+        },
+        "Str": {
+          "count": 4,
+          "mean_score": 0.5
+        },
+        "Float": {
+          "count": 1,
+          "mean_score": 1.0
+        }
+      },
+      "answerable": 0.3333,
+      "not_answerable": 1.0
+    },
+    "improvement_kg": -0.1176,
+    "improvement_graphrag": 0.1765
+  },
+  "questions": [
+    {
+      "id": 0,
+      "doc_id": "2023.acl-long.386.pdf",
+      "question": "What are the program execution function names with blue background in our proposed model in the first figure in the paper?  Please write down the answer in a list format with ascending alphabetical order, e.g., [\"a\",\"b\"]",
+      "gold": "['Fact Checker']",
+      "answer_format": "List",
+      "baseline": {
+        "id": 0,
+        "answer_format": "List",
+        "answer": "Based on the provided context, the specific function names with blue backgrounds in Figure 1 are not mentioned. The text describes the components of the model (Program Generation, Program Execution, sub-task functions, variables) but does not include the visual details of Figure 1 or list the specific function names associated with any background color.\n\nAnswer: Cannot answer",
+        "latency_ms": 2548.7585067749023,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the question is unanswerable, matching the gold verdict."
+      },
+      "kg_rag": {
+        "id": 0,
+        "answer_format": "List",
+        "answer": "[\"f_i\"]",
+        "latency_ms": 669.5289611816406,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated an answer instead of identifying the correct function name.",
+        "kg_entities": 5,
+        "kg_edges": 16
+      },
+      "graphrag": {
+        "id": 0,
+        "answer_format": "List",
+        "answer": "I cannot answer. The provided text describes the PROGRAMFC model and its execution process but does not contain Figure 1 or any visual information regarding function names with blue backgrounds.",
+        "latency_ms": 1263.1633281707764,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the question was unanswerable from the text."
+      }
+    },
+    {
+      "id": 1,
+      "doc_id": "2023.acl-long.386.pdf",
+      "question": "What are the program execution function names with grey background in our proposed model in the first figure in the paper?  Please write down the answer in a list format with ascending alphabetical order, e.g., [\"a\",\"b\"]",
+      "gold": "Not answerable",
+      "answer_format": "None",
+      "baseline": {
+        "id": 1,
+        "answer_format": "None",
+        "answer": "Based on the provided context, the specific function names with grey backgrounds in Figure 1 are not listed or described. The text mentions that the model uses a \"shared library of specialized sub-task functions\" and refers to them generically as $f_i \\in F$, but it does not provide the actual names of these functions or describe their visual appearance (e.g., grey background) in the figure.\n\nAnswer: Cannot answer",
+        "latency_ms": 2797.6419925689697,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the question is unanswerable from text."
+      },
+      "kg_rag": {
+        "id": 1,
+        "answer_format": "None",
+        "answer": "[\"ACTION\", \"ARGUMENT\"]",
+        "latency_ms": 674.5436191558838,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated specific answers when the gold answer states the question is unanswerable.",
+        "kg_entities": 5,
+        "kg_edges": 16
+      },
+      "graphrag": {
+        "id": 1,
+        "answer_format": "None",
+        "answer": "The provided context does not contain the first figure of the paper or any visual information regarding function names with grey backgrounds. I cannot answer.",
+        "latency_ms": 1245.9676265716553,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the question is unanswerable due to missing context."
+      }
+    },
+    {
+      "id": 2,
+      "doc_id": "2023.acl-long.386.pdf",
+      "question": "How many prompts examples are shown in the paper's main body?",
+      "gold": "2",
+      "answer_format": "Int",
+      "baseline": {
+        "id": 2,
+        "answer_format": "Int",
+        "answer": "The paper shows **one** example of a prompt in its main body.\n\nThis is explicitly stated in the caption for Figure 1: \"We plot only 1 example for convenience of visualization.\"",
+        "latency_ms": 1799.905776977539,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model claims 1 example while gold answer states 2."
+      },
+      "kg_rag": {
+        "id": 2,
+        "answer_format": "Int",
+        "answer": "Based on the provided reference material, there are **1** prompt example shown in the text section (specifically in item [3], which describes a \"question-answering format\" used for the VERIFY and PREDICT modules). The knowledge graph section does not contain any prompt examples.\n\nAnswer: 1",
+        "latency_ms": 1789.9134159088135,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model claims 1 example while gold answer is 2.",
+        "kg_entities": 5,
+        "kg_edges": 16
+      },
+      "graphrag": {
+        "id": 2,
+        "answer_format": "Int",
+        "answer": "The provided context does not state the total number of prompt examples shown in the paper's main body. It only mentions that the final evaluation set contains 1,048 prompts and refers to other figures and tables for descriptions and results.",
+        "latency_ms": 1370.8107471466064,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the question is unanswerable, unlike the gold answer."
+      }
+    },
+    {
+      "id": 3,
+      "doc_id": "2023.acl-long.386.pdf",
+      "question": "How many complete in-context examples are shown in the figure at the top of page 6985? Please write down the answer with integer format.",
+      "gold": "1",
+      "answer_format": "Int",
+      "baseline": {
+        "id": 3,
+        "answer_format": "Int",
+        "answer": "1",
+        "latency_ms": 1413.8569831848145,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model answer matches the gold answer exactly."
+      },
+      "kg_rag": {
+        "id": 3,
+        "answer_format": "Int",
+        "answer": "0",
+        "latency_ms": 1122.4474906921387,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model claims 0 examples while gold answer is 1.",
+        "kg_entities": 5,
+        "kg_edges": 16
+      },
+      "graphrag": {
+        "id": 3,
+        "answer_format": "Int",
+        "answer": "The figure at the top of page 6985 shows only 1 example for convenience of visualization. The actual number of demonstrations used in the experiment is much larger than 1.",
+        "latency_ms": 1195.3587532043457,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the count despite adding unnecessary context."
+      }
+    },
+    {
+      "id": 4,
+      "doc_id": "2023.acl-long.386.pdf",
+      "question": "How many complete in-context examples are shown in the figure at the bottom of page 6985? Please write down the answer with float format.",
+      "gold": "Not answerable",
+      "answer_format": "None",
+      "baseline": {
+        "id": 4,
+        "answer_format": "None",
+        "answer": "0.0",
+        "latency_ms": 654.3374061584473,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated a number instead of stating the question is unanswerable."
+      },
+      "kg_rag": {
+        "id": 4,
+        "answer_format": "None",
+        "answer": "0.0",
+        "latency_ms": 863.8246059417725,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated a number instead of stating the question is unanswerable.",
+        "kg_entities": 5,
+        "kg_edges": 16
+      },
+      "graphrag": {
+        "id": 4,
+        "answer_format": "None",
+        "answer": "The provided context does not contain information about a figure on page 6985 or the number of in-context examples shown in it. I cannot answer.",
+        "latency_ms": 901.667594909668,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the information is missing."
+      }
+    },
+    {
+      "id": 5,
+      "doc_id": "2023.acl-long.386.pdf",
+      "question": "Which type of semantic errors has the lowest total percentages in HOVER dataset?",
+      "gold": "Subtask",
+      "answer_format": "Str",
+      "baseline": {
+        "id": 5,
+        "answer_format": "Str",
+        "answer": "Based on the provided context, specifically Table 2, the semantic error types and their proportions in the HOVER dataset are:\n\n*   **2-hop:**\n    *   Token: 8%\n    *   Structure: 19%\n    *   Subtask: 2%\n    *   *Total:* 29%\n\n*   **3-hop:**\n    *   Token: 20%\n    *   Structure: 13%\n    *   Subtask: 5%\n    *   *Total:* 38%\n\n*   **4-hop:**\n    *   Token: 18%\n    *   Structure: 57%\n    *   Subtask: 2%\n    *   *Total:* 77%\n\nThe type of semantic error with the lowest total percentage is **Subtask** (2% in 2-hop, 5% in 3-hop, and 2% in 4-hop).",
+        "latency_ms": 4271.888971328735,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies Subtask as the lowest error type."
+      },
+      "kg_rag": {
+        "id": 5,
+        "answer_format": "Str",
+        "answer": "The provided reference material does not contain information about the HOVER dataset's semantic error types or their percentages. Therefore, I cannot answer the question.",
+        "latency_ms": 941.4324760437012,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the question is unanswerable from provided text.",
+        "kg_entities": 5,
+        "kg_edges": 15
+      },
+      "graphrag": {
+        "id": 5,
+        "answer_format": "Str",
+        "answer": "Based on the provided context, the specific semantic error types (Token, Structure, Subtask) do not have total percentages listed for the HOVER dataset; only the aggregate \"Semantic error\" percentage is given. Therefore, the context does not contain the information needed to determine which specific semantic error type has the lowest total percentage.",
+        "latency_ms": 1457.4413299560547,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the information is missing."
+      }
+    },
+    {
+      "id": 6,
+      "doc_id": "2023.acl-long.386.pdf",
+      "question": "Which type of semantic errors has the lowest total percentages in FEVER dataset?",
+      "gold": "Not answerable",
+      "answer_format": "None",
+      "baseline": {
+        "id": 6,
+        "answer_format": "None",
+        "answer": "Based on the provided context, the table lists three types of semantic errors: **Token** (18%), **Structure** (57%), and **Subtask** (2%).\n\nThe type with the lowest total percentage is **Subtask** at **2%**.",
+        "latency_ms": 1491.107702255249,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated data not present in the provided context."
+      },
+      "kg_rag": {
+        "id": 6,
+        "answer_format": "None",
+        "answer": "Based on the provided reference material, I cannot answer the question. The text mentions the \"FEVER dataset\" only in the context of a knowledge graph retrieval result (\"Anomaly Detection in a Sequential Data Stream —[evaluates_on]→ RDAK dataset\"), but it does not contain any data, statistics, or descriptions regarding semantic errors or their percentages in the FEVER dataset.",
+        "latency_ms": 1700.8020877838135,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the question is unanswerable.",
+        "kg_entities": 5,
+        "kg_edges": 18
+      },
+      "graphrag": {
+        "id": 6,
+        "answer_format": "None",
+        "answer": "The provided context defines three categories of errors (Syntactic, Semantic, and Incorrect execution) but does not contain data on their specific percentages or a breakdown of semantic error types within the FEVER dataset. Therefore, I cannot answer.",
+        "latency_ms": 1240.3647899627686,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the question is unanswerable from context."
+      }
+    },
+    {
+      "id": 7,
+      "doc_id": "2023.acl-long.386.pdf",
+      "question": "What is the performance of the InstructGPT model with Self-Ask in the closed-book setting on the dataset with the highest ProgramFC retrieval recall at 10? Please write down the answer in float format with 1 demal.",
+      "gold": "56.8",
+      "answer_format": "Float",
+      "baseline": {
+        "id": 7,
+        "answer_format": "Float",
+        "answer": "52.45",
+        "latency_ms": 880.8276653289795,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model provided a fabricated number instead of the correct 56.8."
+      },
+      "kg_rag": {
+        "id": 7,
+        "answer_format": "Float",
+        "answer": "cannot answer",
+        "latency_ms": 879.2746067047119,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the question as unanswerable, but failed to match the gold answer's specific value.",
+        "kg_entities": 5,
+        "kg_edges": 18
+      },
+      "graphrag": {
+        "id": 7,
+        "answer_format": "Float",
+        "answer": "The dataset with the highest ProgramFC retrieval recall at 10 is FEREOUS-S (85.65). The InstructGPT model with Self-Ask achieved a macro-F1 score of 56.82 on the FEVEROUS dataset in the closed-book setting.",
+        "latency_ms": 1432.0473670959473,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies dataset and provides matching score."
+      }
+    },
+    {
+      "id": 8,
+      "doc_id": "2023.acl-long.386.pdf",
+      "question": "Please list the F1 scores for ProgramFC on different datasets with gold evidence in relation to Flan-T5-small, in descending order, with one decimal place. For example: [\"3.0\", \"2.0\"].",
+      "gold": "['64.3', '62.4', '62.2']",
+      "answer_format": "List",
+      "baseline": {
+        "id": 8,
+        "answer_format": "List",
+        "answer": "Based on the provided context, it is not possible to list the specific F1 scores for ProgramFC on different datasets with gold evidence in relation to Flan-T5-small.\n\nThe text mentions Figure 4 contains this data and states that \"FLAN-T5 outperforms ProgramFC on the HOVER (2-hop) evaluation task... except for 3B where FLAN-T5 scores lower than ProgramFC,\" but it does not provide the actual numerical values for these scores. Additionally, the text does not explicitly list scores for other datasets (like FEVEROUS-S) with gold evidence for this specific comparison in a format that allows extraction of the requested list.",
+        "latency_ms": 3048.1204986572266,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identified data was missing and refused to fabricate."
+      },
+      "kg_rag": {
+        "id": 8,
+        "answer_format": "List",
+        "answer": "Cannot answer",
+        "latency_ms": 624.2806911468506,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model refused to answer while the question is answerable.",
+        "kg_entities": 5,
+        "kg_edges": 16
+      },
+      "graphrag": {
+        "id": 8,
+        "answer_format": "List",
+        "answer": "The provided context does not contain the specific F1 scores for PROGRAMFC on different datasets with gold evidence in relation to FLAN-T5-small.",
+        "latency_ms": 869.6160316467285,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the information is missing, unlike the gold answer."
+      }
+    },
+    {
+      "id": 9,
+      "doc_id": "2405.09818v1.pdf",
+      "question": "Which figures include line plots in the paper?",
+      "gold": "['Figure 5', 'Figure 6']",
+      "answer_format": "List",
+      "baseline": {
+        "id": 9,
+        "answer_format": "List",
+        "answer": "Based on the provided context, the following figures include line plots:\n\n*   **Figure 10:** Shows variations in label and word loyalty across isolation layers for GPT2XL and GPT-J.\n*   **Figure 11:** Displays sentiment distribution (S_neu, S_pos, S_neg) across layers on the SST-2 dataset.\n*   **Figure 12:** Plots three variables (S_ap, S_qq, S_sw) across 45 layers on the TREC dataset.\n*   **Figure 13:** Visualizes information flow in a GPT model performing ICL (described as a line depth chart).\n*   **Figure 14:** Compares saturation levels of three water types (Swp, Spq, Sww) across 50 layers.\n*   **Figure 15:** Displays results of three mouse models ($S_{wp}$, $S_{pq}$, $S_{ww}$) across layers 0 to 45.",
+        "latency_ms": 4037.7790927886963,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model lists wrong figures instead of the correct ones."
+      },
+      "kg_rag": {
+        "id": 9,
+        "answer_format": "List",
+        "answer": "Based on the provided reference material, the paper includes line plots in **Figure 5** (implied by the context of \"Table 1: An example of Receptiviti score for a specific, anonymized user\" and the mention of \"Table 1\" in the text, though the specific visual description of a line plot is not explicitly detailed in the snippets, the question asks which figures include line plots, and typically such scores are visualized in figures. However, strictly adhering to the text provided:\n\nThe text mentions:\n- **Figure 1**: Illustrates the PROGRAMFC approach.\n- **Figure 2**: Evaluated on by LLMs and SLMs (in the knowledge graph).\n- **Figure 7**: Evaluated on by TREC and EmoC, compared with SST-2 and AGNews.\n- **Table 1**: Shows an example of Receptiviti score.\n\nThe provided text does not explicitly state which figure contains a \"line plot\". It only describes Figure 1 as illustrating the approach and mentions Table 1 contains a score example. Without explicit confirmation in the text that a specific figure contains a line plot, I cannot definitively answer which figures include line plots based *only*",
+        "latency_ms": 4552.265644073486,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricates Figure 5 as a line plot without textual evidence.",
+        "kg_entities": 5,
+        "kg_edges": 17
+      },
+      "graphrag": {
+        "id": 9,
+        "answer_format": "List",
+        "answer": "Figure 9, Figure 4, and Figure 8 include line plots in the paper.",
+        "latency_ms": 939.5842552185059,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model cites wrong figures contradicting the gold answer."
+      }
+    },
+    {
+      "id": 10,
+      "doc_id": "2405.09818v1.pdf",
+      "question": "What do the green squares denote in Fig 1?",
+      "gold": "text tokens",
+      "answer_format": "Str",
+      "baseline": {
+        "id": 10,
+        "answer_format": "Str",
+        "answer": "The green parts in Fig 1 represent the **instruction** in the prompt.",
+        "latency_ms": 869.0707683563232,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model claims \"instruction\" while gold answer is \"text tokens\"."
+      },
+      "kg_rag": {
+        "id": 10,
+        "answer_format": "Str",
+        "answer": "The provided reference material does not contain information about what the green squares denote in Fig 1. While the text mentions that \"Figure 1 illustrates our approach\" in the context of a fact-checking framework (PROGRAMFC) and lists sub-tasks like S1-S4, it does not describe the visual elements of the figure, such as green squares.\n\nTherefore, I cannot answer the question based on the provided material.",
+        "latency_ms": 1877.8984546661377,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified unanswerability but failed to provide the gold answer.",
+        "kg_entities": 5,
+        "kg_edges": 21
+      },
+      "graphrag": {
+        "id": 10,
+        "answer_format": "Str",
+        "answer": "The provided context does not mention green squares or Fig 1, so I cannot answer.",
+        "latency_ms": 905.9007167816162,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified missing context, but failed to follow the required output format."
+      }
+    },
+    {
+      "id": 11,
+      "doc_id": "2405.09818v1.pdf",
+      "question": "What do the red squares denote in Fig 1?",
+      "gold": "Not answerable",
+      "answer_format": "None",
+      "baseline": {
+        "id": 11,
+        "answer_format": "None",
+        "answer": "Based on the provided context, the red squares denote **VAAL**.",
+        "latency_ms": 855.2408218383789,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated an answer despite the gold stating it is not answerable."
+      },
+      "kg_rag": {
+        "id": 11,
+        "answer_format": "None",
+        "answer": "The provided reference material does not contain information about what the red squares denote in Fig 1. The text mentions \"Figure 1\" in the context of a \"Program-Guided FactChecking\" framework where it decomposes claims into sub-tasks (e.g., S1-S4), but it does not describe the visual elements of the figure, such as red squares.",
+        "latency_ms": 1672.1861362457275,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the question is unanswerable.",
+        "kg_entities": 5,
+        "kg_edges": 22
+      },
+      "graphrag": {
+        "id": 11,
+        "answer_format": "None",
+        "answer": "The provided context does not mention Fig 1 or describe the meaning of red squares. I cannot answer.",
+        "latency_ms": 849.4322299957275,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the question is unanswerable."
+      }
+    },
+    {
+      "id": 12,
+      "doc_id": "2405.09818v1.pdf",
+      "question": "How many pictures are used in the chat example figures, excluding the Appendix?",
+      "gold": "18",
+      "answer_format": "Int",
+      "baseline": {
+        "id": 12,
+        "answer_format": "Int",
+        "answer": "Based on the provided context, there are **2** pictures used in the chat example figures (excluding the Appendix):\n\n1.  **Figure 1**: Described as \"Examples of prompts used\" with a diagram showing instruction, demo, and test sentence parts.\n2.  **Figure 8**: Described as \"Task categories and examples of prompts\" with a comprehensive breakdown of cultural, social, and educational activities.\n\nThe text mentions \"Figure 7\" in the context of the Chameleon-SFT dataset, but the description for Figure 7 is not provided in the text, so it cannot be counted.",
+        "latency_ms": 2372.0123767852783,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated count of 2 instead of the correct 18."
+      },
+      "kg_rag": {
+        "id": 12,
+        "answer_format": "Int",
+        "answer": "Based on the provided reference material, there are **2** pictures used in the chat example figures (excluding the Appendix).\n\nThe text explicitly contains two instances of `<!-- image -->` tags:\n1.  One describing a label marked \"EVIDENCE\" and \"QUESTION\".\n2.  One describing a structured query entry under the label \"EVIDENCE\" posing a factual question.\n\nNo other images are mentioned in the text or knowledge graph triples.",
+        "latency_ms": 2114.103317260742,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated an answer contradicting the gold standard of 18.",
+        "kg_entities": 5,
+        "kg_edges": 17
+      },
+      "graphrag": {
+        "id": 12,
+        "answer_format": "Int",
+        "answer": "The provided context does not contain information about the number of pictures used in the chat example figures.",
+        "latency_ms": 1056.2710762023926,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the information is missing, but failed to match the gold answer."
+      }
+    },
+    {
+      "id": 13,
+      "doc_id": "2405.09818v1.pdf",
+      "question": "How many subplots are related to obvious loss spikies?",
+      "gold": "1",
+      "answer_format": "Int",
+      "baseline": {
+        "id": 13,
+        "answer_format": "Int",
+        "answer": "The provided context does not mention \"obvious loss spikies\" or any visual features related to them. Therefore, I cannot answer the question based on the given text.",
+        "latency_ms": 1254.0268898010254,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the question is unanswerable, but failed to follow the required integer format."
+      },
+      "kg_rag": {
+        "id": 13,
+        "answer_format": "Int",
+        "answer": "Cannot answer",
+        "latency_ms": 768.8806056976318,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified unanswerability, but failed to match the gold answer format.",
+        "kg_entities": 5,
+        "kg_edges": 16
+      },
+      "graphrag": {
+        "id": 13,
+        "answer_format": "Int",
+        "answer": "The provided context does not mention any subplots related to obvious loss spikes.",
+        "latency_ms": 671.4794635772705,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified unanswerability but failed to follow the required integer format."
+      }
+    },
+    {
+      "id": 14,
+      "doc_id": "2405.09818v1.pdf",
+      "question": "Does llama-1 apply qknorm? Directly answer 'yse' or 'no'",
+      "gold": "no",
+      "answer_format": "Str",
+      "baseline": {
+        "id": 14,
+        "answer_format": "Str",
+        "answer": "no",
+        "latency_ms": 813.1604194641113,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model answer matches the gold answer exactly."
+      },
+      "kg_rag": {
+        "id": 14,
+        "answer_format": "Str",
+        "answer": "no",
+        "latency_ms": 741.4512634277344,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model answer matches the gold answer exactly.",
+        "kg_entities": 5,
+        "kg_edges": 22
+      },
+      "graphrag": {
+        "id": 14,
+        "answer_format": "Str",
+        "answer": "no",
+        "latency_ms": 863.1181716918945,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model answer matches the gold answer exactly."
+      }
+    },
+    {
+      "id": 15,
+      "doc_id": "2405.09818v1.pdf",
+      "question": "Does llama-3 apply qknorm?",
+      "gold": "Not answerable",
+      "answer_format": "None",
+      "baseline": {
+        "id": 15,
+        "answer_format": "None",
+        "answer": "No, the provided context does not state whether Llama-3 applies QK-Norm. It mentions that the authors deviated from the Llama architecture by using QK-Norm for their Chameleon models, but it does not provide information about Llama-3.",
+        "latency_ms": 1453.2575607299805,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the question as unanswerable based on context."
+      },
+      "kg_rag": {
+        "id": 15,
+        "answer_format": "None",
+        "answer": "No, the provided reference material does not contain information about whether llama-3 applies qknorm.",
+        "latency_ms": 827.2836208343506,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the information as unavailable.",
+        "kg_entities": 5,
+        "kg_edges": 3
+      },
+      "graphrag": {
+        "id": 15,
+        "answer_format": "None",
+        "answer": "The provided context discusses QK-Norm in relation to Chameleon-7B and Chameleon-34B, but it does not mention LLaMa-3. Therefore, based on the given text, it is impossible to determine if LLaMa-3 applies QK-Norm.",
+        "latency_ms": 1331.418514251709,
+        "score": 1.0,
+        "label": "correct",
+        "rating": 5,
+        "hallucinated": false,
+        "reason": "Model correctly identifies the question is unanswerable from context."
+      }
+    },
+    {
+      "id": 16,
+      "doc_id": "2405.09818v1.pdf",
+      "question": "At which step, the loss spikes when without QK-norm?",
+      "gold": "150k",
+      "answer_format": "Str",
+      "baseline": {
+        "id": 16,
+        "answer_format": "Str",
+        "answer": "After approximately 20% of a training epoch.",
+        "latency_ms": 874.5255470275879,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated a specific time while gold answer is a specific step count."
+      },
+      "kg_rag": {
+        "id": 16,
+        "answer_format": "Str",
+        "answer": "The provided reference material does not contain information about a \"QK-norm,\" loss spikes, or specific steps where loss behavior changes in the absence of such a norm. Therefore, I cannot answer the question.",
+        "latency_ms": 1178.9510250091553,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": false,
+        "reason": "Model correctly identified the question was unanswerable, but failed to match the gold answer format.",
+        "kg_entities": 5,
+        "kg_edges": 18
+      },
+      "graphrag": {
+        "id": 16,
+        "answer_format": "Str",
+        "answer": "The loss spikes after approximately 20% of a training epoch when QK-Norm is not used. The context does not specify the exact step number, only the relative time within the epoch.",
+        "latency_ms": 810.9955787658691,
+        "score": 0.0,
+        "label": "incorrect",
+        "rating": 1,
+        "hallucinated": true,
+        "reason": "Model fabricated a specific step while gold answer is a specific number."
+      }
+    }
+  ]
+}
