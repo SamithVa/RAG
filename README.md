@@ -10,6 +10,18 @@
 
 > 知识图谱以 **GraphML 文件** 存储，通过 NetworkX 在内存中查询——**无需数据库服务**。（`config.yaml` 中的 `neo4j:` 配置块和 `rag/path_reasoning.py` 为遗留代码，未使用。）
 
+## 演示
+
+![Academic RAG 演示：三种方法并排对比，并展示 GraphRAG 的图遍历](docs/demo/demo.gif)
+
+Gradio 网页界面（`python app.py`）基于内置的 6 篇论文语料：
+
+- **并排对比**：「Compare methods」标签页让向量RAG、KG+RAG、GraphRAG 同时回答同一问题。
+- **检索文本块**：每个回答下列出送入 LLM 的文本块及其来源论文与页码；分数为重排序模型的 log-odds，▲/▼ 表示重排序前后的名次变化，与答案共有的词被高亮。
+- **交互式图谱**：KG+RAG 显示问题链接到的实体子图，GraphRAG 显示文档块相似图的遍历路径（颜色区分论文，大节点为最终保留的块）。
+
+演示由本地 SGLang 服务（Qwen3.5-4B + Qwen3-Embedding-4B + Qwen3-Reranker-4B，单张 A100）生成。
+
 ---
 
 ## 1. 目录结构
@@ -20,6 +32,7 @@ build_kg.py            # 任务1：解析→抽取三元组→entities/relations
 build_graphrag.py      # 构建文档块相似图及其ChromaDB存储
 eval.py                # 任务3：运行三条路径的问答评测，LLM-as-Judge打分
 graph_rag_pdf_qa.py    # 对单篇PDF直接运行GraphRAG问答（独立演示脚本）
+app.py                 # Gradio网页界面（内置语料问答 + 上传PDF问答）
 
 config.py / config.yaml # 配置（路径、模型、可调参数）；密钥从.env读取
 parser.py              # PDF→Markdown缓存（可选VLM生成表格/图片摘要）
@@ -114,6 +127,19 @@ python build_chroma.py --rebuild      # 重建向量库
 ---
 
 ## 4. 任务2——KG+RAG问答（交互式）
+
+### Gradio 网页界面
+
+```bash
+python app.py                         # http://127.0.0.1:7860
+python app.py --host 0.0.0.0 --port 7860
+```
+
+网页界面支持在内置语料上切换向量RAG、KG+RAG和GraphRAG，也支持上传PDF并构建
+独立的向量RAG或GraphRAG索引。模型服务可选择本地SGLang或DashScope；本地模式运行前
+需启动 `config.yaml` 中配置的模型端点。
+
+### 命令行界面
 
 ```bash
 python rag/qa_cli.py                                   # 交互循环
