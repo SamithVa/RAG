@@ -64,7 +64,6 @@ indexed_db/            # 预构建索引（直接使用；也可用build_*脚本
   graphrag/            #   graph.graphml + GraphRAG的ChromaDB存储
 eval_results/          # results_{timestamp}.json / .csv + feedback.jsonl（人机反馈日志）
 notebooks/             # Traversal GraphRAG 可视化
-Report.pdf             # 实验报告（PDF）
 README.md / README.zh-CN.md / requirements.txt
 ```
 
@@ -247,7 +246,7 @@ GraphRAG表现最优；KG+RAG为三者中最弱：
 KG+RAG 的平均置信度为 0.294，但**答对题目的置信度（0.268）反而略低于答错题目（0.301）**，
 说明基于检索相关性的置信度校准较差——本任务正确性高度依赖图表、计数与精确数值等细粒度证据，
 而检索相关性是其弱代理。这是一个有诊断价值的负面结果：可信的置信度需引入生成 logprob、证据一致性
-或多视图交叉校验等额外信号（详见 `Report.pdf`）。
+或多视图交叉校验等额外信号。
 
 ---
 

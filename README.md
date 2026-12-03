@@ -64,7 +64,6 @@ indexed_db/            # Prebuilt indexes (ready to use; rebuild with the build_
   graphrag/            #   graph.graphml + GraphRAG's ChromaDB store
 eval_results/          # results_{timestamp}.json / .csv + feedback.jsonl (human feedback log)
 notebooks/             # Traversal GraphRAG visualization
-Report.pdf             # Project report (PDF)
 README.md / README.zh-CN.md / requirements.txt
 ```
 
@@ -236,7 +235,7 @@ On the larger sample **GraphRAG no longer leads**: Vector RAG (0.383) and GraphR
 
 ### 7.3 Confidence calibration
 
-KG+RAG's mean confidence is 0.294, but **correct answers have slightly lower confidence (0.268) than incorrect ones (0.301)**, so retrieval-relevance-based confidence is poorly calibrated. Correctness on this task depends heavily on fine-grained evidence such as figures, counts and exact numbers, for which retrieval relevance is a weak proxy. This is a useful negative result: trustworthy confidence needs extra signals such as generation logprobs, evidence consistency or multi-view cross-checking (see `Report.pdf`).
+KG+RAG's mean confidence is 0.294, but **correct answers have slightly lower confidence (0.268) than incorrect ones (0.301)**, so retrieval-relevance-based confidence is poorly calibrated. Correctness on this task depends heavily on fine-grained evidence such as figures, counts and exact numbers, for which retrieval relevance is a weak proxy. This is a useful negative result: trustworthy confidence needs extra signals such as generation logprobs, evidence consistency or multi-view cross-checking.
 
 ---
 
